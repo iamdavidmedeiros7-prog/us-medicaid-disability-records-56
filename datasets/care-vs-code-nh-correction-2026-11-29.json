@@ -1,0 +1,44 @@
+{
+ "name": "Care vs. Code correction: New Hampshire ABD waiver \"Projected Annualized Needs/Waitlist\" value (November 29, 2026)",
+ "publisher": "David D. Medeiros",
+ "datePublished": "2026-11-29",
+ "page": "https://www.david-medeiros.com/care-vs-code/#st-nh-correction-20261129",
+ "notice": "Dated correction. The file care-vs-code-2026-11-23.json stays published as it was; this file gives the corrected reading of one value. A filing is not a finding.",
+ "corrects": {
+  "file": "https://www.david-medeiros.com/datasets/care-vs-code-2026-11-23.json",
+  "path": "jurisdictions[postal=NH].care.waitlist_and_intake[0]",
+  "old_label": "Agency request for 'ABD Waiver Projected Annualized Needs/Waitlist', SFY26 + SFY27",
+  "old_value": 792000,
+  "old_as_of": "Mar 2025"
+ },
+ "corrected": {
+  "label": "NH DHHS agency budget request: ABD Waiver Projected Annualized Needs/Waitlist, SFY2026 + SFY2027 (dollars, not people)",
+  "value": 792000,
+  "unit": "US dollars (total agency budget request for two state fiscal years)",
+  "is_people_count": false,
+  "by_year_usd": {
+   "SFY2026": 396000,
+   "SFY2027": 396000
+  },
+  "funding": "50% general funds and 50% federal funds",
+  "people_waiting_in_this_source": null,
+  "people_waiting_note": "The source gives no count of people waiting for the ABD waiver.",
+  "as_of": "March 10, 2025 (agency request)",
+  "status": "VERIFIED"
+ },
+ "newest_people_figure_on_page": {
+  "label": "ABD waitlist / unfunded requests, FY2026 Q2 (Oct-Dec 2025)",
+  "value": "none unfunded - 'All funding requests ... were funded for Quarter 2'; ABD: 11 requested, 3 withdrew, 8 allocated and all 8 started",
+  "as_of": "FY2026 Q2 (report dated Feb 20, 2026)",
+  "source_url": "https://gc.nh.gov/statstudcomm/committees/72/reports/2026%20Q2%20LTSS-BDS%20Waiver%20Funding%20Report%20-%20FINAL.pdf",
+  "page": 3,
+  "status": "VERIFIED"
+ },
+ "source": {
+  "url": "https://gc.nh.gov/lba/budget/operating_budgets/2026-2027/HF_Division_III/DHHS_DLTSS_Briefing_Book_3-10-25.pdf",
+  "page": 25,
+  "archived_copy_sha256": "13447645b264d01eb04d43a6f16b301fab8d496bda7d6f120524f45cec3cf034",
+  "read_on": "2026-11-29",
+  "live_check": "HTTP 200, application/pdf, 598947 bytes, checked 2026-11-29"
+ }
+}

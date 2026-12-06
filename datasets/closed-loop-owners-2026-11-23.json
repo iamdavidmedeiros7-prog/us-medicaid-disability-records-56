@@ -1,0 +1,417 @@
+{
+ "name": "Closed-loop map: owners",
+ "publisher": "David D. Medeiros",
+ "datePublished": "2026-11-23",
+ "page": "https://www.david-medeiros.com/closed-loop/",
+ "rule": "A filing is not a finding. \"Holds both roles\" and \"owned by\" are facts about contracts and ownership, not findings of wrongdoing. Only VERIFIED (and N/A) rows are published; NOT VERIFIED leads stay private until a primary source confirms them.",
+ "rows": [
+  {
+   "company": "Accenture (TMHP)",
+   "parent": "Public company (NYSE: ACN)",
+   "since": "",
+   "roles_states": "1 MMIS/fiscal agent: TX; 4 EVV: TX",
+   "sources": "https://data.sec.gov/submissions/CIK0001467373.json | https://www.tmhp.com/about-tmhp || note: Accenture leads TMHP, the Texas Medicaid claims administrator.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Acentra Health",
+   "parent": "The Carlyle Group (lists Acentra Health: invested Dec 2021, Current); Apax Partners also lists Kepro (predecessor) as a Current partnership (2017). Split not published.",
+   "since": "2021-12 (Carlyle via CNSI); 2023 (CNSI-Kepro merger)",
+   "roles_states": "1 MMIS/fiscal agent: MI, UT, WA, WY; 2d other PI/credentialing: UT; 4 EVV: WA; 7 incident intake: WV",
+   "sources": "https://www.carlyle.com/our-business/portfolio-of-investments/acentra-health | https://www.apax.com/partnerships/kepro/ | https://acentra.com/about-us || note: Acentra: \"formed in 2023 by the merger of industry leaders CNSI and Kepro\"; timeline: \"CNSI partners with the Carlyle Group 2021\". Pages read 2026-11-23. CNSI = former name in MI, WA, WY contracts.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Allied Community Resources",
+   "parent": "Allied Community Services, Inc. (Connecticut not-for-profit parent)",
+   "since": "",
+   "roles_states": "2d other PI/credentialing: CT; 3 FMS: CT",
+   "sources": "https://portal.ct.gov/-/media/dds/operations_center/families/allied.pdf || note: \"Allied Community Resources is a not-for-profit, tax-exempt subsidiary of Allied Community Services, our parent company\". Former CT DSS fiscal intermediary (to Mar 24, 2024).",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "CareBridge",
+   "parent": "Elevance Health, Inc. (public insurer)",
+   "since": "2024-12-10",
+   "roles_states": "4 EVV: IA, NC, TN, WY",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1156039/000115603925000010/elv-20241231.htm | https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/exhibit21-20251231forform1.htm || note: Elevance FY2024 10-K: \"On December 10, 2024, we completed our acquisition of RSV QOZB LTSS, Inc. and certain affiliated entities (d/b/a CareBridge)\".",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Centene (plan)",
+   "parent": "Centene Corporation (NYSE: CNC)",
+   "since": "",
+   "roles_states": "6 BI case mgmt: IA, KS, PA; 7 incident intake: IA, KS",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1071739/000107173926000049/a2025123110-kexhibit21.htm || note: FY2025 Exhibit 21: Sunflower State Health Plan, Iowa Total Care, 'Ohana Health Plan, Pennsylvania Health and Wellness.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Conduent",
+   "parent": "Public company (Nasdaq: CNDT); no controlling holder (largest: Neuberger Berman 10.07%, 2026 proxy)",
+   "since": "2017-01 (spin-off from Xerox; date not re-checked)",
+   "roles_states": "1 MMIS/fiscal agent: AK, HI, MA, MT, ND, NH, NM, VA; 3 FMS: NM; 4 EVV: GA",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000043/cndt-20260403.htm",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Consumer Direct Care Network",
+   "parent": "More than 30% held through an Employee Ownership Trust (2025); other owners not published",
+   "since": "2025 (EOT)",
+   "roles_states": "3 FMS: ID, TN, VA, WA; 4 EVV: WA",
+   "sources": "https://www.consumerdirectcare.com/about-us/ || note: Partial.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Cotiviti",
+   "parent": "Veritas Capital and KKR (equal stakes)",
+   "since": "2018-08-27 (Veritas); 2024-05-02 (KKR)",
+   "roles_states": "Medicare RAC regions (Medicare only; context, not a Medicaid HCBS role in this map)",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1657197/000155837018007234/ex-99d1.htm | https://www.veritascapital.com/cotiviti-completes-recapitalization-with-kkr-and-long-standing-owner-veritas/ | https://www.veritascapital.com/portfolio/ || note: \"KKR and Veritas are now co-sponsors with equal ownership stakes in Cotiviti.\" Holds Medicare RAC regions (Medicare only; not a Medicaid HCBS role in this map).",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "CoventBridge (USA)",
+   "parent": "Harwood Capital Management Ltd, UK (via Harwood Private Equity IV LP and CoventBridge Group)",
+   "since": "2021-08-31",
+   "roles_states": "2a UPIC: IA, IL, IN, KS, KY, MI, MN, MO, NE, OH, WI",
+   "sources": "https://find-and-update.company-information.service.gov.uk/company/10037906/filing-history || note: UK group accounts (y/e 31 Dec 2024): \"The ultimate parent undertaking is Harwood Capital Management Ltd\"; ultimate controlling party C H Mills.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Elevance Health (plan)",
+   "parent": "Elevance Health, Inc. (public insurer)",
+   "since": "",
+   "roles_states": "6 BI case mgmt: IA, KS; 7 incident intake: IA, KS",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/exhibit21-20251231forform1.htm || note: FY2025 Exhibit 21 lists Wellpoint Iowa, Wellpoint Tennessee, Community Care Health Plan of Kansas (Healthy Blue Kansas) and Anthem Wisconsin entities. Healthy Blue North Carolina is NOT on it (plan site: offered by Blue Cross NC).",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "FEI Systems",
+   "parent": "Acentra Health (Carlyle; Apax via Kepro)",
+   "since": "2026-08-05",
+   "roles_states": "4 EVV: MS [one state, one role]",
+   "sources": "https://acentra.com/news/acentra-health-acquires-fei-systems",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Fiserv (AuthentiCare)",
+   "parent": "Fiserv, Inc. (public company); AuthentiCare came with First Data",
+   "since": "2019-07-29",
+   "roles_states": "4 EVV: AR, KS, NH, NM, OK, SC",
+   "sources": "https://www.sec.gov/Archives/edgar/data/798354/000119312519205574/d780843dex991.htm | https://www.sec.gov/Archives/edgar/data/798354/000079835426000009/ex21112312025.htm || note: Kansas: \"AuthentiCare is a product of Fiserv/First Data.\"",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "GDIT (General Dynamics)",
+   "parent": "General Dynamics Corporation (NYSE: GD)",
+   "since": "2018-04-03 (CSRA acquired)",
+   "roles_states": "1 MMIS/fiscal agent: NC, NM, NY",
+   "sources": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/ex21-20251231.htm | https://www.sec.gov/Archives/edgar/data/40533/000119312518106365/d512528d8k.htm",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "GT Independence (Guardiantrac LLC)",
+   "parent": "Founder John Carmichael's family \"retains an ownership interest\" (company release Sept 1, 2026); other owners not published",
+   "since": "2004 (founded)",
+   "roles_states": "2d other PI/credentialing: CT(NOT VERIFIED); 3 FMS: CT, MD, ME, OH, WI",
+   "sources": "https://gtindependence.com/gt-independence-strengthens-leadership-team-appoints-chris-karkenny-as-ceo/ | https://gtindependence.com/about-us/ || note: Partial: full ownership not published.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Gainwell Technologies",
+   "parent": "Veritas Capital (private equity)",
+   "since": "2020-10-01",
+   "roles_states": "1 MMIS/fiscal agent: AL, AR, CA, CO, CT, DC, DE, FL, GA, ID, IN, KS, KY, LA, ME, MS, NJ, NV, OH, OK, OR, PA, RI, TN, VT, WI, WV; 2c TPL: CO, KY, NC, VT; 2d other PI/credentialing: KS; 4 EVV: CT, ID, IN, ME, VT",
+   "sources": "https://dxc.com/us/en/about-us/newsroom/press-releases/10012020 | https://www.veritascapital.com/portfolio/ || note: DXC \"completed the sale\" of its U.S. State and Local Health and Human Services business to Veritas (Oct 1, 2020); Veritas portfolio lists Gainwell as Current (read 2026-11-23). Earlier names of the same state Medicaid business: EDS, HP Enterprise Services (HPE), DXC.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "GovQA (Granicus)",
+   "parent": "Granicus, owned by Vista Equity Partners (since 2016) and Harvest Partners (since Jan 2021)",
+   "since": "2021 (GovQA added to Granicus)",
+   "roles_states": "5 records portal: CA, CO, CT, DC, KY, LA, MI, MO, NM, NY, TN, WA",
+   "sources": "https://granicus.com/company/ | https://www.vistaequitypartners.com/about/companies/granicus/ | https://harvestpartners.com/portfolio/granicus/ || note: Granicus timeline 2021: \"It also added GovQA, a robust public record request management solution.\"",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "HHAeXchange",
+   "parent": "Hg and Cressey & Company (private equity; \"joint governance\")",
+   "since": "2021-09-14 (Hg); 2018 (Cressey)",
+   "roles_states": "3 FMS: PA(NOT VERIFIED); 4 EVV: AL, FL, IL, MI, MN, MS, NC, NJ, PA, TX, WV",
+   "sources": "https://www.hgcapital.com/insights/hhaexchange-and-healthcare-investor-cressey-and-company-welcome-strategic | https://www.cresseyco.com/partnerships/hhaexchange",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "HMS (Health Management Systems)",
+   "parent": "Gainwell Technologies (Veritas Capital)",
+   "since": "2021-04-01",
+   "roles_states": "2b Medicaid RAC: AZ, CO, NC, SC, TX, WA; 2c TPL: AZ, CT, FL, GA, KS(NOT VERIFIED), MO, NJ, NY, WV; 2d other PI/credentialing: MO",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1196501/000110465921045610/tm2111544d1_8k.htm | https://www.rac.hms.com/az/faqs.html || note: HMS 8-K (Apr 1, 2021): HMS \"became a wholly owned subsidiary of Gainwell\". HMS pages call it \"a Gainwell Technologies company\".",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "JustFOIA (MCCi)",
+   "parent": "MCCi (Tallahassee, FL) - \"JustFOIA, an MCCi brand\"; MCCi owners not published",
+   "since": "",
+   "roles_states": "5 records portal: DE, ID",
+   "sources": "https://www.justfoia.com/ | https://mccinnovations.com/about-us/ || note: Partial: MCCi owners not published.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Magellan Health",
+   "parent": "Centene Corporation (NYSE: CNC)",
+   "since": "2022-01-04",
+   "roles_states": "1 MMIS/fiscal agent: NE [one state, one role]",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1071739/000114036122000513/ny20001858x4_8k.htm",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Maximus",
+   "parent": "Public company (NYSE: MMS)",
+   "since": "",
+   "roles_states": "1 MMIS/fiscal agent: NE [one state, one role]",
+   "sources": "https://data.sec.gov/submissions/CIK0001032220.json",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Molina (plan)",
+   "parent": "Molina Healthcare, Inc. (NYSE: MOH)",
+   "since": "",
+   "roles_states": "6 BI case mgmt: IA; 7 incident intake: IA",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1179929/000117992926000005/moh4q25_ex211.htm",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Myers and Stauffer",
+   "parent": "Owned by its partners (Kansas LLC); states it has no parent. Staff and offices come from CBIZ, which became an affiliate of Grant Thornton Advisors (a New Mountain Capital company) on 2026-11-02 - a staffing link, not ownership.",
+   "since": "",
+   "roles_states": "2b Medicaid RAC: GA, HI, MN; 2d other PI/credentialing: MN",
+   "sources": "https://myersandstauffer.com/about-us/ | https://www.sec.gov/Archives/edgar/data/944148/000119312526442819/d65130d8k.htm || note: \"Myers & Stauffer is an independently owned CPA firm ... wholly owned and managed by its partners.\"",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Netsmart (incl. Tellus)",
+   "parent": "GI Partners and TA Associates (private equity)",
+   "since": "2018-12-31 (Tellus bought 2020-10-20)",
+   "roles_states": "4 EVV: GA, KY, MT, NE",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1124804/000156459019000329/mdrx-8k_20181231.htm | https://www.ta.com/portfolio/investments/netsmart/ | https://www.ntst.com/company/news/news-release-netsmart-acquires-tellus",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "NextRequest (CivicPlus)",
+   "parent": "CivicPlus, backed by Insight Partners (Current investor since May 2021)",
+   "since": "",
+   "roles_states": "5 records portal: AR, SC",
+   "sources": "https://www.civicplus.com/nextrequest-public-records-software/ | https://www.insightpartners.com/portfolio/civicplus/ || note: Date CivicPlus acquired NextRequest not found.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Noridian Healthcare Solutions",
+   "parent": "HealthyDakota Mutual Holdings (parent of Blue Cross Blue Shield of North Dakota)",
+   "since": "",
+   "roles_states": "1 MMIS/fiscal agent: IA [one state, one role]",
+   "sources": "https://noridiansolutions.com/ | https://www.healthydakota.com/",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Palco",
+   "parent": "Self-described \"100% CPA and women-owned\"; individual owners not published",
+   "since": "",
+   "roles_states": "3 FMS: CO, ID, IN, ME, NJ, NM, WV",
+   "sources": "https://www.palcofirst.com/about-news/ || note: Partial: owners not named.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Peraton",
+   "parent": "Veritas Capital (private equity)",
+   "since": "2021-05-06 (Perspecta combined into Peraton)",
+   "roles_states": "parent of SafeGuard Services (2a UPIC; see SafeGuard row)",
+   "sources": "https://www.veritascapital.com/portfolio/ | https://www.veritascapital.com/?p=222 || note: Veritas portfolio lists Peraton as Current (read 2026-11-23).",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Performant (Machinify)",
+   "parent": "Machinify (Continental Buyer, Inc.), owned by funds managed by New Mountain Capital",
+   "since": "2025-10-21",
+   "roles_states": "2b Medicaid RAC: NY [one state, one role]",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1550695/000114036125038741/ef20057448_8k.htm || note: Performant was public (Nasdaq: PFMT) until the merger closed Oct 21, 2025.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Prime Therapeutics",
+   "parent": "Prime Therapeutics LLC, owned by Blue Cross and Blue Shield plans (\"Owner clients\")",
+   "since": "2022-12 (Magellan Rx bought from Centene)",
+   "roles_states": "1 MMIS/fiscal agent: CA [one state, one role]",
+   "sources": "https://www.primetherapeutics.com/media-resources",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Qlarant Integrity Solutions",
+   "parent": "Qlarant, Inc. (IRS 501(c)(3) non-profit, Easton MD)",
+   "since": "",
+   "roles_states": "2a UPIC: AK, AR, AZ, CA, CO, HI, ID, LA, MS, MT, ND, NM, NV, OK, OR, SD, TX, UT, WA, WY",
+   "sources": "https://www.irs.gov/pub/irs-soi/eo_md.csv | https://api.usaspending.gov/api/v2/recipient/d7b3b465-0df3-9721-9819-de856dd224e3-C/ || note: IRS exempt-organization file lists Qlarant Integrity Solutions LLC and Qlarant Inc. as 501(c)(3); usaspending gives parent QLARANT INC.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "SafeGuard Services",
+   "parent": "Peraton (Veritas Capital)",
+   "since": "2021-05-06",
+   "roles_states": "2a UPIC: AL, CT, DC, DE, FL, GA, MA, MD, ME, NC, NH, NJ, NY, PA, RI, SC, TN, VA, VT, WV",
+   "sources": "https://www.peraton.com/investigative-services/ | https://www.veritascapital.com/?p=222 | https://www.veritascapital.com/portfolio/ || note: Peraton calls SafeGuard Services \"a Peraton company\"; Veritas completed its purchase of Perspecta (SafeGuard's parent) May 6, 2021 and combined it with Peraton; Veritas lists Peraton as Current (read 2026-11-23).",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Sandata Technologies",
+   "parent": "HHAeXchange (owned by Hg and Cressey & Company)",
+   "since": "2024-10-03",
+   "roles_states": "4 EVV: AR, CA, CO, CT, DC, DE, HI, ID(NOT VERIFIED), IL, IN, MA, ME, MO, NC, ND, NV, OH, PA, RI, TN, VT, WI",
+   "sources": "https://www.hhaexchange.com/press-releases/hhaexchange-acquires-sandata-technologies | https://www.hgcapital.com/companies/HHAeXchange | https://www.accel-kkr.com/portfolio-company/sandata-technologies/ || note: HHAeXchange \"today announced that it has acquired Sandata Technologies\" (Oct 3, 2024). Before: Accel-KKR (invested 2019; now listed as past).",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "ServiceNow",
+   "parent": "Public company (NYSE: NOW)",
+   "since": "",
+   "roles_states": "5 records portal: SD [one state, one role]",
+   "sources": "https://data.sec.gov/submissions/CIK0001373715.json",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Smartsheet",
+   "parent": "Blackstone and Vista Equity Partners (private equity)",
+   "since": "2025-01-22",
+   "roles_states": "5 records portal: MD, MS",
+   "sources": "https://www.vistaequitypartners.com/news/blackstone-and-vista-equity-partners-complete-acquisition-of-smartsheet/",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "The Columbus Organization",
+   "parent": "CareSource (non-profit managed care organization) - as of the 2021 purchase; not on CareSource's 2026 family-of-companies page, so current owner not confirmed",
+   "since": "2021-11-19",
+   "roles_states": "6 BI case mgmt: IN, VT",
+   "sources": "https://www.globenewswire.com/en/news-release/2021/11/19/2338326/0/en/CareSource-Acquires-Leading-Provider-of-Services-for-Complex-Populations.html || note: Previous owner HealthEdge Investment Partners.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Truven / Merative",
+   "parent": "Francisco Partners (owner of Merative since 2022-06-30); IBM before; Veritas Capital earlier (listed Realized)",
+   "since": "2022-06-30",
+   "roles_states": "2d other PI/credentialing: NE [one state, one role]",
+   "sources": "https://www.franciscopartners.com/investments/merative | https://www.veritascapital.com/portfolio/",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Tyler Technologies",
+   "parent": "Tyler Technologies, Inc. (public, NYSE: TYL)",
+   "since": "",
+   "roles_states": "5 records portal: IN, UT",
+   "sources": "https://in.accessgov.com/fssa/ | https://openrecords.utah.gov/ || note: Indiana portal: \"AccessGov - Empowered by Tyler Technologies\"; Utah portal support: utahsupport@tylertech.com.",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "UPMC (plan)",
+   "parent": "UPMC (health system)",
+   "since": "",
+   "roles_states": "6 BI case mgmt: PA [one state, one role]",
+   "sources": "https://www.upmchealthplan.com/about",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "UnitedHealth Group (plan)",
+   "parent": "UnitedHealth Group Incorporated (NYSE: UNH)",
+   "since": "2017 (Rocky Mountain Health Plans)",
+   "roles_states": "6 BI case mgmt: KS; 7 incident intake: KS",
+   "sources": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/unhex21112312025.htm | https://www.rmhp.org/about-us/",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Veridian Fiscal Solutions",
+   "parent": "Veridian Credit Union (via The Veridian Group, Inc.)",
+   "since": "",
+   "roles_states": "3 FMS: IA, ND(NOT VERIFIED); 4 EVV: ND",
+   "sources": "https://www.veridianfiscalsolutions.org/cco/aboutus.aspx",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "WellSky",
+   "parent": "Leonard Green & Partners and TPG (private equity)",
+   "since": "",
+   "roles_states": "7 incident intake: NV [one state, one role]",
+   "sources": "https://www.leonardgreen.com/portfolio/ | https://wellsky.com/about-us/history/",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "Wipro Infocrossing",
+   "parent": "Wipro Limited (NYSE: WIT; Azim H. Premji 72.62% beneficial)",
+   "since": "",
+   "roles_states": "1 MMIS/fiscal agent: MO [one state, one role]",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1123799/000119312526253514/wit-20260331.htm",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "OWNER GROUP: Veritas Capital",
+   "parent": "Veritas Capital (private equity; Cotiviti co-owned with KKR)",
+   "since": "",
+   "roles_states": "Gainwell Technologies [1 MMIS/fiscal agent: AL, AR, CA, CO, CT, DC, DE, FL, GA, ID, IN, KS, KY, LA, ME, MS, NJ, NV, OH, OK, OR, PA, RI, TN, VT, WI, WV; 2c TPL: CO, KY, NC, VT; 2d other PI/credentialing: KS; 4 EVV: CT, ID, IN, ME, VT] || HMS (Health Management Systems) [2b Medicaid RAC: AZ, CO, NC, SC, TX, WA; 2c TPL: AZ, CT, FL, GA, KS(NOT VERIFIED), MO, NJ, NY, WV; 2d other PI/credentialing: MO] || SafeGuard Services [2a UPIC: AL, CT, DC, DE, FL, GA, MA, MD, ME, NC, NH, NJ, NY, PA, RI, SC, TN, VA, VT, WV] || Cotiviti [Medicare RAC regions only - context]",
+   "sources": "https://www.veritascapital.com/portfolio/ | https://dxc.com/us/en/about-us/newsroom/press-releases/10012020 | https://www.veritascapital.com/?p=222 | https://www.sec.gov/Archives/edgar/data/1196501/000110465921045610/tm2111544d1_8k.htm",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "OWNER GROUP: Hg + Cressey & Company (HHAeXchange)",
+   "parent": "Hg and Cressey & Company (private equity)",
+   "since": "",
+   "roles_states": "HHAeXchange [3 FMS: PA(NOT VERIFIED); 4 EVV: AL, FL, IL, MI, MN, MS, NC, NJ, PA, TX, WV] || Sandata Technologies [4 EVV: AR, CA, CO, CT, DC, DE, HI, ID(NOT VERIFIED), IL, IN, MA, ME, MO, NC, ND, NV, OH, PA, RI, TN, VT, WI]",
+   "sources": "https://www.hgcapital.com/companies/HHAeXchange | https://www.hhaexchange.com/press-releases/hhaexchange-acquires-sandata-technologies",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "OWNER GROUP: Elevance Health",
+   "parent": "Elevance Health, Inc. (public insurer)",
+   "since": "",
+   "roles_states": "CareBridge [4 EVV: IA, NC, TN, WY] || Elevance Health (plan) [6 BI case mgmt: IA, KS; 7 incident intake: IA, KS]",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/exhibit21-20251231forform1.htm",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "OWNER GROUP: Centene",
+   "parent": "Centene Corporation (public insurer)",
+   "since": "",
+   "roles_states": "Centene (plan) [6 BI case mgmt: IA, KS, PA; 7 incident intake: IA, KS] || Magellan Health [1 MMIS/fiscal agent: NE]",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1071739/000107173926000049/a2025123110-kexhibit21.htm",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "OWNER GROUP: Carlyle / Apax (Acentra Health)",
+   "parent": "The Carlyle Group (Acentra, current since Dec 2021); Apax lists predecessor Kepro as current",
+   "since": "",
+   "roles_states": "Acentra Health [1 MMIS/fiscal agent: MI, UT, WA, WY; 2d other PI/credentialing: UT; 4 EVV: WA; 7 incident intake: WV] || FEI Systems [4 EVV: MS]",
+   "sources": "https://www.carlyle.com/our-business/portfolio-of-investments/acentra-health | https://www.apax.com/partnerships/kepro/ | https://acentra.com/news/acentra-health-acquires-fei-systems",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "OWNER GROUP: Vista Equity Partners",
+   "parent": "Vista Equity Partners (Granicus with Harvest Partners; Smartsheet with Blackstone)",
+   "since": "",
+   "roles_states": "GovQA (Granicus) [5 records portal: CA, CO, CT, DC, KY, LA, MI, MO, NM, NY, TN, WA] || Smartsheet [5 records portal: MD, MS]",
+   "sources": "https://www.vistaequitypartners.com/about/companies/granicus/ | https://www.vistaequitypartners.com/about/companies/smartsheet/",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "OWNER GROUP: Tyler Technologies",
+   "parent": "Tyler Technologies, Inc. (public)",
+   "since": "",
+   "roles_states": "Tyler Technologies [5 records portal: IN, UT]",
+   "sources": "https://in.accessgov.com/fssa/ | https://openrecords.utah.gov/",
+   "verified": "VERIFIED"
+  },
+  {
+   "company": "OWNER GROUP: New Mountain Capital (context)",
+   "parent": "New Mountain Capital owns Machinify/Performant (since 2025-10-21); Myers and Stauffer is partner-owned but gets staff/offices from CBIZ, a Grant Thornton Advisors (New Mountain) affiliate since 2026-11-02 - staffing link, NOT common ownership",
+   "since": "",
+   "roles_states": "Performant (Machinify) [2b Medicaid RAC: NY] || Myers and Stauffer [2b Medicaid RAC: GA, HI, MN; 2d other PI/credentialing: MN]",
+   "sources": "https://www.sec.gov/Archives/edgar/data/1550695/000114036125038741/ef20057448_8k.htm | https://myersandstauffer.com/about-us/ | https://www.sec.gov/Archives/edgar/data/944148/000119312526442819/d65130d8k.htm",
+   "verified": "VERIFIED"
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "name": "Multistate suits against HHS and its agencies: plaintiff states read in the court records (December 4, 2026)",
+ "publisher": "David D. Medeiros, National Public-Interest Evidence Archive",
+ "datePublished": "2026-12-04",
+ "page": "https://www.david-medeiros.com/national-crossref-2026-11-25/",
+ "notice": "A lawsuit is an allegation, not a finding. Joining a suit says nothing about a state's own Medicaid or waiver program. Each row lists only plaintiff states whose names were found in the court record named with it (federal court data files on GovInfo, docket pages or filed complaints, read November 24, 2026; file hashes checked again December 4, 2026). 24 suits were checked; the 15 whose plaintiff lists could not be confirmed that way are left out. The subject is a plain summary, not court wording. Case status is not repeated here: read the docket page.",
+ "see_also": [
+  "https://www.david-medeiros.com/datasets/national-crossref-state-suits-current-2026-12-02.json"
+ ],
+ "rowCount": 9,
+ "rows": [
+  {
+   "suit_id": "S01",
+   "case_name": "State of New York et al. v. Trump et al.",
+   "court": "D.R.I.",
+   "docket_number": "1:25-cv-00039-JJM-PAS",
+   "filed_date": "2025-01-28",
+   "subject_summary": "OMB freeze of federal financial assistance (incl. HHS grants and Medicaid payment systems)",
+   "plaintiff_states_via_attorney_general": [
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "HI",
+    "IL",
+    "ME",
+    "MD",
+    "MA",
+    "MI",
+    "MN",
+    "NV",
+    "NJ",
+    "NM",
+    "NY",
+    "NC",
+    "OR",
+    "RI",
+    "VT",
+    "WA",
+    "WI",
+    "DC"
+   ],
+   "plaintiff_states_via_governor": [
+    "KY"
+   ],
+   "connecticut_is_plaintiff": true,
+   "docket_page": "https://www.courtlistener.com/docket/69585994/state-of-new-york-v-trump/",
+   "court_record_sources": [
+    {
+     "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-rid-1_25-cv-00039/mods.xml",
+     "retrieved_utc": "2026-11-24T11:41:31Z",
+     "sha256": "d0acbbcc5ff85b741d76a5934edb84679da8f5c35412443d6ed64e95a9e1c286"
+    }
+   ],
+   "status_sources": [
+    {
+     "url": "https://www.courtlistener.com/docket/69585994/state-of-new-york-v-trump/?order_by=desc",
+     "retrieved_utc": "2026-11-24T11:53:57Z",
+     "sha256": "e6997229c8ebcf70546f00ce46dd9fafd6a5be5039fcecbee6332fe94323ecd5"
+    },
+    {
+     "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-rid-1_25-cv-00039/mods.xml",
+     "retrieved_utc": "2026-11-24T11:41:31Z",
+     "sha256": "d0acbbcc5ff85b741d76a5934edb84679da8f5c35412443d6ed64e95a9e1c286"
+    },
+    {
+     "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-releases-statement-first-circuit-decision-upholding-block-trump",
+     "retrieved_utc": "2026-11-24T12:07:14Z",
+     "sha256": "1fdbd314b494993ddde19b72d6c56620a88d512e0bce170575e4f341a4967153"
+    }
+   ]
+  },
+  {
+   "suit_id": "S05",
+   "case_name": "Commonwealth of Massachusetts et al. v. Kennedy et al.",
+   "court": "D. Mass.",
+   "docket_number": "1:25-cv-10814-WGY",
+   "filed_date": "2025-04-04",
+   "subject_summary": "NIH grant terminations and application delays",
+   "plaintiff_states_via_attorney_general": [
+    "AZ",
+    "CA",
+    "CO",
+    "DE",
+    "HI",
+    "MD",
+    "MA",
+    "MN",
+    "NV",
+    "NJ",
+    "NM",
+    "NY",
+    "OR",
+    "RI",
+    "WA",
+    "WI"
+   ],
+   "plaintiff_states_via_governor": [],
+   "connecticut_is_plaintiff": false,
+   "docket_page": "https://www.courtlistener.com/docket/69843493/commonwealth-of-massachusetts-v-kennedy-jr/",
+   "court_record_sources": [
+    {
+     "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-mad-1_25-cv-10814/mods.xml",
+     "retrieved_utc": "2026-11-24T11:58:35Z",
+     "sha256": "740bdab912af4d225c51a1215ac211e9abe0bf9aa081e6e4ae5531f9420ecaec"
+    }
+   ],
+   "status_sources": [
+    {
+     "url": "https://www.courtlistener.com/docket/69843493/commonwealth-of-massachusetts-v-kennedy-jr/?order_by=desc",
+     "retrieved_utc": "2026-11-24T12:33:34Z",
+     "sha256": "4ccbe66f7f0483b1348896b9a0c4e1d9990948573d2b5f59445a3a4db50bae02"
+    },
+    {
+     "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-10814/pdf/USCOURTS-mad-1_25-cv-10814-2.pdf",
+     "retrieved_utc": "2026-11-24T12:03:07Z",
+     "sha256": "d8796c0bb35aeb520ef72e8a7f354e22f69b265c5818e9db2a58ad645d9c9680"
+    },
+    {
+     "url": "https://www.atg.wa.gov/news/news-releases/washington-secures-agreement-hhs-preventing-further-delays-medical-and-public",
+     "retrieved_utc": "2026-11-24T12:06:54Z",
+     "sha256": "8e53a415e5d783ac6281340817c217cc7d77b3b01e828b250c59e4140aa7d383"
+    }
+   ]
+  },
+  {
+   "suit_id": "S06",
+   "case_name": "State of New York et al. v. Kennedy et al.",
+   "court": "D.R.I.",
+   "docket_number": "1:25-cv-00196-MRD-PAS",
+   "filed_date": "2025-05-05",
+   "subject_summary": "HHS restructuring and reductions in force (March 27, 2025 directive)",
+   "plaintiff_states_via_attorney_general": [
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "HI",
+    "IL",
+    "ME",
+    "MD",
+    "MI",
+    "MN",
+    "NJ",
+    "NM",
+    "NY",
+    "OR",
+    "RI",
+    "VT",
+    "WA",
+    "WI",
+    "DC"
+   ],
+   "plaintiff_states_via_governor": [],
+   "connecticut_is_plaintiff": true,
+   "docket_page": "https://www.courtlistener.com/docket/70134295/state-of-new-york-v-kennedy/",
+   "court_record_sources": [
+    {
+     "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-rid-1_25-cv-00196/mods.xml",
+     "retrieved_utc": "2026-11-24T11:58:37Z",
+     "sha256": "f494095ff0f4e292622b1f1d3c59d671bbf710f8d8700da88ea6b55b77b62f55"
+    }
+   ],
+   "status_sources": [
+    {
+     "url": "https://www.courtlistener.com/docket/70134295/state-of-new-york-v-kennedy/?order_by=desc",
+     "retrieved_utc": "2026-11-24T12:42:07Z",
+     "sha256": "bf62b9ec4e2b6c1003d8670f67db02b16df7c6a22de36342d1a69fbed37390ba"
+    },
+    {
+     "url": "https://www.govinfo.gov/content/pkg/USCOURTS-rid-1_25-cv-00196/pdf/USCOURTS-rid-1_25-cv-00196-1.pdf",
+     "retrieved_utc": "2026-11-24T12:03:23Z",
+     "sha256": "bd525b4489e31e9787fdc143f9d453f70b25f2b7872fd7906b65c2f5423c747a"
+    }
+   ]
+  },
+  {
+   "suit_id": "S07",
+   "case_name": "State of California et al. v. U.S. Department of Health and Human Services et al.",
+   "court": "N.D. Cal.",
+   "docket_number": "3:25-cv-05536",
+   "filed_date": "2025-07-01",
+   "subject_summary": "CMS/HHS sharing of state Medicaid enrollee data with DHS/ICE",
+   "plaintiff_states_via_attorney_general": [
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "HI",
+    "IL",
+    "ME",
+    "MD",
+    "MA",
+    "MI",
+    "MN",
+    "NV",
+    "NJ",
+    "NM",
+    "NY",
+    "OR",
+    "RI",
+    "VT",
+    "WA"
+   ],
+   "plaintiff_states_via_governor": [
+    "KY"
+   ],
+   "connecticut_is_plaintiff": true,
+   "docket_page": "https://www.courtlistener.com/docket/70687026/state-of-california-v-us-department-of-health-and-human-services/",
+   "court_record_sources": [
+    {
+     "url": "https://agportal-s3bucket.s3.us-west-2.amazonaws.com/CA%20v.%20HHS%2C%20Complaint%207.1.25.pdf?VersionId=Sp44dfLt.BYcJcDV4h0qifZ1490.mVwL",
+     "retrieved_utc": "2026-11-24T12:00:40Z",
+     "sha256": "b837ddd6515b3cf4896feebe620e812c1c2f25e8fa96b5ab5c12916ebff35bbe"
+    },
+    {
+     "url": "https://www.courtlistener.com/docket/70687026/state-of-california-v-us-department-of-health-and-human-services/?order_by=desc",
+     "retrieved_utc": "2026-11-24T12:17:25Z",
+     "sha256": "8a7ae7584cf864a42f630a0f98e03c1d748a3b2956d89ad376d08102d51a801b"
+    }
+   ],
+   "status_sources": [
+    {
+     "url": "https://www.courtlistener.com/docket/70687026/state-of-california-v-us-department-of-health-and-human-services/?order_by=desc",
+     "retrieved_utc": "2026-11-24T12:17:25Z",
+     "sha256": "8a7ae7584cf864a42f630a0f98e03c1d748a3b2956d89ad376d08102d51a801b"
+    },
+    {
+     "url": "https://www.atg.wa.gov/news/news-releases/judge-blocks-sharing-wa-medicaid-data-immigration-enforcement",
+     "retrieved_utc": "2026-11-24T12:06:43Z",
+     "sha256": "5ce2438b29744a4e815a0b8791bcfb9edfcd78af91e59d4e5624fd48db6c9fa0"
+    },
+    {
+     "url": "https://portal.ct.gov/ag/press-releases/2025-press-releases/preliminary-relief-blocking-medicaid-data-from-being-used-for-immigration-enforcement",
+     "retrieved_utc": "2026-11-24T11:51:29Z",
+     "sha256": "c82dcf566d763ac83364cd3957f6991ca0ae656331ff863b962ee4e3689c9250"
+    }
+   ]
+  },
+  {
+   "suit_id": "S09",
+   "case_name": "State of New York et al. v. U.S. Department of Justice et al.",
+   "court": "D.R.I.",
+   "docket_number": "1:25-cv-00345-MSM-PAS",
+   "filed_date": "2025-07-21",
+   "subject_summary": "PRWORA \"federal public benefit\" reinterpretation notices (HHS, ED, DOL, DOJ, HUD programs)",
+   "plaintiff_states_via_attorney_general": [
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "HI",
+    "IL",
+    "ME",
+    "MD",
+    "MA",
+    "MI",
+    "MN",
+    "NV",
+    "NJ",
+    "NM",
+    "NY",
+    "OR",
+    "RI",
+    "VT",
+    "WA",
+    "WI",
+    "DC"
+   ],
+   "plaintiff_states_via_governor": [],
+   "connecticut_is_plaintiff": true,
+   "docket_page": "https://www.courtlistener.com/docket/70869382/state-of-new-york-v-us-department-of-justice/",
+   "court_record_sources": [
+    {
+     "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-rid-1_25-cv-00345/mods.xml",
+     "retrieved_utc": "2026-11-24T11:58:41Z",
+     "sha256": "2502a81cb8f16f0f2baf409991f720774c1b61f1ee18284522f94f2eed50ba01"
+    }
+   ],
+   "status_sources": [
+    {
+     "url": "https://www.courtlistener.com/docket/70869382/state-of-new-york-v-us-department-of-justice/?order_by=desc",
+     "retrieved_utc": "2026-11-24T12:45:09Z",
+     "sha256": "a28929767a32530e5fae51658fbcc3c0ea32dbb0d78250862754af8832f74797"
+    },
+    {
+     "url": "https://www.govinfo.gov/content/pkg/USCOURTS-rid-1_25-cv-00345/pdf/USCOURTS-rid-1_25-cv-00345-1.pdf",
+     "retrieved_utc": "2026-11-24T12:03:24Z",
+     "sha256": "ab0be47f9c110b2d150b5a66053f71dd88c760f316746f75c176ec29559b84dd"
+    }
+   ]
+  },
+  {
+   "suit_id": "S11",
+   "case_name": "State of Washington et al. v. U.S. Department of Health and Human Services et al.",
+   "court": "D. Or.",
+   "docket_number": "6:25-cv-01748-AA",
+   "filed_date": "2025-09-26",
+   "subject_summary": "Conditions on Personal Responsibility Education Program (PREP) grants",
+   "plaintiff_states_via_attorney_general": [
+    "WA",
+    "OR",
+    "MN",
+    "CO",
+    "CT",
+    "DE",
+    "HI",
+    "IL",
+    "ME",
+    "MD",
+    "MA",
+    "MI",
+    "NJ",
+    "NY",
+    "RI",
+    "WI",
+    "DC"
+   ],
+   "plaintiff_states_via_governor": [],
+   "connecticut_is_plaintiff": true,
+   "docket_page": "https://www.courtlistener.com/docket/71467786/state-of-washington-v-united-states-department-of-health-and-human/",
+   "court_record_sources": [
+    {
+     "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-ord-6_25-cv-01748/mods.xml",
+     "retrieved_utc": "2026-11-24T12:08:05Z",
+     "sha256": "7c0ffcaf0082b596cb2671b88e57eb05e7904e70268bc156e3908a74c8a6ed97"
+    },
+    {
+     "url": "https://agportal-s3bucket.s3.us-west-2.amazonaws.com/uploadedfiles/News%20Releases/09-Sept-2025/PREP%201748%20PLD%20Complaint%201%201.pdf?VersionId=3oYDEAWZ7vaI130WHkIcY2QAss78Gw7m",
+     "retrieved_utc": "2026-11-24T12:00:38Z",
+     "sha256": "8253faacf52a4251ea6f5517da39f28714981ced65ada091532b88f9c12755dc"
+    }
+   ],
+   "status_sources": [
+    {
+     "url": "https://www.courtlistener.com/docket/71467786/state-of-washington-v-united-states-department-of-health-and-human/?order_by=desc",
+     "retrieved_utc": "2026-11-24T12:18:56Z",
+     "sha256": "7c99c743c0158c1b6ba45c2b831a011b5bb3c0d9964803d4c2caf9fa2bd88872"
+    },
+    {
+     "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-ord-6_25-cv-01748/mods.xml",
+     "retrieved_utc": "2026-11-24T12:08:05Z",
+     "sha256": "7c0ffcaf0082b596cb2671b88e57eb05e7904e70268bc156e3908a74c8a6ed97"
+    }
+   ]
+  },
+  {
+   "suit_id": "S14",
+   "case_name": "State of New York et al. v. U.S. Department of Health and Human Services et al.",
+   "court": "D.R.I.",
+   "docket_number": "1:26-cv-00022",
+   "filed_date": "2026-01-13",
+   "subject_summary": "HHS grant-policy conditions on \"gender ideology\" (Title IX terms) across HHS, CMS, HRSA and SAMHSA funding",
+   "plaintiff_states_via_attorney_general": [
+    "NY",
+    "OR",
+    "CA",
+    "CO",
+    "DE",
+    "IL",
+    "MI",
+    "MN",
+    "NV",
+    "NM",
+    "RI",
+    "VT",
+    "WA"
+   ],
+   "plaintiff_states_via_governor": [],
+   "connecticut_is_plaintiff": false,
+   "docket_page": "https://www.courtlistener.com/docket/72136009/state-of-new-york-v-us-department-of-health-and-human-services/",
+   "court_record_sources": [
+    {
+     "url": "https://www.courtlistener.com/docket/72136009/state-of-new-york-v-us-department-of-health-and-human-services/?order_by=desc",
+     "retrieved_utc": "2026-11-24T12:24:27Z",
+     "sha256": "9337278273b0743a0a81d70cd07b491503c3b4520f493ffe907156fe63e1823d"
+    },
+    {
+     "url": "https://agportal-s3bucket.s3.us-west-2.amazonaws.com/Federal%20Litigation/01.pdf?VersionId=Q1gQsTi4kU30LhXNBUJo9vzNPdyrHcik",
+     "retrieved_utc": "2026-11-24T12:00:36Z",
+     "sha256": "f166e07af57f210ee3b8ec6ab4206c51b702bddc167bfd0f932b4041c1531d75"
+    }
+   ],
+   "status_sources": [
+    {
+     "url": "https://www.courtlistener.com/docket/72136009/state-of-new-york-v-us-department-of-health-and-human-services/?order_by=desc",
+     "retrieved_utc": "2026-11-24T12:24:27Z",
+     "sha256": "9337278273b0743a0a81d70cd07b491503c3b4520f493ffe907156fe63e1823d"
+    }
+   ]
+  },
+  {
+   "suit_id": "S15",
+   "case_name": "State of Illinois et al. v. Vought et al.",
+   "court": "N.D. Ill.",
+   "docket_number": "1:26-cv-01566",
+   "filed_date": "2026-02-11",
+   "subject_summary": "OMB directive targeting four states; HHS/CDC termination of more than $600 million in grants",
+   "plaintiff_states_via_attorney_general": [
+    "IL",
+    "CA",
+    "CO",
+    "MN"
+   ],
+   "plaintiff_states_via_governor": [],
+   "connecticut_is_plaintiff": false,
+   "docket_page": "https://www.courtlistener.com/docket/72265112/state-of-illinois-v-vought/",
+   "court_record_sources": [
+    {
+     "url": "https://www.courtlistener.com/docket/72265112/state-of-illinois-v-vought/?order_by=desc",
+     "retrieved_utc": "2026-11-24T12:14:21Z",
+     "sha256": "ffda25bad476de5fe578f72a1b61b20996d6da5c7d2300132fada807e865907e"
+    },
+    {
+     "url": "https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-files-lawsuit-over-trump-administrations-unlawful-directive-to-cut-more-than-600-million-in-federal-public-health-grants",
+     "retrieved_utc": "2026-11-24T12:10:02Z",
+     "sha256": "bd18cc731a51732c5fdbebb4103b251033f51a2db2b049360b90422cd5089ddc"
+    }
+   ],
+   "status_sources": [
+    {
+     "url": "https://www.courtlistener.com/docket/72265112/state-of-illinois-v-vought/?order_by=desc",
+     "retrieved_utc": "2026-11-24T12:14:21Z",
+     "sha256": "ffda25bad476de5fe578f72a1b61b20996d6da5c7d2300132fada807e865907e"
+    },
+    {
+     "url": "https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-issues-statement-on-preliminary-injunction-blocking-trump-administrations-unlawful-termination-of-over-600-million-in-federal-public-health-grants",
+     "retrieved_utc": "2026-11-24T12:10:05Z",
+     "sha256": "ecd775df4e7b2d78064d63f97b6f8bb486a611daf74bae75b246a2084713032d"
+    }
+   ]
+  },
+  {
+   "suit_id": "S22",
+   "case_name": "State of Oregon et al. v. Oz et al.",
+   "court": "D. Or.",
+   "docket_number": "6:26-cv-02435-AA",
+   "filed_date": "2026-11-05",
+   "subject_summary": "Threatened withholding of existing Medicaid funds from states that do not implement H.R. 1 work requirements (Spending Clause)",
+   "plaintiff_states_via_attorney_general": [
+    "OR",
+    "MN",
+    "NM",
+    "WA"
+   ],
+   "plaintiff_states_via_governor": [],
+   "connecticut_is_plaintiff": false,
+   "docket_page": "https://www.courtlistener.com/docket/75080659/state-of-oregon-v-oz/",
+   "court_record_sources": [
+    {
+     "url": "https://www.courtlistener.com/docket/75080659/state-of-oregon-v-oz/?order_by=desc",
+     "retrieved_utc": "2026-11-24T11:54:38Z",
+     "sha256": "016bc375fc23333a46649178720e4e3b0e31f2f31d30690d6407f024568d8e95"
+    }
+   ],
+   "status_sources": [
+    {
+     "url": "https://www.courtlistener.com/docket/75080659/state-of-oregon-v-oz/?order_by=desc",
+     "retrieved_utc": "2026-11-24T11:54:38Z",
+     "sha256": "016bc375fc23333a46649178720e4e3b0e31f2f31d30690d6407f024568d8e95"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "name": "Health-related suits by states against the federal government, Jan 2025 - Nov 2026 (current edition, December 2, 2026)",
+ "generated": "2026-12-02",
+ "notice": "Being named here is not a finding of wrongdoing. Facts come from records, each with its ID. VERIFIED = the record says it. UNDER REVIEW = not yet shown. 'David's account' = his statement. 'After' means order in time, not proven cause. A filing is not a finding. If you are named and something here is wrong, email [David Medeiros email removed]; corrections are added as dated addenda.",
+ "edition_note": "Current edition (Release R2, December 2, 2026). It repeats every row of the November 25, 2026 file and adds current fields; the November 25 file stays published as the historical edition: https://www.david-medeiros.com/datasets/national-crossref-state-suits-2026-11-25.json. Correction: in Massachusetts v. Oz the plaintiffs represent 26 jurisdictions, including the governors of Kentucky and Pennsylvania in their official capacities (fields plaintiff_jurisdictions_current, plaintiff_capacities_current).",
+ "roles_note": "The lawsuits are about Medicaid rules. The contractor crosswalk (same-owner data) lists separate roles: state Medicaid payment-side contractors and federal Medicare/Medicaid program-integrity contractors. A lawsuit, or an overlap between plaintiffs and a contractor's footprint, is not a finding of any conflict, misconduct or motive.",
+ "see_also": [
+  "https://www.david-medeiros.com/datasets/national-crossref-state-suits-2026-11-25.json",
+  "https://www.david-medeiros.com/federal-notice-2026-12-02/",
+  "https://www.david-medeiros.com/who-checks-the-checkers-2026-12-02/"
+ ],
+ "columns": [
+  "date_filed",
+  "case_name",
+  "docket_number",
+  "court",
+  "lead_states",
+  "plaintiff_states",
+  "topic",
+  "tag",
+  "plaintiff_jurisdictions_current",
+  "plaintiff_jurisdictions_count_current",
+  "plaintiff_capacities_current",
+  "correction_2026_12_02",
+  "source_current"
+ ],
+ "rowCount": 30,
+ "rows": [
+  {
+   "date_filed": "2026-11-05",
+   "case_name": "State of Oregon et al. v. Oz et al. (Medicaid work requirements, H.R. 1)",
+   "docket_number": "6:26-cv-02435-AA",
+   "court": "U.S. District Court, District of Oregon (Eugene Division); Judge Ann Aiken per Georgetown tracker",
+   "lead_states": "OR",
+   "plaintiff_states": "OR;MN;NM;WA",
+   "topic": "Medicaid expansion work requirement under H.R. 1 / Spending Clause (NFIB v. Sebelius); complaint, summary judgment and preliminary injunction motions filed same day",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2026-09-14",
+   "case_name": "New York v. Department of Homeland Security (public charge rule)",
+   "docket_number": "1:26-cv-07978",
+   "court": "S.D.N.Y.",
+   "lead_states": "NY",
+   "plaintiff_states": "NY;CA;CO;CT;DE;HI;IL;ME;MD;MA;MI;MN;NV;NJ;NM;OR;RI;VT;VA;WA;WI;DC",
+   "topic": "States challenge DHS 2026 public charge rule that lets officers deny green cards over use of benefits like Medicaid, food and housing aid.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2026-09-02",
+   "case_name": "Illinois v. U.S. Department of Health and Human Services (Medicaid/CHIP funding ban for transgender youth care)",
+   "docket_number": "1:26-cv-14051",
+   "court": "D. Mass.",
+   "lead_states": "IL;CA;CT;MD;MA",
+   "plaintiff_states": "IL;CA;CT;MD;MA;CO;DE;DC;HI;ME;MI;MN;NV;NJ;NY;OR;RI;VT;VA;WA;WI",
+   "topic": "States challenge a CMS final rule barring federal Medicaid and CHIP reimbursement for gender-affirming care for patients under 18 (Medicaid) or 19 (CHIP).",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2026-08-27",
+   "case_name": "New York v. U.S. Department of Health and Human Services (Title X family planning conditions)",
+   "docket_number": "1:26-cv-03405",
+   "court": "D. Md.",
+   "lead_states": "NY;MD;MA",
+   "plaintiff_states": "NY;MD;MA;CA;CO;CT;DE;HI;IL;ME;MI;MN;NV;NJ;NM;OR;RI;VT;VA;WA;WI",
+   "topic": "States sue to block new HHS conditions on Title X family planning grants, including DEI, nondiscrimination and contraception-related terms.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2026-08-03",
+   "case_name": "New York v. Administration for Children and Families (TANF data sharing)",
+   "docket_number": "1:26-cv-02726",
+   "court": "D.D.C.",
+   "lead_states": "NY",
+   "plaintiff_states": "NY;AZ;CA;CO;CT;DE;HI;IL;ME;MD;MA;MI;MN;NV;NJ;NM;OR;RI;VT;VA;WA;WI;DC",
+   "topic": "States challenge an ACF notice letting federal officials get TANF recipients personal data and share it with agencies like DHS.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2026-07-31",
+   "case_name": "California v. Kennedy (2027 ACA Notice of Benefit and Payment Parameters)",
+   "docket_number": "4:26-cv-07991",
+   "court": "N.D. Cal.",
+   "lead_states": "CA;NJ",
+   "plaintiff_states": "CA;NJ;AZ;CO;CT;DE;IL;ME;MD;MA;MI;MN;NV;NM;NY;OR;RI;VT;VA;WA;WI",
+   "topic": "States challenge the 2027 ACA payment rule that expands catastrophic plans, allows higher out-of-pocket limits and reinstates provisions a court vacated.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2026-06-29",
+   "case_name": "Massachusetts v. Oz (Medicaid work requirements interim final rule)",
+   "docket_number": "1:26-cv-12962",
+   "court": "D. Mass.",
+   "lead_states": "MA;CA;NJ",
+   "plaintiff_states": "MA;CA;NJ;AZ;CO;CT;DE;DC;HI;IL;ME;MD;MI;MN;NV;NM;NY;NC;OR;RI;VT;VA;WA;WI",
+   "topic": "States challenge CMS interim final rule on Medicaid work requirements, mainly its narrowed medically frail exemption.",
+   "tag": "VERIFIED",
+   "plaintiff_jurisdictions_current": "AZ;CA;CO;CT;DE;DC;HI;IL;KY;ME;MD;MA;MI;MN;NV;NJ;NM;NY;NC;OR;PA;RI;VT;VA;WA;WI",
+   "plaintiff_jurisdictions_count_current": 26,
+   "plaintiff_capacities_current": {
+    "attorney_general_plaintiffs": "23 states and the District of Columbia (the 24 codes in plaintiff_states)",
+    "KY": "Office of Governor ex rel Andy Beshear (official capacity)",
+    "PA": "Josh Shapiro, Governor (official capacity)"
+   },
+   "correction_2026_12_02": "The 24-code plaintiff_states value above left out Kentucky and Pennsylvania. The caption of the original complaint (Doc. 1, filed June 29, 2026, physical page 1) also names the Kentucky Governor's office and the Pennsylvania Governor in their official capacities: 26 jurisdictions (25 states and DC). plaintiff_states is kept as first published; read plaintiff_jurisdictions_current.",
+   "source_current": {
+    "document": "Massachusetts v. Oz, 1:26-cv-12962 (D. Mass.), Doc. 1, original complaint, caption, physical page 1",
+    "url": "https://www.doj.state.or.us/wp-content/uploads/2026/06/Final-Complaint-.pdf",
+    "sha256": "412c0e7a70352747a9ddb14fd6423a0c15f10a14d46cd846696c768966990127"
+   }
+  },
+  {
+   "date_filed": "2026-06-10",
+   "case_name": "Maryland v. Hegseth (anti-DEI terms in federal contracts, EO 14398)",
+   "docket_number": "1:26-cv-02322",
+   "court": "D. Md.",
+   "lead_states": "MD",
+   "plaintiff_states": "MD;CA;CO;CT;DC;HI;IL;ME;MA;MI;MN;NV;NJ;NM;OR;RI;VT;VA;WA;WI",
+   "topic": "States challenge new contract terms implementing the March 2026 order on DEI by federal contractors, citing no notice and comment and vague penalties.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2026-03-02",
+   "case_name": "Minnesota v. Oz (CMS deferral of $243M Medicaid payments)",
+   "docket_number": "0:26-cv-01701",
+   "court": "D. Minn.",
+   "lead_states": "MN",
+   "plaintiff_states": "MN",
+   "topic": "Minnesota (AG Ellison and DHS Commissioner Gandhi) sues over CMS deferral of Medicaid payments, about $243M of $259M withheld, alleging due process and APA violations.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2026-02-24",
+   "case_name": "Arizona v. Kennedy (childhood immunization schedule and ACIP)",
+   "docket_number": "3:26-cv-1609",
+   "court": "N.D. Cal.",
+   "lead_states": "AZ;CA",
+   "plaintiff_states": "AZ;CA;CO;CT;DE;ME;MD;MI;MN;NJ;NM;OR;RI;WI",
+   "topic": "States challenge the Jan. 5, 2026 CDC decision memo demoting seven childhood vaccines and Kennedy replacement of the ACIP.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2026-02-11",
+   "case_name": "Illinois v. Vought",
+   "docket_number": "1:26-cv-01566 (N.D. Ill.); appeal 26-2311 per tracker only",
+   "court": "U.S. District Court, N.D. Illinois",
+   "lead_states": "IL",
+   "plaintiff_states": "IL;CA;CO;MN",
+   "topic": "Four states sue over an OMB directive to cut more than $600 million in CDC public health grants.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2026-01-13",
+   "case_name": "New York v. U.S. Department of Health and Human Services (transgender funding conditions)",
+   "docket_number": "1:26-cv-00022",
+   "court": "U.S. District Court, D. Rhode Island",
+   "lead_states": "NY",
+   "plaintiff_states": "NY;CA;CO;DE;IL;MI;MN;NV;OR;RI;VT;WA;NM",
+   "topic": "States challenge HHS policy conditioning federal funding on certifying compliance with an executive order that excludes transgender people.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2026-01-08",
+   "case_name": "New York v. Administration for Children and Families",
+   "docket_number": "1:26-cv-00172",
+   "court": "U.S. District Court, S.D. New York",
+   "lead_states": "NY",
+   "plaintiff_states": "NY;CA;CO;IL;MN",
+   "topic": "Five states sue to stop a freeze of over $10 billion in child care, TANF and social services block grant funds.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-12-23",
+   "case_name": "Oregon v. Kennedy",
+   "docket_number": "6:25-cv-02409",
+   "court": "U.S. District Court, D. Oregon",
+   "lead_states": "OR;NY",
+   "plaintiff_states": "OR;CA;CO;CT;DE;DC;IL;ME;MD;MA;MI;MN;NJ;NM;NY;RI;VT;WA;WI",
+   "topic": "States challenge an HHS declaration that gender-affirming care for minors is unsafe and a basis to exclude providers from Medicare and Medicaid.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-09-26",
+   "case_name": "Washington v. U.S. Department of Health and Human Services (PREP sex education)",
+   "docket_number": "6:25-cv-01748",
+   "court": "U.S. District Court, D. Oregon",
+   "lead_states": "WA;OR;MN",
+   "plaintiff_states": "WA;OR;MN;CO;CT;DC;DE;HI;IL;MA;MD;ME;MI;NJ;NY;RI;WI",
+   "topic": "States sue HHS over threats to pull teen sexual health education (PREP/SRAE) funding unless gender-identity language is removed.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-08-01",
+   "case_name": "Commonwealth of Massachusetts et al. v. Trump et al. (EO 14187 'Denial of Care' order and DOJ actions on gender-affirming care)",
+   "docket_number": "1:25-cv-12162",
+   "court": "U.S. District Court, District of Massachusetts",
+   "lead_states": "MA;CA;NY",
+   "plaintiff_states": "MA;CA;NY;CT;IL;DE;DC;HI;ME;MD;MI;NV;NJ;NM;RI;WI;VT (Vermont joined 2026-07-06 per Vermont AGO)",
+   "topic": "Gender-affirming care for under-19s: EO 14187 and DOJ memoranda/subpoena threats to providers (health care access)",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-07-29",
+   "case_name": "California v. U.S. Department of Health and Human Services (Planned Parenthood Defund Provision)",
+   "docket_number": "1:25-cv-12118",
+   "court": "U.S. District Court, D. Massachusetts",
+   "lead_states": "CA;CT;NY",
+   "plaintiff_states": "CA;CT;NY;CO;DE;HI;IL;ME;MD;MA;MI;MN;NV;NJ;NM;NC;OR;RI;VT;WA;WI;DC",
+   "topic": "States challenge the 2025 reconciliation law's provision barring Medicaid payments to Planned Parenthood health centers.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-07-21",
+   "case_name": "New York v. U.S. Department of Justice (PRWORA public benefits reinterpretation)",
+   "docket_number": "1:25-cv-00345",
+   "court": "U.S. District Court, D. Rhode Island (inferred from 'rid' court code in Oregon tracker links; not stated in release)",
+   "lead_states": "NY",
+   "plaintiff_states": "NY;AZ;CA;CO;CT;HI;IL;ME;MD;MA;MI;MN;NV;NJ;NM;OR;RI;VT;WA;WI;DC",
+   "topic": "States challenge new federal rules reinterpreting PRWORA to require immigration verification for programs such as Head Start and health centers.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-07-17",
+   "case_name": "California v. Centers for Medicare and Medicaid Services (ACA marketplace rule)",
+   "docket_number": "1:25-cv-12019",
+   "court": "U.S. District Court, D. Massachusetts",
+   "lead_states": "CA;MA;NJ",
+   "plaintiff_states": "CA;MA;NJ;AZ;CO;CT;DE;IL;MD;ME;MI;MN;NV;NM;NY;OR;RI;VT;WA;WI",
+   "topic": "States challenge a 2025 HHS/CMS ACA marketplace rule that adds enrollment barriers and excludes gender-affirming care as an essential health benefit.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-07-01",
+   "case_name": "California v. U.S. Department of Health and Human Services (Medicaid data sharing with DHS/ICE)",
+   "docket_number": "3:25-cv-05536",
+   "court": "U.S. District Court, N.D. California",
+   "lead_states": "CA",
+   "plaintiff_states": "CA;AZ;CO;CT;DE;HI;IL;MA;ME;MD;MI;MN;NV;NJ;NM;NY;OR;RI;VT;WA",
+   "topic": "States sue over HHS giving DHS personal Medicaid data for immigration enforcement.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-06-24",
+   "case_name": "State of New Jersey et al. v. Office of Management and Budget et al. (grant terminations incl. public health grants)",
+   "docket_number": "1:25-cv-11816 (D. Mass.); appeal 1st Cir. No. 26-2210",
+   "court": "U.S. District Court, District of Massachusetts (Judge Indira Talwani per Georgetown tracker)",
+   "lead_states": "NJ;MA;NY",
+   "plaintiff_states": "NJ;MA;NY;AZ;CA;CO;CT;DE;DC;HI;IL;ME;MD;MI;MN;NV;NM;OR;RI;VT;WI",
+   "topic": "Termination of billions in federal grants (including public health grants) using the 2 CFR 200.340 'agency priorities' clause; APA",
+   "tag": "UNDER REVIEW"
+  },
+  {
+   "date_filed": "2025-05-05",
+   "case_name": "State of New York v. Kennedy (HHS dismantling / restructuring)",
+   "docket_number": "1:25-cv-00196",
+   "court": "D.R.I.",
+   "lead_states": "NY;RI;WA",
+   "plaintiff_states": "NY;AZ;CA;CO;CT;DE;HI;IL;ME;MD;MI;MN;NJ;NM;OR;RI;VT;WA;WI;DC",
+   "topic": "States sue to stop HHS March 2025 restructuring that cut about 10,000 jobs and shuttered offices.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-04-04",
+   "case_name": "Commonwealth of Massachusetts v. Kennedy (NIH grant terminations and delays)",
+   "docket_number": "1:25-cv-10814",
+   "court": "D. Mass.",
+   "lead_states": "CA;MD;MA;WA",
+   "plaintiff_states": "MA;CA;MD;WA;AZ;CO;DE;HI;MN;NV;NJ;NM;NY;OR;RI;WI",
+   "topic": "States challenge NIH grant terminations, delays in grant review, and unpublishing of funding notices.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-04-01",
+   "case_name": "State of Colorado v. U.S. Department of Health and Human Services (public health grant terminations)",
+   "docket_number": "1:25-cv-00121",
+   "court": "D.R.I.",
+   "lead_states": "CA;CO;MN;RI;WA",
+   "plaintiff_states": "NY;AZ;CA;CO;CT;DE;HI;IL;ME;MD;MA;MI;MN;NV;NJ;NM;NC;OR;RI;WA;WI;DC",
+   "topic": "States challenge HHS clawback of about $11 billion in public health, mental health and addiction grants.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-03-06",
+   "case_name": "State of Maryland v. U.S. Department of Agriculture (probationary employee firings)",
+   "docket_number": "1:25-cv-00748",
+   "court": "D. Md.",
+   "lead_states": "MD;MN;DC",
+   "plaintiff_states": "MD;MN;DC;AZ;CA;CO;CT;DE;HI;IL;MA;MI;NV;NJ;NM;NY;OR;RI;VT;WI",
+   "topic": "States sue over mass firings of federal probationary employees without the required advance notice to states.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-02-10",
+   "case_name": "Commonwealth of Massachusetts v. National Institutes of Health (indirect cost cap)",
+   "docket_number": "1:25-cv-10338",
+   "court": "D. Mass.",
+   "lead_states": "MA;IL;MI",
+   "plaintiff_states": "MA;IL;MI;AZ;CA;CT;CO;DE;HI;ME;MD;MN;NV;NJ;NM;NY;NC;OR;RI;VT;WA;WI",
+   "topic": "States sue to block NIH's across-the-board 15 percent cap on indirect research cost reimbursements.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-02-07",
+   "case_name": "State of Washington v. Trump (gender-affirming care executive order)",
+   "docket_number": "2:25-cv-00244",
+   "court": "W.D. Wash.",
+   "lead_states": "WA",
+   "plaintiff_states": "WA;MN;OR",
+   "topic": "Three states challenge Trump order cutting grants to institutions providing gender-affirming care to anyone under 19.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-01-28",
+   "case_name": "State of New York v. Trump (OMB funding freeze memo)",
+   "docket_number": "1:25-cv-00039",
+   "court": "D.R.I.",
+   "lead_states": "NY;CA;IL;MA;NJ;RI",
+   "plaintiff_states": "NY;CA;IL;MA;NJ;RI;AZ;CO;CT;DE;HI;ME;MD;MI;MN;NV;NM;NC;OR;VT;WA;WI;DC",
+   "topic": "States challenge the OMB January 2025 memo freezing federal grants, loans and assistance.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-01-21",
+   "case_name": "State of Washington v. Trump (birthright citizenship executive order)",
+   "docket_number": "2:25-cv-00127",
+   "court": "W.D. Wash.",
+   "lead_states": "WA",
+   "plaintiff_states": "WA;AZ;IL;OR",
+   "topic": "Four states challenge the executive order ending birthright citizenship for children of certain parents.",
+   "tag": "VERIFIED"
+  },
+  {
+   "date_filed": "2025-01-21",
+   "case_name": "State of New Jersey v. Trump (birthright citizenship executive order)",
+   "docket_number": "1:25-cv-10139",
+   "court": "D. Mass.",
+   "lead_states": "NJ;MA",
+   "plaintiff_states": "NJ;MA;CA;CO;CT;DE;HI;ME;MD;MI;MN;NV;NM;NY;NC;RI;VT;WI;DC",
+   "topic": "Nineteen states and DC plus San Francisco challenge the birthright citizenship executive order as violating the 14th Amendment.",
+   "tag": "VERIFIED"
+  }
+ ]
+}

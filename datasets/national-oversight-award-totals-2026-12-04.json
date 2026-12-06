@@ -1,0 +1,149 @@
+{
+ "name": "National oversight funding: five federal award totals, October 1, 2020 - November 21, 2026",
+ "publisher": "David D. Medeiros, National Public-Interest Evidence Archive",
+ "datePublished": "2026-12-04",
+ "source": "USAspending.gov official API (award and transaction records), read 2026-12-04",
+ "notice": "Signed federal action obligations for regional or national contracts. They are not state shares, care delivered, contractor profit, government loss or a false claim, and the five awards are not added together. Federal fiscal year 2027 is partial (it starts October 1, 2026). Medicare recovery-audit regions are not state Medicaid recovery-audit contracts. A filing is not a finding; a shared owner is not proof of wrongdoing.",
+ "pages": [
+  "https://www.david-medeiros.com/same-owner/national-2026-11-21/",
+  "https://www.david-medeiros.com/businesses/peraton/",
+  "https://www.david-medeiros.com/businesses/cotiviti/"
+ ],
+ "rowCount": 5,
+ "rows": [
+  {
+   "award_id": "HHSM500T0001",
+   "recipient": "SAFEGUARD SERVICES LLC",
+   "awarding_agency": "Department of Health and Human Services",
+   "awarding_office": "Centers for Medicare and Medicaid Services",
+   "description_on_usaspending": "IGF::OT::IGF  UPIC TASK ORDER AWARD TO COMBAT FRAUD, WASTE AND ABUSE IN THE NORTH-EASTERN JURISDICTION",
+   "period_of_performance": [
+    "2016-11-01",
+    "2027-10-31"
+   ],
+   "window": [
+    "2020-10-01",
+    "2026-11-21"
+   ],
+   "action_obligations_in_window_usd": 182206139.28,
+   "actions_in_window": 23,
+   "action_obligations_by_federal_fiscal_year_usd": {
+    "FY2021": 21011634.84,
+    "FY2022": 23019884.4,
+    "FY2023": 23467487.84,
+    "FY2024": 24245272.21,
+    "FY2025": 25675937.69,
+    "FY2026": 29360654.23,
+    "FY2027": 35425268.07
+   },
+   "total_obligation_all_years_usd": 254504920.5,
+   "award_page": "https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530",
+   "api_record": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530/",
+   "api_transactions": "https://api.usaspending.gov/api/v2/transactions/ (award_id CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530)"
+  },
+  {
+   "award_id": "HHSM500T0002",
+   "recipient": "SAFEGUARD SERVICES LLC",
+   "awarding_agency": "Department of Health and Human Services",
+   "awarding_office": "Centers for Medicare and Medicaid Services",
+   "description_on_usaspending": "IGF::CT::IGF TASK ORDER AWARD FOR UPIC SOUTHEASTERN JURSIDICTION",
+   "period_of_performance": [
+    "2017-08-04",
+    "2027-02-17"
+   ],
+   "window": [
+    "2020-10-01",
+    "2026-11-21"
+   ],
+   "action_obligations_in_window_usd": 201662093.3,
+   "actions_in_window": 20,
+   "action_obligations_by_federal_fiscal_year_usd": {
+    "FY2021": 28307451.85,
+    "FY2022": 29059714.95,
+    "FY2023": 31467009.0,
+    "FY2024": 32470470.56,
+    "FY2025": 35232976.05,
+    "FY2026": 45124470.89
+   },
+   "total_obligation_all_years_usd": 275468570.3,
+   "award_page": "https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530",
+   "api_record": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530/",
+   "api_transactions": "https://api.usaspending.gov/api/v2/transactions/ (award_id CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530)"
+  },
+  {
+   "award_id": "75FCMC25CJ006",
+   "recipient": "COTIVITI GOV SERVICES, LLC",
+   "awarding_agency": "Department of Health and Human Services",
+   "awarding_office": "Centers for Medicare and Medicaid Services",
+   "description_on_usaspending": "RECOVERY AUDIT CONTRACTOR REGION 3",
+   "period_of_performance": [
+    "2025-05-01",
+    "2033-10-30"
+   ],
+   "window": [
+    "2020-10-01",
+    "2026-11-21"
+   ],
+   "action_obligations_in_window_usd": 10635371.19,
+   "actions_in_window": 4,
+   "action_obligations_by_federal_fiscal_year_usd": {
+    "FY2025": 10635371.19,
+    "FY2026": 0
+   },
+   "total_obligation_all_years_usd": 10635371.19,
+   "award_page": "https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE-",
+   "api_record": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE-/",
+   "api_transactions": "https://api.usaspending.gov/api/v2/transactions/ (award_id CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE-)"
+  },
+  {
+   "award_id": "75FCMC25CJ007",
+   "recipient": "COTIVITI GOV SERVICES, LLC",
+   "awarding_agency": "Department of Health and Human Services",
+   "awarding_office": "Centers for Medicare and Medicaid Services",
+   "description_on_usaspending": "SEE ATTACHMENT J.1 STATEMENT OF WORK (SOW)",
+   "period_of_performance": [
+    "2025-05-01",
+    "2033-10-30"
+   ],
+   "window": [
+    "2020-10-01",
+    "2026-11-21"
+   ],
+   "action_obligations_in_window_usd": 10265674.05,
+   "actions_in_window": 4,
+   "action_obligations_by_federal_fiscal_year_usd": {
+    "FY2025": 10265674.05,
+    "FY2026": 0
+   },
+   "total_obligation_all_years_usd": 10265674.05,
+   "award_page": "https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ007_7530_-NONE-_-NONE-",
+   "api_record": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_75FCMC25CJ007_7530_-NONE-_-NONE-/",
+   "api_transactions": "https://api.usaspending.gov/api/v2/transactions/ (award_id CONT_AWD_75FCMC25CJ007_7530_-NONE-_-NONE-)"
+  },
+  {
+   "award_id": "75FCMC25CJ008",
+   "recipient": "COTIVITI GOV SERVICES, LLC",
+   "awarding_agency": "Department of Health and Human Services",
+   "awarding_office": "Centers for Medicare and Medicaid Services",
+   "description_on_usaspending": "RECOVERY AUDIT CONTRACTOR REGION 5",
+   "period_of_performance": [
+    "2025-05-01",
+    "2033-10-30"
+   ],
+   "window": [
+    "2020-10-01",
+    "2026-11-21"
+   ],
+   "action_obligations_in_window_usd": 3908792.14,
+   "actions_in_window": 4,
+   "action_obligations_by_federal_fiscal_year_usd": {
+    "FY2025": 3908792.14,
+    "FY2026": 0
+   },
+   "total_obligation_all_years_usd": 3908792.14,
+   "award_page": "https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "api_record": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-/",
+   "api_transactions": "https://api.usaspending.gov/api/v2/transactions/ (award_id CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-)"
+  }
+ ]
+}

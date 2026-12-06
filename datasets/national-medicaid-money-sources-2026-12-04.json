@@ -1,0 +1,157 @@
+{
+ "publisher": "David D. Medeiros, National Public-Interest Evidence Archive",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "built": "2026-12-04",
+ "release": "NATMONEY1",
+ "page": "https://www.david-medeiros.com/national-medicaid-money/",
+ "neutral_note": "These are public federal figures, shown as published. A spending total is not a finding about any state, office, company or person; being paid federal money is not proof of wrongdoing. A records request is a question, and a filing is not a finding.",
+ "name": "Source register: every public file used, URL, download date, SHA-256 (December 4, 2026, Release NATMONEY1)",
+ "method": "SHA-256 computed by script from each downloaded file.",
+ "columns": [
+  "local_file",
+  "source_url",
+  "description",
+  "downloaded",
+  "sha256",
+  "bytes"
+ ],
+ "rowCount": 17,
+ "rows": [
+  {
+   "local_file": "raw\\cms64_fmr\\medicaid-financial-management-data.7kua-37xz.csv",
+   "source_url": "https://download.medicaid.gov/data/medicaid-financial-management-data.7kua-37xz.csv",
+   "description": "CMS, Medicaid Financial Management Data (CMS-64 via MBES/CBES), data.medicaid.gov dataset 5b19d1d4 (FY2016 only in this file)",
+   "downloaded": "2026-12-04",
+   "sha256": "62f3bf236987aa814966d315c669a3fa4863a1ff52ccd08c95a84d8bed12b9ae",
+   "bytes": 2022900
+  },
+  {
+   "local_file": "raw\\cms64_fmr\\medicaid-financial-management-data-national-totals.h7at-haku.csv",
+   "source_url": "https://download.medicaid.gov/data/medicaid-financial-management-data-national-totals.h7at-haku.csv",
+   "description": "CMS, Medicaid Financial Management Data - National Totals (FY2016)",
+   "downloaded": "2026-12-04",
+   "sha256": "87294e6fdfdcc71a4232a38496104e1a4811df3b4ad0c96a61404e44a5b999e7",
+   "bytes": 27218
+  },
+  {
+   "local_file": "raw\\cms64_fmr\\data-medicaid-gov-catalog-20261204.json",
+   "source_url": "https://data.medicaid.gov/api/1/metastore/schemas/dataset/items?show-reference-ids=false",
+   "description": "data.medicaid.gov catalog (565 datasets) read Dec 4, 2026",
+   "downloaded": "2026-12-04",
+   "sha256": "e366f7c635f357ed960ab99537b05623ac8ac8c3cae1ea6f78a25cdadf8c03e4",
+   "bytes": 1189805
+  },
+  {
+   "local_file": "raw\\cms_1915c\\1915c-waiver-2020-2022-01162025.csv",
+   "source_url": "https://download.medicaid.gov/data/1915c-waiver-2020-2022-01162025.csv",
+   "description": "CMS, Section 1915(c) waiver program participants (T-MSIS TAF), 2020-2022",
+   "downloaded": "2026-12-04",
+   "sha256": "cbb4d3633fa0d3b1862136d6829e2d610c82c89fe4ca9d6777e901ede4c7b3a9",
+   "bytes": 46030
+  },
+  {
+   "local_file": "raw\\macpac\\zips\\EXHIBIT-16-FY-2024.xlsx",
+   "source_url": "https://www.macpac.gov/wp-content/uploads/2026/01/EXHIBIT-16.-Medicaid-Spending-by-State-Category-and-Source-of-Funds-FY-2024.xlsx",
+   "description": "MACPAC MACStats Excel files (CMS-64 FMR analysis), edition 2024",
+   "downloaded": "2026-12-04",
+   "sha256": "eb3a2538412abf53fc9e13071d9cf9236246207e895dbe45b7bf5a0cf0bd56f1",
+   "bytes": 33753
+  },
+  {
+   "local_file": "raw\\macpac\\zips\\EXHIBIT-31-FY-2024.xlsx",
+   "source_url": "https://www.macpac.gov/wp-content/uploads/2026/02/EXHIBIT-31.-Total-Medicaid-Administrative-Spending-by-State-and-Category-FY-2024.xlsx",
+   "description": "MACPAC MACStats Excel files (CMS-64 FMR analysis), edition 2024",
+   "downloaded": "2026-12-04",
+   "sha256": "50162a393564ba6e8cdf09d386ae8f25ac870a64b9887980895958d89a5d8468",
+   "bytes": 30454
+  },
+  {
+   "local_file": "raw\\macpac\\zips\\macstats_2015.zip",
+   "source_url": "https://www.macpac.gov/wp-content/uploads/archive/2015%20MACStats%20Excel%20Files.zip",
+   "description": "MACPAC MACStats Excel files (CMS-64 FMR analysis), edition 2015",
+   "downloaded": "2026-12-04",
+   "sha256": "6176156a6f3a411bae6d4fbc53f76c92b4790a144ce5d85ffd77a397dcb43cfd",
+   "bytes": 1518905
+  },
+  {
+   "local_file": "raw\\macpac\\zips\\macstats_2016.zip",
+   "source_url": "https://www.macpac.gov/wp-content/uploads/archive/2016%20MACStats%20Excel%20Files.zip",
+   "description": "MACPAC MACStats Excel files (CMS-64 FMR analysis), edition 2016",
+   "downloaded": "2026-12-04",
+   "sha256": "1efc4e55a293c5b947547fa698de58ace2797c0dbc482f14cf1d9a43f6c07ab1",
+   "bytes": 1230373
+  },
+  {
+   "local_file": "raw\\macpac\\zips\\macstats_2017.zip",
+   "source_url": "https://www.macpac.gov/wp-content/uploads/archive/2017%20MACStats%20Excel%20Files.zip",
+   "description": "MACPAC MACStats Excel files (CMS-64 FMR analysis), edition 2017",
+   "downloaded": "2026-12-04",
+   "sha256": "51b4547d99e581301bd93ca28ee6532ec1c40a177d355ea3e66772da45493755",
+   "bytes": 1567984
+  },
+  {
+   "local_file": "raw\\macpac\\zips\\macstats_2018.zip",
+   "source_url": "https://www.macpac.gov/wp-content/uploads/archive/2018%20MACStats%20Excel%20Files.zip",
+   "description": "MACPAC MACStats Excel files (CMS-64 FMR analysis), edition 2018",
+   "downloaded": "2026-12-04",
+   "sha256": "56e7e0defa65c70724923887100c96b5bf2b6f4de27a84b6b3666590802b0755",
+   "bytes": 1375721
+  },
+  {
+   "local_file": "raw\\macpac\\zips\\macstats_2019.zip",
+   "source_url": "https://www.macpac.gov/wp-content/uploads/archive/2019%20MACStats%20Excel%20Files.zip",
+   "description": "MACPAC MACStats Excel files (CMS-64 FMR analysis), edition 2019",
+   "downloaded": "2026-12-04",
+   "sha256": "129ea724aee2532a08f240123c290147b00107498a5c760c70e54ef4f420db6e",
+   "bytes": 2563902
+  },
+  {
+   "local_file": "raw\\macpac\\zips\\macstats_2020.zip",
+   "source_url": "https://www.macpac.gov/wp-content/uploads/archive/2020%20MACStats%20Excel%20Files.zip",
+   "description": "MACPAC MACStats Excel files (CMS-64 FMR analysis), edition 2020",
+   "downloaded": "2026-12-04",
+   "sha256": "ff45f89a2f158d322200285602a2843cb502c34a09be90ec8e3fa64c41b0fd72",
+   "bytes": 1473293
+  },
+  {
+   "local_file": "raw\\macpac\\zips\\macstats_2021.zip",
+   "source_url": "https://www.macpac.gov/wp-content/uploads/archive/2021%20MACStats%20Excel%20Files.zip",
+   "description": "MACPAC MACStats Excel files (CMS-64 FMR analysis), edition 2021",
+   "downloaded": "2026-12-04",
+   "sha256": "517fd30a4d6703a9aaf5073ae449aa23027a0638ef09ed2e70c1a03b6328d345",
+   "bytes": 1615617
+  },
+  {
+   "local_file": "raw\\macpac\\zips\\macstats_2022.zip",
+   "source_url": "https://www.macpac.gov/wp-content/uploads/archive/2022%20MACStats%20Excel%20files.zip",
+   "description": "MACPAC MACStats Excel files (CMS-64 FMR analysis), edition 2022",
+   "downloaded": "2026-12-04",
+   "sha256": "2a57d85854f57cc9d908af73a312a0ecdec4db72cedd2bfb51b6bbc66028b636",
+   "bytes": 1509916
+  },
+  {
+   "local_file": "raw\\macpac\\zips\\macstats_2023.zip",
+   "source_url": "https://www.macpac.gov/wp-content/uploads/archive/2023%20MACStats%20Excel%20files.zip",
+   "description": "MACPAC MACStats Excel files (CMS-64 FMR analysis), edition 2023",
+   "downloaded": "2026-12-04",
+   "sha256": "15087ead0a1b2b9050eeab2c28cca85d02c7494f243d7e73f7fcfdc260a64a3e",
+   "bytes": 1469762
+  },
+  {
+   "local_file": "raw\\macpac\\zips\\macstats_2024.zip",
+   "source_url": "https://www.macpac.gov/wp-content/uploads/2026/02/2024-MACStats-Excel-Files.zip",
+   "description": "MACPAC MACStats Excel files (CMS-64 FMR analysis), edition 2024",
+   "downloaded": "2026-12-04",
+   "sha256": "83dc60c16e4115c0765d876a23f5675b5e4c43fa78a4d96aa5c6b19732ba3c09",
+   "bytes": 1489571
+  },
+  {
+   "local_file": "raw/usaspending/*.json (632 files, each SHA-256 in raw/usaspending/RECEIPTS.csv)",
+   "source_url": "https://api.usaspending.gov/api/v2/",
+   "description": "USAspending.gov API v2: spending_by_geography (assistance listings 93.778, 93.775) and spending_by_category/recipient (contracts A-D)",
+   "downloaded": "2026-12-04",
+   "sha256": "bdd5ada3c13c6e1978a251a47c44c193c2e432684f366d623debeae75eba94b6",
+   "bytes": 333328
+  }
+ ]
+}

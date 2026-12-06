@@ -1,0 +1,788 @@
+{
+ "name": "Cross-reference map (December 2, 2026)",
+ "release": "FOI2",
+ "generated": "2026-12-02T05:58:43-05:00",
+ "site": "https://www.david-medeiros.com",
+ "notice": "A filing is not a finding. Built only from this site's own files: sizes and SHA-256 are of the bytes served on December 2, 2026 (the live stream grows).",
+ "counts": {
+  "datasets": 15,
+  "case_files": 13,
+  "pages": 16,
+  "clocks": 3,
+  "routes": 9,
+  "edges": 49
+ },
+ "datasets": [
+  {
+   "id": "res:datasets/care-vs-code-2026-11-23.json",
+   "kind": "dataset",
+   "title": "Care vs. code (56 jurisdictions)",
+   "url": "https://www.david-medeiros.com/datasets/care-vs-code-2026-11-23.json",
+   "bytes": 265522,
+   "sha256": "f52b4c4d8bb588f94802fcc734559e6157ed43c31e741f2ce2c42e701798e004",
+   "rows": 56,
+   "holds": "Medicaid care money versus claims-system (IT) money by jurisdiction",
+   "routes_to": [
+    "route:senate-finance",
+    "route:house-ec",
+    "route:omb-cms"
+   ]
+  },
+  {
+   "id": "res:datasets/same-owner-national-2026-11-21.json",
+   "kind": "dataset",
+   "title": "Same owner on both sides (56 jurisdictions)",
+   "url": "https://www.david-medeiros.com/datasets/same-owner-national-2026-11-21.json",
+   "bytes": 189611,
+   "sha256": "1baceb001cd0a3d495324f8877f4c4a6f01056d57b7b3571b9ba06f4fbcf5c67",
+   "rows": 56,
+   "holds": "Veritas Capital companies on the payment and fraud-checking sides",
+   "routes_to": [
+    "route:doj-atr-pcsf",
+    "route:doj-civ-fraud-hhs-oig",
+    "route:hsgac-house-oversight"
+   ]
+  },
+  {
+   "id": "res:datasets/national-crossref-same-owner-places-2026-11-25.json",
+   "kind": "dataset",
+   "title": "Same-owner places, corrected UPIC regions",
+   "url": "https://www.david-medeiros.com/datasets/national-crossref-same-owner-places-2026-11-25.json",
+   "bytes": 6544,
+   "sha256": "931911619221567b6adb4ef70adf4c7fdde2a07d70b8d1255775d0546683ddee",
+   "rows": 16,
+   "holds": "Places and UPIC regions (COR6 correction Nov 29)",
+   "routes_to": [
+    "route:doj-atr-pcsf"
+   ]
+  },
+  {
+   "id": "res:datasets/closed-loop-map-2026-11-23.json",
+   "kind": "dataset",
+   "title": "Closed-loop map",
+   "url": "https://www.david-medeiros.com/datasets/closed-loop-map-2026-11-23.json",
+   "bytes": 598441,
+   "sha256": "a530e29defc9ba601325330854549446c0a36c968a6d00a2bcd623844b45b7fc",
+   "rows": 518,
+   "holds": "Who runs claims, recovery, fraud checks and records in each state",
+   "routes_to": [
+    "route:doj-atr-pcsf",
+    "route:senate-finance"
+   ]
+  },
+  {
+   "id": "res:datasets/closed-loop-owners-2026-11-23.json",
+   "kind": "dataset",
+   "title": "Closed-loop owners",
+   "url": "https://www.david-medeiros.com/datasets/closed-loop-owners-2026-11-23.json",
+   "bytes": 24433,
+   "sha256": "327f9c6759d3fd8e669cb2b96bf80aec7f2299b92b5a839e656d05647127246b",
+   "rows": 51,
+   "holds": "Owners of those companies",
+   "routes_to": [
+    "route:doj-atr-pcsf"
+   ]
+  },
+  {
+   "id": "res:datasets/federal-timeline-update-2026-11-23.json",
+   "kind": "dataset",
+   "title": "Federal timeline (Nov 23 update)",
+   "url": "https://www.david-medeiros.com/datasets/federal-timeline-update-2026-11-23.json",
+   "bytes": 2612587,
+   "sha256": "86e5d60ff83c8781f5d74bf0d740b0f7c808c9a290b5086fbbbb1f29d3822e3e",
+   "rows": null,
+   "holds": "Dated federal reports, receipts and closures",
+   "routes_to": [
+    "route:hsgac-house-oversight"
+   ]
+  },
+  {
+   "id": "res:datasets/muckrock-requests.json",
+   "kind": "dataset",
+   "title": "MuckRock requests",
+   "url": "https://www.david-medeiros.com/datasets/muckrock-requests.json",
+   "bytes": 1797807,
+   "sha256": "4dedc6bac73977822f9bb30b47353129fa6062a4a00351bd793d872fdcc054dc",
+   "rows": 170,
+   "holds": "Records requests filed through MuckRock",
+   "routes_to": [
+    "route:senate-judiciary"
+   ]
+  },
+  {
+   "id": "res:datasets/accessibility-barriers-2026-11-29.json",
+   "kind": "dataset",
+   "title": "Accessibility barriers",
+   "url": "https://www.david-medeiros.com/datasets/accessibility-barriers-2026-11-29.json",
+   "bytes": 187645,
+   "sha256": "16be8159f25e50e9adca6818fb54c1118a31a2f58c553ae6b9c2c6bf4305a079",
+   "rows": 97,
+   "holds": "Offices that refused e-mail or required portals",
+   "routes_to": [
+    "route:doj-crt-drs",
+    "route:senate-help-aging"
+   ]
+  },
+  {
+   "id": "res:datasets/case-graph-2026-12-01.json",
+   "kind": "dataset",
+   "title": "Case graph (Dec 1, corrected)",
+   "url": "https://www.david-medeiros.com/datasets/case-graph-2026-12-01.json",
+   "bytes": 9269047,
+   "sha256": "1a85d076aabb794a93378ad4663de9208e90ea41cb7ed5bfd2e85af9eb98e2e4",
+   "rows": 23759,
+   "holds": "People, offices, events, laws and records behind the case files",
+   "routes_to": [
+    "route:doj-civ-fraud-hhs-oig"
+   ]
+  },
+  {
+   "id": "res:datasets/connections-2026-11-27.json",
+   "kind": "dataset",
+   "title": "Connections (Nov 27)",
+   "url": "https://www.david-medeiros.com/datasets/connections-2026-11-27.json",
+   "bytes": 2166334,
+   "sha256": "151c81d4bfd18556954ab924296e637e6f4d4049f2b6cdaf49c5b25124782cf0",
+   "rows": 13338,
+   "holds": "Record-to-law connections",
+   "routes_to": [
+    "route:doj-civ-fraud-hhs-oig"
+   ]
+  },
+  {
+   "id": "res:datasets/foia-offices-2026-12-02.json",
+   "kind": "dataset",
+   "title": "FOIA offices, requests and answers (56 + federal)",
+   "url": "https://www.david-medeiros.com/datasets/foia-offices-2026-12-02.json",
+   "bytes": 2718311,
+   "sha256": "fa17fae89154b016247f85307baa4019c11178a546d10925a5c12d09aae7935b",
+   "rows": 57,
+   "holds": "Every records request and answer by ID",
+   "routes_to": [
+    "route:senate-judiciary",
+    "route:doj-crt-drs",
+    "route:hsgac-house-oversight"
+   ]
+  },
+  {
+   "id": "res:datasets/foia-events-live.ndjson",
+   "kind": "dataset",
+   "title": "FOIA live stream",
+   "url": "https://www.david-medeiros.com/datasets/foia-events-live.ndjson",
+   "bytes": 1200810,
+   "sha256": "b8d29bebc6067976fe6d8024efd0663cb3018bb7791df4fbc0f291c1e3fa6aa5",
+   "rows": 2733,
+   "holds": "New requests and answers as they arrive",
+   "routes_to": [
+    "route:senate-judiciary"
+   ]
+  },
+  {
+   "id": "res:datasets/lawmakers-2026-12-02.json",
+   "kind": "dataset",
+   "title": "Lawmakers directory",
+   "url": "https://www.david-medeiros.com/datasets/lawmakers-2026-12-02.json",
+   "bytes": 6765785,
+   "sha256": "84e27129a426deafbc6444843fcf81de5904890222e6bd6e50d3360e9ce5b64a",
+   "rows": 7956,
+   "holds": "Members of Congress and state legislators, official contacts",
+   "routes_to": []
+  },
+  {
+   "id": "res:datasets/oversight-directory-2026-12.json",
+   "kind": "dataset",
+   "title": "Oversight directory",
+   "url": "https://www.david-medeiros.com/datasets/oversight-directory-2026-12.json",
+   "bytes": 236319,
+   "sha256": "a72dcca5d9cb8a482ad24a8444a80cb54da7970be23b9398e74c70c99934bbb5",
+   "rows": 381,
+   "holds": "Oversight offices and committee members",
+   "routes_to": []
+  },
+  {
+   "id": "res:datasets/expert-questions-2026-12-01.json",
+   "kind": "dataset",
+   "title": "Expert questions (800)",
+   "url": "https://www.david-medeiros.com/datasets/expert-questions-2026-12-01.json",
+   "bytes": 607646,
+   "sha256": "addab2149bc9d32e5e54ea825cda92fb520dfdd3788b7e04f2e8a57133cd0a5f",
+   "rows": 200,
+   "holds": "Questions and published answers with record IDs",
+   "routes_to": []
+  }
+ ],
+ "case_files": [
+  {
+   "id": "case:allied",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/allied/",
+   "title": "Case file: Allied"
+  },
+  {
+   "id": "case:biac",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/biac/",
+   "title": "Case file: BIAC"
+  },
+  {
+   "id": "case:chro",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/chro/",
+   "title": "Case file: CHRO"
+  },
+  {
+   "id": "case:cms-ne-upic",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/cms-ne-upic/",
+   "title": "Case file: CMS and NE UPIC"
+  },
+  {
+   "id": "case:ct-dss",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/ct-dss/",
+   "title": "Case file: CT DSS"
+  },
+  {
+   "id": "case:ct-other-government",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/ct-other-government/",
+   "title": "Case file: Other CT government"
+  },
+  {
+   "id": "case:dcp",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/dcp/",
+   "title": "Case file: DCP"
+  },
+  {
+   "id": "case:drct",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/drct/",
+   "title": "Case file: DRCT"
+  },
+  {
+   "id": "case:fbi-doj",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/fbi-doj/",
+   "title": "Case file: FBI and DOJ"
+  },
+  {
+   "id": "case:hhs-ocr",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/hhs-ocr/",
+   "title": "Case file: HHS OCR"
+  },
+  {
+   "id": "case:hhs-oig",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/hhs-oig/",
+   "title": "Case file: HHS-OIG"
+  },
+  {
+   "id": "case:osc",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/osc/",
+   "title": "Case file: OSC"
+  },
+  {
+   "id": "case:willimantic-police",
+   "kind": "case file",
+   "url": "https://www.david-medeiros.com/case-files/willimantic-police/",
+   "title": "Case file: Willimantic Police"
+  }
+ ],
+ "pages": [
+  {
+   "id": "page:/proof-chain/",
+   "kind": "page",
+   "title": "Proof chain",
+   "url": "https://www.david-medeiros.com/proof-chain/"
+  },
+  {
+   "id": "page:/federal-timeline/",
+   "kind": "page",
+   "title": "Federal timeline",
+   "url": "https://www.david-medeiros.com/federal-timeline/"
+  },
+  {
+   "id": "page:/care-vs-code/",
+   "kind": "page",
+   "title": "Care vs. code",
+   "url": "https://www.david-medeiros.com/care-vs-code/"
+  },
+  {
+   "id": "page:/same-owner/",
+   "kind": "page",
+   "title": "Same owner",
+   "url": "https://www.david-medeiros.com/same-owner/"
+  },
+  {
+   "id": "page:/closed-loop/",
+   "kind": "page",
+   "title": "Closed loop",
+   "url": "https://www.david-medeiros.com/closed-loop/"
+  },
+  {
+   "id": "page:/accessibility-barriers/",
+   "kind": "page",
+   "title": "Accessibility barriers",
+   "url": "https://www.david-medeiros.com/accessibility-barriers/"
+  },
+  {
+   "id": "page:/dates-that-matter/",
+   "kind": "page",
+   "title": "Dates that matter",
+   "url": "https://www.david-medeiros.com/dates-that-matter/"
+  },
+  {
+   "id": "page:/early-warning-record/",
+   "kind": "page",
+   "title": "Early Warning Record",
+   "url": "https://www.david-medeiros.com/early-warning-record/"
+  },
+  {
+   "id": "page:/whole-story/",
+   "kind": "page",
+   "title": "The whole story",
+   "url": "https://www.david-medeiros.com/whole-story/"
+  },
+  {
+   "id": "page:/records-requests/",
+   "kind": "page",
+   "title": "Records requests",
+   "url": "https://www.david-medeiros.com/records-requests/"
+  },
+  {
+   "id": "page:/foia-offices/",
+   "kind": "page",
+   "title": "FOIA offices",
+   "url": "https://www.david-medeiros.com/foia-offices/"
+  },
+  {
+   "id": "page:/lawmakers/",
+   "kind": "page",
+   "title": "Lawmakers",
+   "url": "https://www.david-medeiros.com/lawmakers/"
+  },
+  {
+   "id": "page:/national-briefing-2026-12-02/",
+   "kind": "page",
+   "title": "National briefing",
+   "url": "https://www.david-medeiros.com/national-briefing-2026-12-02/"
+  },
+  {
+   "id": "page:/oversight-routing/",
+   "kind": "page",
+   "title": "Oversight routing",
+   "url": "https://www.david-medeiros.com/oversight-routing/"
+  },
+  {
+   "id": "page:/case-files/",
+   "kind": "page",
+   "title": "Case files",
+   "url": "https://www.david-medeiros.com/case-files/"
+  },
+  {
+   "id": "page:/expert-questions/",
+   "kind": "page",
+   "title": "Expert questions",
+   "url": "https://www.david-medeiros.com/expert-questions/"
+  }
+ ],
+ "clocks": [
+  {
+   "id": "clock:2026-12-09",
+   "kind": "legal clock",
+   "date": "2026-12-09",
+   "what": "CHRO Commission meeting on reopening Nos. 2510183 and 2510184 (David sent written statements Nov 24, 2026)",
+   "record": "TL-bdac93868768",
+   "url": "https://www.david-medeiros.com/case-files/chro/"
+  },
+  {
+   "id": "clock:2026-12-16",
+   "kind": "legal clock",
+   "date": "2026-12-16",
+   "what": "Washington DSHS: non-commercial-purpose declaration due or names in the records will be redacted",
+   "record": "TL-97705cd0bbdb",
+   "url": "https://www.david-medeiros.com/foia-offices/washington/"
+  },
+  {
+   "id": "clock:2026-12-31",
+   "kind": "legal clock",
+   "date": "2026-12-31",
+   "what": "Connecticut ABI Waiver I (CT.0302) authority expires",
+   "record": "TL-9b9b5684bc1b",
+   "url": "https://www.david-medeiros.com/records-requests/cms-ct0302-renewal/"
+  }
+ ],
+ "routes": [
+  {
+   "id": "route:doj-crt-drs",
+   "kind": "federal agency",
+   "title": "U.S. Department of Justice, Civil Rights Division, Disability Rights Section",
+   "url": "https://www.david-medeiros.com/oversight-routing/#doj-crt-drs",
+   "official_urls": [
+    "https://www.justice.gov/crt/disability-rights-section",
+    "https://civilrights.justice.gov/"
+   ],
+   "laws": [
+    "42 U.S.C. 12132 (ADA Title II)",
+    "28 C.F.R. 35.130(b)(7) and 35.160",
+    "Olmstead v. L.C., 527 U.S. 581 (1999)"
+   ]
+  },
+  {
+   "id": "route:doj-atr-pcsf",
+   "kind": "federal agency",
+   "title": "U.S. Department of Justice, Antitrust Division, Procurement Collusion Strike Force",
+   "url": "https://www.david-medeiros.com/oversight-routing/#doj-atr-pcsf",
+   "official_urls": [
+    "https://www.justice.gov/atr/procurement-collusion-strike-force"
+   ],
+   "laws": [
+    "15 U.S.C. 1 (Sherman Act section 1)"
+   ]
+  },
+  {
+   "id": "route:doj-civ-fraud-hhs-oig",
+   "kind": "federal agency",
+   "title": "U.S. Department of Justice, Civil Division, Fraud Section, and HHS Office of Inspector General",
+   "url": "https://www.david-medeiros.com/oversight-routing/#doj-civ-fraud-hhs-oig",
+   "official_urls": [
+    "https://www.justice.gov/civil/fraud-section",
+    "https://oig.hhs.gov/fraud/report-fraud/"
+   ],
+   "laws": [
+    "42 U.S.C. 1396a(a)(23)",
+    "42 C.F.R. 431.51",
+    "31 U.S.C. 3729 (False Claims Act)"
+   ]
+  },
+  {
+   "id": "route:senate-finance",
+   "kind": "congressional committee",
+   "title": "U.S. Senate Committee on Finance",
+   "url": "https://www.david-medeiros.com/oversight-routing/#senate-finance",
+   "official_urls": [
+    "https://www.finance.senate.gov/"
+   ],
+   "laws": [
+    "42 U.S.C. 1396b (federal matching)",
+    "42 C.F.R. 430.40 and 430.42 (deferrals and disallowances)"
+   ]
+  },
+  {
+   "id": "route:house-ec",
+   "kind": "congressional committee",
+   "title": "U.S. House Committee on Energy and Commerce",
+   "url": "https://www.david-medeiros.com/oversight-routing/#house-ec",
+   "official_urls": [
+    "https://energycommerce.house.gov/"
+   ],
+   "laws": [
+    "42 U.S.C. 1396n(c) (HCBS waivers)"
+   ]
+  },
+  {
+   "id": "route:senate-help-aging",
+   "kind": "congressional committee",
+   "title": "U.S. Senate Committee on Health, Education, Labor and Pensions, and Special Committee on Aging",
+   "url": "https://www.david-medeiros.com/oversight-routing/#senate-help-aging",
+   "official_urls": [
+    "https://www.help.senate.gov/",
+    "https://www.aging.senate.gov/"
+   ],
+   "laws": [
+    "42 U.S.C. 12132",
+    "42 C.F.R. 441.301"
+   ]
+  },
+  {
+   "id": "route:senate-judiciary",
+   "kind": "congressional committee",
+   "title": "U.S. Senate Committee on the Judiciary",
+   "url": "https://www.david-medeiros.com/oversight-routing/#senate-judiciary",
+   "official_urls": [
+    "https://www.judiciary.senate.gov/"
+   ],
+   "laws": [
+    "5 U.S.C. 552 (FOIA)"
+   ]
+  },
+  {
+   "id": "route:hsgac-house-oversight",
+   "kind": "congressional committee",
+   "title": "U.S. Senate Committee on Homeland Security and Governmental Affairs, and U.S. House Committee on Oversight and Government Reform",
+   "url": "https://www.david-medeiros.com/oversight-routing/#hsgac-house-oversight",
+   "official_urls": [
+    "https://www.hsgac.senate.gov/",
+    "https://oversight.house.gov/"
+   ],
+   "laws": [
+    "5 U.S.C. 552",
+    "5 U.S.C. 2302(b)(8) (whistleblower protection)"
+   ]
+  },
+  {
+   "id": "route:omb-cms",
+   "kind": "federal agency",
+   "title": "Office of Management and Budget, and Centers for Medicare & Medicaid Services",
+   "url": "https://www.david-medeiros.com/oversight-routing/#omb-cms",
+   "official_urls": [
+    "https://www.whitehouse.gov/omb/",
+    "https://www.cms.gov/"
+   ],
+   "laws": [
+    "42 C.F.R. 441.302",
+    "42 C.F.R. 433 Subpart C (Medicaid IT matching)"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "res:datasets/care-vs-code-2026-11-23.json",
+   "to": "route:senate-finance",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/care-vs-code-2026-11-23.json",
+   "to": "route:house-ec",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/care-vs-code-2026-11-23.json",
+   "to": "route:omb-cms",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/same-owner-national-2026-11-21.json",
+   "to": "route:doj-atr-pcsf",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/same-owner-national-2026-11-21.json",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/same-owner-national-2026-11-21.json",
+   "to": "route:hsgac-house-oversight",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/national-crossref-same-owner-places-2026-11-25.json",
+   "to": "route:doj-atr-pcsf",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/closed-loop-map-2026-11-23.json",
+   "to": "route:doj-atr-pcsf",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/closed-loop-map-2026-11-23.json",
+   "to": "route:senate-finance",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/closed-loop-owners-2026-11-23.json",
+   "to": "route:doj-atr-pcsf",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/federal-timeline-update-2026-11-23.json",
+   "to": "route:hsgac-house-oversight",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/muckrock-requests.json",
+   "to": "route:senate-judiciary",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/accessibility-barriers-2026-11-29.json",
+   "to": "route:doj-crt-drs",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/accessibility-barriers-2026-11-29.json",
+   "to": "route:senate-help-aging",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/case-graph-2026-12-01.json",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/connections-2026-11-27.json",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/foia-offices-2026-12-02.json",
+   "to": "route:senate-judiciary",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/foia-offices-2026-12-02.json",
+   "to": "route:doj-crt-drs",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/foia-offices-2026-12-02.json",
+   "to": "route:hsgac-house-oversight",
+   "type": "route-to"
+  },
+  {
+   "from": "res:datasets/foia-events-live.ndjson",
+   "to": "route:senate-judiciary",
+   "type": "route-to"
+  },
+  {
+   "from": "case:allied",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:allied",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "case:biac",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:biac",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "case:chro",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:chro",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "case:cms-ne-upic",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:cms-ne-upic",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "case:ct-dss",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:ct-dss",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "case:ct-other-government",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:ct-other-government",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "case:dcp",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:dcp",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "case:drct",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:drct",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "case:fbi-doj",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:fbi-doj",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "case:hhs-ocr",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:hhs-ocr",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "case:hhs-oig",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:hhs-oig",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "case:osc",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:osc",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "case:willimantic-police",
+   "to": "page:/case-files/",
+   "type": "listed-on"
+  },
+  {
+   "from": "case:willimantic-police",
+   "to": "route:doj-civ-fraud-hhs-oig",
+   "type": "route-to"
+  },
+  {
+   "from": "clock:2026-12-09",
+   "to": "page:/dates-that-matter/",
+   "type": "see-also"
+  },
+  {
+   "from": "clock:2026-12-16",
+   "to": "page:/dates-that-matter/",
+   "type": "see-also"
+  },
+  {
+   "from": "clock:2026-12-31",
+   "to": "page:/dates-that-matter/",
+   "type": "see-also"
+  }
+ ]
+}

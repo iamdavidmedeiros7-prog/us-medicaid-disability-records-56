@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "state-medicaid-export-manifest-1",
+  "documentationVersion": "2026-09-23",
+  "datasetUrl": "https://www.david-medeiros.com/data/state-medicaid-visibility.json",
+  "schemaUrl": "https://www.david-medeiros.com/data/state-medicaid-visibility.schema.json",
+  "sourcePage": "https://www.david-medeiros.com/state-medicaid-data-visibility/",
+  "contentReviewedOn": "2026-08-14",
+  "fileBytes": 12563,
+  "sha256": "7011bb5591ccb34839f349f541eaddc3c6136e37fc660b72a847fbd145431d0d",
+  "records": 10,
+  "provenance": "Serialized from the same maintained archive records used by the visible index. Each entry identifies its source URL, source type, record date and limits. The export contains archive summaries, not copies of the underlying reports.",
+  "reuseTerms": "https://www.david-medeiros.com/disclaimer/",
+  "limitations": "The digest checks exact file bytes, not truth, authenticity or legal admissibility. Underlying source rights remain with their owners. Documentation does not certify current agency conditions."
+}

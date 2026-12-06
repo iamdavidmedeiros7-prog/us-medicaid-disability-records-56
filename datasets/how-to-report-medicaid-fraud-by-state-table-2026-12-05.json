@@ -1,0 +1,570 @@
+{
+ "title": "Where to report Medicaid fraud, by jurisdiction (table export, December 5, 2026)",
+ "page": "https://www.david-medeiros.com/how-to-report-medicaid-fraud-by-state/",
+ "generatedAt": "2026-12-05",
+ "release": "GAPS5B",
+ "notice": "Rows copied from the tables on the page as published on December 5, 2026; each row keeps the page's own source links. A filing is not a finding.",
+ "row_count": 56,
+ "rows": [
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Alabama",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/alabama/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Alabama Medicaid Agency",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/alabama/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Alaska",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/alaska/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Department of Law)",
+   "State Medicaid agency": "Alaska Department of Health",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/alaska/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "American Samoa",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/american-samoa/",
+   "Medicaid Fraud Control Unit": "none on the HHS-OIG list",
+   "State Medicaid agency": "American Samoa Medicaid State Agency (ASMSA)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/american-samoa/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Arizona",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/arizona/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General, Criminal Division)",
+   "State Medicaid agency": "Arizona Health Care Cost Containment System (AHCCCS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/arizona/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Arkansas",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/arkansas/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Arkansas Attorney General's Office)",
+   "State Medicaid agency": "Arkansas Department of Human Services",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/arkansas/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "California",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/california/",
+   "Medicaid Fraud Control Unit": "Division of Medi-Cal Fraud and Elder Abuse (Office of the Attorney General, California Department of Justice)",
+   "State Medicaid agency": "California Department of Health Care Services (DHCS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/california/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Colorado",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/colorado/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General, Colorado Department of Law)",
+   "State Medicaid agency": "Colorado Department of Health Care Policy and Financing (HCPF)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/colorado/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Connecticut",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/connecticut/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Chief State's Attorney)",
+   "State Medicaid agency": "Connecticut Department of Social Services (DSS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/connecticut/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Delaware",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/delaware/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Delaware Health and Social Services (DHSS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/delaware/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "District of Columbia",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/district-of-columbia/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the D.C. Inspector General)",
+   "State Medicaid agency": "DC Department of Health Care Finance (DHCF)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/district-of-columbia/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Florida",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/florida/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Florida Agency for Health Care Administration (AHCA)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/florida/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Georgia",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/georgia/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General, Georgia Department of Law)",
+   "State Medicaid agency": "Georgia Department of Community Health (DCH)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/georgia/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Guam",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/guam/",
+   "Medicaid Fraud Control Unit": "none on the HHS-OIG list",
+   "State Medicaid agency": "Guam Department of Public Health and Social Services (DPHSS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/guam/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Hawaii",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/hawaii/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Department of the Attorney General)",
+   "State Medicaid agency": "Hawaii Department of Human Services, Med-QUEST Division",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/hawaii/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Idaho",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/idaho/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General, Criminal Law Division)",
+   "State Medicaid agency": "Idaho Department of Health and Welfare (DHW)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/idaho/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Illinois",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/illinois/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Bureau (Office of the Illinois Attorney General)",
+   "State Medicaid agency": "Illinois Department of Healthcare and Family Services (HFS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/illinois/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Indiana",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/indiana/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Indiana Family and Social Services Administration (FSSA)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/indiana/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Iowa",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/iowa/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Department of Inspections and Appeals)",
+   "State Medicaid agency": "Iowa Department of Health and Human Services (HHS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/iowa/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Kansas",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/kansas/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Kansas Department of Health and Environment (KDHE), Division of Health Care Finance",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/kansas/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Kentucky",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/kentucky/",
+   "Medicaid Fraud Control Unit": "Office of Medicaid Fraud and Abuse Control (Office of the Attorney General)",
+   "State Medicaid agency": "Kentucky Cabinet for Health and Family Services (CHFS), Department for Medicaid Services (DMS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/kentucky/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Louisiana",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/louisiana/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Louisiana Department of Justice)",
+   "State Medicaid agency": "Louisiana Department of Health (LDH)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/louisiana/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Maine",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/maine/",
+   "Medicaid Fraud Control Unit": "Healthcare Crimes Unit (Office of the Maine Attorney General)",
+   "State Medicaid agency": "Maine Department of Health and Human Services (DHHS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/maine/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Maryland",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/maryland/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud and Vulnerable Victims Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Maryland Department of Health (MDH)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/maryland/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Massachusetts",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/massachusetts/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Executive Office of Health and Human Services (EOHHS) / MassHealth",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/massachusetts/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Michigan",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/michigan/",
+   "Medicaid Fraud Control Unit": "Health Care Fraud Division (Department of Attorney General)",
+   "State Medicaid agency": "Michigan Department of Health and Human Services (MDHHS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/michigan/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Minnesota",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/minnesota/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Minnesota Attorney General)",
+   "State Medicaid agency": "Minnesota Department of Human Services (DHS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/minnesota/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Mississippi",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/mississippi/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Mississippi Division of Medicaid (Office of the Governor)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/mississippi/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Missouri",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/missouri/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Missouri Department of Social Services (DSS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/missouri/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Montana",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/montana/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Division of Criminal Investigation, Montana Department of Justice)",
+   "State Medicaid agency": "Montana Department of Public Health and Human Services (DPHHS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/montana/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Nebraska",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/nebraska/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Nebraska Department of Health and Human Services (DHHS), Division of Medicaid & Long-Term Care (MLTC)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/nebraska/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Nevada",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/nevada/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Nevada Health Authority, Division of Nevada Medicaid",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/nevada/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "New Hampshire",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/new-hampshire/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General, New Hampshire Department of Justice)",
+   "State Medicaid agency": "New Hampshire Department of Health and Human Services (DHHS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/new-hampshire/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "New Jersey",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/new-jersey/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "New Jersey Department of Human Services, DMAHS (NJ FamilyCare)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/new-jersey/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "New Mexico",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/new-mexico/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud & Elder Abuse (Office of the Attorney General)",
+   "State Medicaid agency": "New Mexico Health Care Authority (HCA), Medical Assistance Division (MAD)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/new-mexico/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "New York",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/new-york/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "New York State Department of Health (DOH), Office of Health Insurance Programs",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/new-york/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "North Carolina",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/north-carolina/",
+   "Medicaid Fraud Control Unit": "Medicaid Investigations Division (North Carolina Department of Justice)",
+   "State Medicaid agency": "North Carolina Department of Health and Human Services (NCDHHS), Division of Health Benefits",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/north-carolina/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "North Dakota",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/north-dakota/",
+   "Medicaid Fraud Control Unit": "North Dakota Medicaid Fraud Control Unit (Office of Attorney General)",
+   "State Medicaid agency": "North Dakota Health and Human Services (HHS), Medical Services Division",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/north-dakota/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Northern Mariana Islands",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/northern-mariana-islands/",
+   "Medicaid Fraud Control Unit": "none on the HHS-OIG list",
+   "State Medicaid agency": "Commonwealth Medicaid Agency (CMA), Office of the Governor, CNMI",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/northern-mariana-islands/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Ohio",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/ohio/",
+   "Medicaid Fraud Control Unit": "Health Care Fraud Section (Office of Ohio Attorney General)",
+   "State Medicaid agency": "Ohio Department of Medicaid (ODM)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/ohio/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Oklahoma",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/oklahoma/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Oklahoma Attorney General)",
+   "State Medicaid agency": "Oklahoma Health Care Authority (OHCA)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/oklahoma/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Oregon",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/oregon/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Oregon Department of Justice)",
+   "State Medicaid agency": "Oregon Health Authority (OHA), Medicaid Division",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/oregon/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Pennsylvania",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/pennsylvania/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit of Pennsylvania (Office of the Attorney General)",
+   "State Medicaid agency": "Pennsylvania Department of Human Services (DHS), OMAP",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/pennsylvania/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Puerto Rico",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/puerto-rico/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Puerto Rico Department of Justice)",
+   "State Medicaid agency": "Puerto Rico Medicaid Program (Departamento de Salud) and ASES (Plan Vital)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/puerto-rico/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Rhode Island",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/rhode-island/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control and Patient Abuse Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Rhode Island Executive Office of Health and Human Services (EOHHS), the single state Medicaid agency",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/rhode-island/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "South Carolina",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/south-carolina/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "South Carolina Department of Health and Human Services (single state Medicaid agency)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/south-carolina/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "South Dakota",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/south-dakota/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "South Dakota Department of Social Services (DSS), Division of Medical Services",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/south-dakota/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Tennessee",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/tennessee/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Division (Tennessee Bureau of Investigation)",
+   "State Medicaid agency": "Division of TennCare (Tennessee Department of Finance and Administration)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/tennessee/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Texas",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/texas/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Texas Health and Human Services Commission (HHSC), Medicaid and CHIP Services",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/texas/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "U.S. Virgin Islands",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/u-s-virgin-islands/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (VI Department of Justice)",
+   "State Medicaid agency": "Virgin Islands Department of Human Services (DHS), Office of Medicaid",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/u-s-virgin-islands/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Utah",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/utah/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Utah Department of Health and Human Services (DHHS), Integrated Healthcare",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/utah/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Vermont",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/vermont/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud and Residential Abuse Unit (Office of the Vermont Attorney General)",
+   "State Medicaid agency": "Vermont Agency of Human Services (AHS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/vermont/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Virginia",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/virginia/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Virginia Department of Medical Assistance Services (DMAS)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/virginia/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Washington",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/washington/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit of Washington (Office of the Attorney General)",
+   "State Medicaid agency": "Washington State Health Care Authority (HCA)",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/washington/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "West Virginia",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/west-virginia/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the West Virginia Attorney General)",
+   "State Medicaid agency": "West Virginia Department of Human Services (DoHS), Bureau for Medical Services",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/west-virginia/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Wisconsin",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/wisconsin/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control and Elder Abuse Unit (Wisconsin Department of Justice)",
+   "State Medicaid agency": "Wisconsin Department of Health Services (DHS), Division of Medicaid Services",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/wisconsin/"
+  },
+  {
+   "table": 1,
+   "table_caption": "HHS-OIG MFCU directory (10/1/2026) and the archive's list of state Medicaid agencies (November 25, 2026)",
+   "Jurisdiction": "Wyoming",
+   "Jurisdiction (links)": "https://www.david-medeiros.com/jurisdictions/wyoming/",
+   "Medicaid Fraud Control Unit": "Medicaid Fraud Control Unit (Office of the Attorney General)",
+   "State Medicaid agency": "Wyoming Department of Health (WDH), Division of Healthcare Financing",
+   "Records": "records office",
+   "Records (links)": "https://www.david-medeiros.com/foia-offices/wyoming/"
+  }
+ ]
+}
