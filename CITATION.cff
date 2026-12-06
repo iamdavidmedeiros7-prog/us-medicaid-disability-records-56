@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use records from this archive, please cite it as below. A filing is not a finding."
+title: "National Medicaid Disability-Services Public-Records Archive: public datasets (mirror of Zenodo version 2, December 5, 2026)"
+type: dataset
+authors:
+  - given-names: "David D."
+    family-names: "Medeiros"
+license: CC-BY-4.0
+url: "https://www.david-medeiros.com/data/"
+repository-artifact: "https://doi.org/10.5281/zenodo.24863968"
+doi: 10.5281/zenodo.24863968
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24863968
+    description: "Zenodo data package, version v2 (December 5, 2026), 88 files"
+  - type: url
+    value: "https://zenodo.org/records/24863968"
+    description: "Zenodo record of version 2 of the archive data package"
+  - type: doi
+    value: 10.5281/zenodo.24859546
+    description: "Zenodo concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.24859547
+    description: "Zenodo data package, version v1 (December 5, 2026)"
+  - type: url
+    value: "https://zenodo.org/records/24859547"
+    description: "Zenodo record of the archive data package"
+  - type: url
+    value: "https://www.david-medeiros.com/data/catalog.json"
+    description: "DCAT-US 1.1 catalog of every public dataset"
+  - type: url
+    value: "https://www.david-medeiros.com/CITATION.cff"
+    description: "Citation file of the whole archive"
+date-released: 2026-12-05
+abstract: "Independent national public-records archive about Medicaid home- and community-based services for people with disabilities in all 56 U.S. states and territories, the contractors that run Medicaid claims, records and fraud review, and federal oversight: dated record pages, data files and SHA-256 hashes. Not a government site. A filing is not a finding."
+keywords:
+  - Medicaid
+  - home and community-based services
+  - disability rights
+  - public records
+  - FOIA
+  - Olmstead
+  - government accountability
+  - 56 U.S. jurisdictions
