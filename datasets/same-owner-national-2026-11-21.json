@@ -1,0 +1,4449 @@
+{
+ "name": "Same owner on both sides of Medicaid fraud control: 56 jurisdictions",
+ "url": "https://www.david-medeiros.com/datasets/same-owner-national-2026-11-21.json",
+ "page": "https://www.david-medeiros.com/same-owner/national-2026-11-21/",
+ "description": "One row per jurisdiction (the 50 states, the District of Columbia, Puerto Rico, the U.S. Virgin Islands, Guam, American Samoa and the Northern Mariana Islands): who runs the Medicaid claims system or serves as fiscal agent, who does third-party liability recovery, which contractor holds the CMS Unified Program Integrity Contractor (UPIC) region, which companies hold the Medicare Recovery Audit Contractor (RAC) regions, and whether a Veritas Capital company is on both the payment side and the program-integrity side. Each cell has its status, source URL, source date and notes. Checked November 21, 2026. An ownership overlap is a fact, not a finding of wrongdoing.",
+ "datePublished": "2026-11-23T00:00:00-05:00",
+ "checked": "2026-11-21",
+ "author": {
+  "@type": "Person",
+  "name": "David D. Medeiros",
+  "url": "https://www.david-medeiros.com/"
+ },
+ "made_by": "Made by Claude from public records",
+ "rights": "© 2026 David Medeiros. All rights reserved.",
+ "fact_not_finding": "An ownership overlap is a fact, not a finding of wrongdoing. Whether it affected any investigation is a question only CMS's records can answer.",
+ "overlap_rule": "Overlap = a Veritas Capital company is verified on the payment side (Gainwell MMIS/fiscal agent, or HMS/Gainwell TPL) AND a Veritas-owned or co-owned company holds the UPIC or a Medicare RAC there.",
+ "status_values": [
+  "VERIFIED",
+  "NOT VERIFIED",
+  "CONFLICT"
+ ],
+ "source_note": "Read-only research. Status values: VERIFIED, NOT VERIFIED, CONFLICT. Secondary sources were used only to find primary ones.",
+ "counts": {
+  "jurisdictions": 56,
+  "sources": 97,
+  "same_owner_both_sides": {
+   "YES": 28,
+   "NOT VERIFIED": 16,
+   "NOT VERIFIED (claims system is not a Veritas company; TPL not verified)": 9,
+   "YES (older record only)": 2,
+   "PENDING (Gainwell scheduled Dec 14, 2026)": 1
+  },
+  "strongest_link": {
+   "A: SafeGuard UPIC": 22,
+   "C: Cotiviti RAC Region 5 only": 18,
+   "B: Cotiviti RAC Part A/B": 16
+  }
+ },
+ "files": {
+  "csv": {
+   "url": "https://www.david-medeiros.com/datasets/same-owner-national-2026-11-21.csv",
+   "bytes": 88711,
+   "sha256": "9911c1c6ffb7418b7afc2723eb008226f04e21712c421752098e2143b9ad4312",
+   "what": "byte-for-byte copy of matrix.csv (listed in the SHA-256 index)"
+  },
+  "xlsx": {
+   "url": "https://www.david-medeiros.com/datasets/same-owner-national-2026-11-21.xlsx",
+   "bytes": 26662,
+   "sha256": "2a3882e36a3808e79e1bf886fc1a9ea2f0e0d2c4718e9ef282a3e500e1ecfdf5",
+   "what": "byte-for-byte copy of attachment 3 of the CMS-6098-P comment (listed in the SHA-256 index)"
+  },
+  "sha": {
+   "url": "https://www.david-medeiros.com/datasets/same-owner-national-2026-11-21-sha256.txt",
+   "bytes": 1538,
+   "sha256": "bd49bcdfeb53565e98c8d3c3b467f4c44ef4cc88a3b1d2ae9845df2625547de0",
+   "what": "the SHA-256 index of the files attached to the CMS comment, content unchanged"
+  }
+ },
+ "columns": [
+  {
+   "name": "code",
+   "description": "Two-letter postal code of the jurisdiction."
+  },
+  {
+   "name": "jurisdiction",
+   "description": "Name: the 50 states, the District of Columbia, Puerto Rico, the U.S. Virgin Islands, Guam, American Samoa and the Northern Mariana Islands."
+  },
+  {
+   "name": "mmis_fiscal_agent",
+   "description": "Who runs the Medicaid claims system (MMIS) or serves as fiscal agent, as the source states it."
+  },
+  {
+   "name": "mmis_status",
+   "description": "VERIFIED or NOT VERIFIED."
+  },
+  {
+   "name": "mmis_source_url",
+   "description": "Source URL(s) for the claims-system cell; several are separated by \" | \"."
+  },
+  {
+   "name": "mmis_source_date",
+   "description": "Date of the source, or the date it was read."
+  },
+  {
+   "name": "mmis_note",
+   "description": "Limits or context for the claims-system cell."
+  },
+  {
+   "name": "tpl_holder",
+   "description": "Who does third-party liability (TPL) recovery: money that other insurers owe Medicaid."
+  },
+  {
+   "name": "tpl_status",
+   "description": "VERIFIED or NOT VERIFIED."
+  },
+  {
+   "name": "tpl_source_url",
+   "description": "Source URL(s) for the TPL cell; several are separated by \" | \"."
+  },
+  {
+   "name": "tpl_source_date",
+   "description": "Date of the TPL source, or the date it was read."
+  },
+  {
+   "name": "tpl_note",
+   "description": "Limits or context for the TPL cell."
+  },
+  {
+   "name": "upic_jurisdiction",
+   "description": "CMS Unified Program Integrity Contractor (UPIC) region."
+  },
+  {
+   "name": "upic_holder",
+   "description": "The UPIC contractor for that region."
+  },
+  {
+   "name": "upic_owner",
+   "description": "Owner of the UPIC contractor, as it relates to Veritas Capital."
+  },
+  {
+   "name": "upic_status",
+   "description": "VERIFIED, NOT VERIFIED or CONFLICT."
+  },
+  {
+   "name": "upic_source_url",
+   "description": "Source URL(s) for the UPIC cell; several are separated by \" | \"."
+  },
+  {
+   "name": "upic_source_date",
+   "description": "Period of the UPIC task order, from the source."
+  },
+  {
+   "name": "upic_note",
+   "description": "Limits or context for the UPIC cell."
+  },
+  {
+   "name": "rac_region_part_ab",
+   "description": "Medicare Recovery Audit Contractor (RAC) region for Part A/B claims."
+  },
+  {
+   "name": "rac_ab_holder",
+   "description": "Holder of that Part A/B RAC region."
+  },
+  {
+   "name": "rac_region5_holder",
+   "description": "Holder of RAC Region 5 (durable medical equipment, home health and hospice, nationwide)."
+  },
+  {
+   "name": "rac_status",
+   "description": "VERIFIED or NOT VERIFIED."
+  },
+  {
+   "name": "rac_source_url",
+   "description": "Source URL(s) for the RAC cell; several are separated by \" | \"."
+  },
+  {
+   "name": "rac_source_date",
+   "description": "Dates from the RAC sources."
+  },
+  {
+   "name": "rac_note",
+   "description": "Limits or context for the RAC cell (the CMS directory of 2024 is older than the 2026 RAC page)."
+  },
+  {
+   "name": "veritas_payment_side",
+   "description": "Veritas Capital company verified on the Medicaid payment side (Gainwell claims system or fiscal agent, or HMS/Gainwell TPL), or \"none verified\"."
+  },
+  {
+   "name": "veritas_integrity_side",
+   "description": "Veritas-owned or co-owned company on the program-integrity side (SafeGuard UPIC; Cotiviti RAC regions)."
+  },
+  {
+   "name": "same_owner_both_sides",
+   "description": "YES, YES (older record only), PENDING, or NOT VERIFIED with the reason."
+  },
+  {
+   "name": "strongest_link",
+   "description": "A = SafeGuard UPIC (Peraton, 100% Veritas); B = Cotiviti RAC Part A/B region (Veritas and KKR, equal stakes); C = only Cotiviti RAC Region 5 (nationwide DME, home health, hospice)."
+  },
+  {
+   "name": "earliest_possible_overlap_date",
+   "description": "Earliest date both sides could have had the same owner, with its basis; empty when no overlap is verified."
+  }
+ ],
+ "rows": [
+  {
+   "code": "AL",
+   "jurisdiction": "Alabama",
+   "mmis_fiscal_agent": "Gainwell Technologies (operates the MMIS)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://medicaid.alabama.gov/alert_detail.aspx?ID=16627",
+   "mmis_source_date": "2025-09-20 (dates on alert page)",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southeast (SE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2017-08-04 to 2027-02-17",
+   "upic_note": "",
+   "rac_region_part_ab": "3",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) names Cotiviti, LLC for Region 3; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 3, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S27"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S4",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S9",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "AK",
+   "jurisdiction": "Alaska",
+   "mmis_fiscal_agent": "Conduent (Medicaid systems contract, $92 million)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.news.conduent.com/news/alaska-awards-92-million-contract-to-conduent-to-enhance-medicaid-program-delivery-systems",
+   "mmis_source_date": "2025-01-15",
+   "mmis_note": "Alaska DHCS lists a Gainwell e-mail for its Medicaid Recipient Helpline (AK_DHCS); that is not the MMIS and is not counted.",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "none verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED (claims system is not a Veritas company; TPL not verified)",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S28"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "AZ",
+   "jurisdiction": "Arizona",
+   "mmis_fiscal_agent": "State-run: AHCCCS Prepaid MMIS (PMMIS), which also serves Hawaii",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.azahcccs.gov/shared/News/GeneralNews/MainframeModernizationContractAward.html",
+   "mmis_source_date": "2021-11-05",
+   "mmis_note": "Older source (2021).",
+   "tpl_holder": "HMS (insurance identification and verification, competitively bid)",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://www.azahcccs.gov/shared/Downloads/Reporting/AHCCCSInsuranceCarrierComplianceReport.pdf",
+   "tpl_source_date": "FY ending 2017-06-30",
+   "tpl_note": "Older source (2017); current vendor not re-checked.",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "HMS (TPL; Gainwell-owned since 2021-04-01) [older record]",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES (older record only)",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "2021-04-01",
+   "source_numbers": {
+    "mmis": [
+     "S30"
+    ],
+    "tpl": [
+     "S93"
+    ],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "AR",
+   "jurisdiction": "Arkansas",
+   "mmis_fiscal_agent": "Gainwell Technologies (Arkansas Medicaid fiscal agent)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/helpful-information-for-providers/provider-faqs/",
+   "mmis_source_date": "undated official page, read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Not verified (HMS bid on RFP 710-24-0005 in 2024; award not checked)",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "https://humanservices.arkansas.gov/wp-content/uploads/Health-Management-Systems_AR-TPL-TECHNICAL-PROPOSAL-PACKET-Response__-RFP-710-24-0005_022024_REDACTED.pdf",
+   "tpl_source_date": "2024-02",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southwest",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530 | https://www.qlarant.com/upic/",
+   "upic_source_date": "2017-09-15 to 2027-11-30",
+   "upic_note": "Directory gives Qlarant's Easton, MD office for the SW UPIC.",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "2025-04-28 (Region 5 award date; Cotiviti reviews began summer 2025)",
+   "source_numbers": {
+    "mmis": [
+     "S31"
+    ],
+    "tpl": [
+     "S96"
+    ],
+    "upic": [
+     "S2",
+     "S7",
+     "S8"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "CA",
+   "jurisdiction": "California",
+   "mmis_fiscal_agent": "Gainwell per a secondary list only; DHCS pages read do not name the fiscal intermediary",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://www.dhcs.ca.gov/services/medi-cal-resources/for-medi-cal-providers-for-medi-cal-providers/ | https://asteroid.ai/market-maps/medicaid/",
+   "mmis_source_date": "DHCS page modified 2026-09-28",
+   "mmis_note": "Older DHCS glossary names EDS (a Gainwell predecessor) as the Medi-Cal fiscal intermediary.",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S32",
+     "S97"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "CO",
+   "jurisdiction": "Colorado",
+   "mmis_fiscal_agent": "Gainwell Technologies (Core MMIS, \"Colorado interChange\"; fiscal agent)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://hcpf.colorado.gov/mmis-procurement | https://hcpf.colorado.gov/provider-help",
+   "mmis_source_date": "read 2026-11-21 (changes dated May 2025)",
+   "mmis_note": "State contract 25-185383 (named in the outside AI claim) was not opened.",
+   "tpl_holder": "HMS / Gainwell (estate and provider recoveries; TPL module vendor Gainwell)",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://hcpf.colorado.gov/third-party-liability | https://hcpf.colorado.gov/mmis-procurement",
+   "tpl_source_date": "read 2026-11-21",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southwest",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530 | https://www.qlarant.com/upic/",
+   "upic_source_date": "2017-09-15 to 2027-11-30",
+   "upic_note": "Directory gives Qlarant's Easton, MD office for the SW UPIC.",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked); HMS (TPL; Gainwell-owned since 2021-04-01)",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "2025-04-28 (Region 5 award date; Cotiviti reviews began summer 2025)",
+   "source_numbers": {
+    "mmis": [
+     "S33",
+     "S34"
+    ],
+    "tpl": [
+     "S84",
+     "S33"
+    ],
+    "upic": [
+     "S2",
+     "S7",
+     "S8"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "CT",
+   "jurisdiction": "Connecticut",
+   "mmis_fiscal_agent": "Gainwell Technologies (fiscal agent)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://portal.ct.gov/dss/press-room/press-releases/ct-dss-and-gainwell-technologies-announces-security-incident-affecting-provider-portal | https://www.ctdssmap.com/CTPortal/ | https://www.david-medeiros.com/same-owner/",
+   "mmis_source_date": "2026",
+   "mmis_note": "",
+   "tpl_holder": "HMS (CT Medical Assistance site: HMS phone number for updating client TPL information)",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://www.ctdssmap.com/CTPortal/ | https://www.david-medeiros.com/same-owner/",
+   "tpl_source_date": "notice posted 2023-06-07",
+   "tpl_note": "The site lists HMS DSS contract 12DSS0602FO; its scope was not re-read here.",
+   "upic_jurisdiction": "Northeast (NE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2016-11-01 to 2027-10-31",
+   "upic_note": "",
+   "rac_region_part_ab": "1",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC21C0007_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Performant Recovery, Inc. for Region 1; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked); HMS (TPL; Gainwell-owned since 2021-04-01)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S35",
+     "S36",
+     "S26"
+    ],
+    "tpl": [
+     "S36",
+     "S26"
+    ],
+    "upic": [
+     "S2",
+     "S3",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S11",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "DE",
+   "jurisdiction": "Delaware",
+   "mmis_fiscal_agent": "Gainwell Technologies (fiscal agent for DMAP)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://medicaidpublications.dhss.delaware.gov/docs/Search?Command=Core_Download&EntryId=212",
+   "mmis_source_date": "read 2026-11-21; manual revised 2023-11-17",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Northeast (NE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2016-11-01 to 2027-10-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S37"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S3",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "DC",
+   "jurisdiction": "District of Columbia",
+   "mmis_fiscal_agent": "Gainwell Technologies (fiscal agent since March 2, 2026)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://dhcf.dc.gov/publication/medicaid-director-letter-mdl-26-01-dhcf-fiscal-agent-transition-gainwell-technologies",
+   "mmis_source_date": "2026-02-03",
+   "mmis_note": "The prior DC fiscal agent was not checked here.",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Northeast (NE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2016-11-01 to 2027-10-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; state record gives start 2026-03-02)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2026-03-02",
+   "source_numbers": {
+    "mmis": [
+     "S38"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S3",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "FL",
+   "jurisdiction": "Florida",
+   "mmis_fiscal_agent": "Gainwell Technologies (Medicaid Fiscal Agent Services, contract MED037)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://facts.fldfs.com/Search/ContractDetail.aspx?AgencyId=680000&ContractId=MED37 | https://ahca.myflorida.com/provider/support.html",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Health Management Systems (HMS), a Gainwell company (TPL recovery)",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://ahca.myflorida.com/medicaid/medicaid-policy-quality-and-operations/medicaid-operations/third-party-liability-tpl.html",
+   "tpl_source_date": "read 2026-11-21",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southeast (SE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2017-08-04 to 2027-02-17",
+   "upic_note": "",
+   "rac_region_part_ab": "3",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) names Cotiviti, LLC for Region 3; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked); HMS (TPL; Gainwell-owned since 2021-04-01)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 3, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S39",
+     "S40"
+    ],
+    "tpl": [
+     "S85"
+    ],
+    "upic": [
+     "S2",
+     "S4",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S9",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "GA",
+   "jurisdiction": "Georgia",
+   "mmis_fiscal_agent": "Gainwell Technologies (fiscal agent for DCH)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.mmis.georgia.gov/portal/",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "HMS (subrogation, estate recovery, special needs trusts) and the Gainwell TPL/COB unit",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://medicaid.georgia.gov/programs/third-party-liability",
+   "tpl_source_date": "read 2026-11-21",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southeast (SE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2017-08-04 to 2027-02-17",
+   "upic_note": "",
+   "rac_region_part_ab": "3",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) names Cotiviti, LLC for Region 3; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked); HMS (TPL; Gainwell-owned since 2021-04-01)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 3, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S41"
+    ],
+    "tpl": [
+     "S86"
+    ],
+    "upic": [
+     "S2",
+     "S4",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S9",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "HI",
+   "jurisdiction": "Hawaii",
+   "mmis_fiscal_agent": "Uses Arizona AHCCCS PMMIS (per AHCCCS); fiscal-agent company not verified",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://www.azahcccs.gov/shared/News/GeneralNews/MainframeModernizationContractAward.html",
+   "mmis_source_date": "2021-11-05",
+   "mmis_note": "A secondary list names Conduent; not checked.",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S30"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "ID",
+   "jurisdiction": "Idaho",
+   "mmis_fiscal_agent": "Gainwell Technologies (MMIS claims processing center)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://healthandwelfare.idaho.gov/providers/idaho-medicaid-providers/information-medicaid-providers",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "2021-04-01",
+   "source_numbers": {
+    "mmis": [
+     "S42"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "IL",
+   "jurisdiction": "Illinois",
+   "mmis_fiscal_agent": "State-run HFS MMIS (in use since 1982) plus IMPACT provider system",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/illinoishitsmhpu2021final50.pdf",
+   "mmis_source_date": "2022-03-30",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Midwest",
+   "upic_holder": "CoventBridge (USA) LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600079I_7530",
+   "upic_source_date": "2016-05-24 to 2027-07-18",
+   "upic_note": "",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "none verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED (claims system is not a Veritas company; TPL not verified)",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S43"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S5"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "IN",
+   "jurisdiction": "Indiana",
+   "mmis_fiscal_agent": "Gainwell Technologies (Core MMIS; fiscal agent for IHCP; contracted since 1991)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.in.gov/medicaid/partners/medicaid-partners/gainwell-technologies/",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Midwest (not listed in the directory)",
+   "upic_holder": "CoventBridge (USA) LLC (Midwestern jurisdiction), not confirmed for Indiana",
+   "upic_owner": "not Veritas",
+   "upic_status": "NOT VERIFIED",
+   "upic_source_url": "https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600079I_7530",
+   "upic_source_date": "2016-05-24 to 2027-07-18",
+   "upic_note": "The CMS directory has no Indiana block.",
+   "rac_region_part_ab": "1",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC21C0007_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Performant Recovery, Inc. for Region 1; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "2025-04-28 (Region 5 award date; Cotiviti reviews began summer 2025)",
+   "source_numbers": {
+    "mmis": [
+     "S44"
+    ],
+    "tpl": [],
+    "upic": [
+     "S5"
+    ],
+    "rac": [
+     "S1",
+     "S11",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "IA",
+   "jurisdiction": "Iowa",
+   "mmis_fiscal_agent": "Noridian per a secondary source only",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://medicaidmonitor.org/state/ia",
+   "mmis_source_date": "2026-08-29 (secondary)",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Midwest",
+   "upic_holder": "CoventBridge (USA) LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600079I_7530",
+   "upic_source_date": "2016-05-24 to 2027-07-18",
+   "upic_note": "",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S45"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S5"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "KS",
+   "jurisdiction": "Kansas",
+   "mmis_fiscal_agent": "Gainwell Technologies (fiscal agent for KMAP)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://portal.kmap-state-ks.us/Documents/Provider/Bulletins/25047-Medicaid_as_Primary_Payor_of_Exempt_Formulas_Revised_August_2025.pdf",
+   "mmis_source_date": "2025-08",
+   "mmis_note": "",
+   "tpl_holder": "HMS post-pay billing per an older KDHE handbook",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "https://khap.kdhe.ks.gov/kfmam/policydocs/tplhandbook.pdf",
+   "tpl_source_date": "undated, written before 2017",
+   "tpl_note": "",
+   "upic_jurisdiction": "Midwest",
+   "upic_holder": "CoventBridge (USA) LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600079I_7530",
+   "upic_source_date": "2016-05-24 to 2027-07-18",
+   "upic_note": "",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "2025-04-28 (Region 5 award date; Cotiviti reviews began summer 2025)",
+   "source_numbers": {
+    "mmis": [
+     "S46"
+    ],
+    "tpl": [
+     "S94"
+    ],
+    "upic": [
+     "S2",
+     "S5"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "KY",
+   "jurisdiction": "Kentucky",
+   "mmis_fiscal_agent": "Gainwell Technologies (fiscal agent; pays claims through the MMIS)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.chfs.ky.gov/agencies/dms/dca/waivers/waiverapplicationABILTC.pdf",
+   "mmis_source_date": "2024-12-17",
+   "mmis_note": "kymmis.com notice of Apr 30, 2026 says the same.",
+   "tpl_holder": "Gainwell Technologies (TPL branch contact for non-MCO members)",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://www.chfs.ky.gov/agencies/dms/dpi/tpl/Pages/default.aspx",
+   "tpl_source_date": "read 2026-11-21",
+   "tpl_note": "Centene MCO cases go to The Rawlings Company.",
+   "upic_jurisdiction": "Midwest",
+   "upic_holder": "CoventBridge (USA) LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600079I_7530",
+   "upic_source_date": "2016-05-24 to 2027-07-18",
+   "upic_note": "",
+   "rac_region_part_ab": "1",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC21C0007_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Performant Recovery, Inc. for Region 1; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked); Gainwell (TPL; Veritas-owned since 2020-10-01)",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "2025-04-28 (Region 5 award date; Cotiviti reviews began summer 2025)",
+   "source_numbers": {
+    "mmis": [
+     "S47"
+    ],
+    "tpl": [
+     "S87"
+    ],
+    "upic": [
+     "S2",
+     "S5"
+    ],
+    "rac": [
+     "S1",
+     "S11",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "LA",
+   "jurisdiction": "Louisiana",
+   "mmis_fiscal_agent": "Gainwell Technologies (Medicaid Fiscal Intermediary)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://ldh.la.gov/medicaid/claims-and-billing",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southwest",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530 | https://www.qlarant.com/upic/",
+   "upic_source_date": "2017-09-15 to 2027-11-30",
+   "upic_note": "Directory gives Qlarant's Easton, MD office for the SW UPIC.",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "2025-04-28 (Region 5 award date; Cotiviti reviews began summer 2025)",
+   "source_numbers": {
+    "mmis": [
+     "S48"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S7",
+     "S8"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "ME",
+   "jurisdiction": "Maine",
+   "mmis_fiscal_agent": "Gainwell Technologies (MIHMS claims system partner)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.maine.gov/dhhs/oms/providers/provider-bulletins/attention-trading-partners-what-you-need-know-and-do-mainecares-new-online-portal-2026-05-0",
+   "mmis_source_date": "2026-05",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Northeast (NE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2016-11-01 to 2027-10-31",
+   "upic_note": "",
+   "rac_region_part_ab": "1",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC21C0007_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Performant Recovery, Inc. for Region 1; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S49"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S3",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S11",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "MD",
+   "jurisdiction": "Maryland",
+   "mmis_fiscal_agent": "Not verified (a secondary list says state-run)",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://emedicaid.health.maryland.gov/emedicaid/ | https://asteroid.ai/market-maps/medicaid/",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Northeast (NE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2016-11-01 to 2027-10-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S51",
+     "S97"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S3",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "MA",
+   "jurisdiction": "Massachusetts",
+   "mmis_fiscal_agent": "Not verified (a secondary list says Gainwell, low confidence)",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://www.mass.gov/mmis-and-posc-information-for-masshealth-providers | https://asteroid.ai/market-maps/medicaid/",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "MassHealth MMIS page names no vendor.",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Northeast (NE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2016-11-01 to 2027-10-31",
+   "upic_note": "",
+   "rac_region_part_ab": "1",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC21C0007_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Performant Recovery, Inc. for Region 1; Region 5 listed as Performant.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S50",
+     "S97"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S3",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S11",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "MI",
+   "jurisdiction": "Michigan",
+   "mmis_fiscal_agent": "Acentra Health, LLC (formerly CNSI) - CHAMPS contract MA071B6200168C",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.michigan.gov/dtmb/-/media/Project/Websites/dtmb/Procurement/Contracts/003/6200168%20CN19toPresent.pdf",
+   "mmis_source_date": "2026-02-01",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Midwest",
+   "upic_holder": "CONFLICT: CoventBridge (USA) holds the Midwestern UPIC task order (USAspending); the CMS directory block for Michigan still names \"AdvanceMed, an NCI Company\"",
+   "upic_owner": "not Veritas",
+   "upic_status": "CONFLICT",
+   "upic_source_url": "https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600079I_7530 | https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map",
+   "upic_source_date": "2016-05-24 to 2027-07-18",
+   "upic_note": "Directory page last changed 2024-11-27.",
+   "rac_region_part_ab": "1",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC21C0007_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Performant Recovery, Inc. for Region 1; Region 5 listed as Performant.",
+   "veritas_payment_side": "none verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED (claims system is not a Veritas company; TPL not verified)",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S52"
+    ],
+    "tpl": [],
+    "upic": [
+     "S5",
+     "S2"
+    ],
+    "rac": [
+     "S1",
+     "S11",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "MN",
+   "jurisdiction": "Minnesota",
+   "mmis_fiscal_agent": "State-run DHS MMIS",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.house.mn.gov/comm/docs/FiFLN4Emk0WO-365xKHq2Q.pdf",
+   "mmis_source_date": "2021-02-09",
+   "mmis_note": "Older source (2021).",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Midwest",
+   "upic_holder": "CoventBridge (USA) LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600079I_7530",
+   "upic_source_date": "2016-05-24 to 2027-07-18",
+   "upic_note": "",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "none verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED (claims system is not a Veritas company; TPL not verified)",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S53"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S5"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "MS",
+   "jurisdiction": "Mississippi",
+   "mmis_fiscal_agent": "Gainwell Technologies (fiscal agent since Oct 3, 2022)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://medicaid.ms.gov/wp-content/uploads/2022/12/Late-Breaking-News_121622.pdf",
+   "mmis_source_date": "2022-12-16",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southwest",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530 | https://www.qlarant.com/upic/",
+   "upic_source_date": "2017-09-15 to 2027-11-30",
+   "upic_note": "Directory gives Qlarant's Easton, MD office for the SW UPIC.",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; state record gives start 2022-10-03)",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "2025-04-28 (Region 5 award date; Cotiviti reviews began summer 2025)",
+   "source_numbers": {
+    "mmis": [
+     "S54"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S7",
+     "S8"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "MO",
+   "jurisdiction": "Missouri",
+   "mmis_fiscal_agent": "Wipro Infocrossing per a 2014 state page; current company not verified",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://dss.mo.gov/mhd/hot-tips/electronic-claim-submission",
+   "mmis_source_date": "2014-09-22",
+   "mmis_note": "",
+   "tpl_holder": "HMS (TPL contractor for MO HealthNet)",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://mmac.mo.gov/commercial-insurance-disallowance-audits/",
+   "tpl_source_date": "read 2026-11-21",
+   "tpl_note": "",
+   "upic_jurisdiction": "Midwest",
+   "upic_holder": "CoventBridge (USA) LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600079I_7530",
+   "upic_source_date": "2016-05-24 to 2027-07-18",
+   "upic_note": "",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "HMS (TPL; Gainwell-owned since 2021-04-01)",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "2025-04-28 (Region 5 award date; Cotiviti reviews began summer 2025)",
+   "source_numbers": {
+    "mmis": [
+     "S55"
+    ],
+    "tpl": [
+     "S88"
+    ],
+    "upic": [
+     "S2",
+     "S5"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "MT",
+   "jurisdiction": "Montana",
+   "mmis_fiscal_agent": "Conduent now; Gainwell Technologies scheduled from Dec 14, 2026 (Montana Healthcare Claims System)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://dphhs.mt.gov/assets/montanahealthcareprograms/PrepareFortheMontanaHealthcareClaimsSystemTransition.pdf",
+   "mmis_source_date": "2026-12-14 (scheduled)",
+   "mmis_note": "Becomes a Gainwell state on Dec 14, 2026 if the switch happens as scheduled.",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "none verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "PENDING (Gainwell scheduled Dec 14, 2026)",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S56"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "NE",
+   "jurisdiction": "Nebraska",
+   "mmis_fiscal_agent": "Not verified (secondary: state-run); Maximus supports the MMIS provider module",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://maximus.com/news/nebraska-mmis-provider-contract",
+   "mmis_source_date": "2022-08-17",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Midwest",
+   "upic_holder": "CoventBridge (USA) LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600079I_7530",
+   "upic_source_date": "2016-05-24 to 2027-07-18",
+   "upic_note": "",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S57"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S5"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "NV",
+   "jurisdiction": "Nevada",
+   "mmis_fiscal_agent": "Gainwell Technologies (provider portal \"Powered by Gainwell\")",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.medicaid.nv.gov/providers/edi",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "2021-04-01",
+   "source_numbers": {
+    "mmis": [
+     "S58"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "NH",
+   "jurisdiction": "New Hampshire",
+   "mmis_fiscal_agent": "Conduent (DHHS \"Conduent Provider Relations\")",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.dhhs.nh.gov/conduent-provider-relations",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Northeast (NE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2016-11-01 to 2027-10-31",
+   "upic_note": "",
+   "rac_region_part_ab": "1",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC21C0007_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Performant Recovery, Inc. for Region 1; Region 5 listed as Performant.",
+   "veritas_payment_side": "none verified",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED (claims system is not a Veritas company; TPL not verified)",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S59"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S3",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S11",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "NJ",
+   "jurisdiction": "New Jersey",
+   "mmis_fiscal_agent": "Gainwell Technologies (fiscal agent for New Jersey)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.njmmis.com/documentDownload.aspx?document=autoPayAuthAgree.pdf",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "HMS (DMAHS contractor for tort and casualty recoveries)",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://www.nj.gov/humanservices/dmahs/providers-stakeholders/overview/tpl.shtml",
+   "tpl_source_date": "read 2026-11-21",
+   "tpl_note": "",
+   "upic_jurisdiction": "Northeast (NE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2016-11-01 to 2027-10-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked); HMS (TPL; Gainwell-owned since 2021-04-01)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S60"
+    ],
+    "tpl": [
+     "S89"
+    ],
+    "upic": [
+     "S2",
+     "S3",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "NM",
+   "jurisdiction": "New Mexico",
+   "mmis_fiscal_agent": "Not verified (secondary: Conduent, then state \"Turquoise Claims\" from 2026-03-23)",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://asteroid.ai/market-maps/medicaid/",
+   "mmis_source_date": "",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southwest",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530 | https://www.qlarant.com/upic/",
+   "upic_source_date": "2017-09-15 to 2027-11-30",
+   "upic_note": "Directory gives Qlarant's Easton, MD office for the SW UPIC.",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S97"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S7",
+     "S8"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "NY",
+   "jurisdiction": "New York",
+   "mmis_fiscal_agent": "CSRA State and Local Solutions LLC (part of GDIT) - eMedNY, contract C014305, \"MMIS fiscal agent services\"",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://health.ny.gov/funding/single_source/c014305_x22.htm | https://www.emedny.org/",
+   "mmis_source_date": "2024-11-12",
+   "mmis_note": "Not Gainwell.",
+   "tpl_holder": "HMS, a Gainwell company (OMIG TPL Match and Recovery, contract C202424)",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://omig.ny.gov/audit/third-party-liability-and-recovery",
+   "tpl_source_date": "2025-04-07 to 2028-04-06",
+   "tpl_note": "OMIG also uses HMS for casualty and estate recovery.",
+   "upic_jurisdiction": "Northeast (NE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2016-11-01 to 2027-10-31",
+   "upic_note": "",
+   "rac_region_part_ab": "1",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC21C0007_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Performant Recovery, Inc. for Region 1; Region 5 listed as Performant.",
+   "veritas_payment_side": "HMS (TPL; Gainwell-owned since 2021-04-01)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S61",
+     "S62"
+    ],
+    "tpl": [
+     "S90"
+    ],
+    "upic": [
+     "S2",
+     "S3",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S11",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "NC",
+   "jurisdiction": "North Carolina",
+   "mmis_fiscal_agent": "GDIT (CSRA) - NCTracks MMIS",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.gdit.com/about-gdit/press-releases/gdit-awarded-usd524-million-north-carolina-medicaid-management-information/",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Gainwell Technologies (\"the Medicaid Third-Party Liability vendor\")",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://medicaid.ncdhhs.gov/blog/2023/03/30/identifying-other-found-insurance-nc-medicaid-managed-care-members",
+   "tpl_source_date": "2023-03-30",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southeast (SE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2017-08-04 to 2027-02-17",
+   "upic_note": "",
+   "rac_region_part_ab": "3",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) names Cotiviti, LLC for Region 3; Region 5 listed as Performant.",
+   "veritas_payment_side": "HMS (TPL; Gainwell-owned since 2021-04-01)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 3, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S63"
+    ],
+    "tpl": [
+     "S91"
+    ],
+    "upic": [
+     "S2",
+     "S4",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S9",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "ND",
+   "jurisdiction": "North Dakota",
+   "mmis_fiscal_agent": "Conduent (MMIS)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://investor.conduent.com/news-releases/news-release-details/conduent-upgrade-medicaid-management-information-system",
+   "mmis_source_date": "2021-12-01",
+   "mmis_note": "Older source (2021).",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "none verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED (claims system is not a Veritas company; TPL not verified)",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S64"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "OH",
+   "jurisdiction": "Ohio",
+   "mmis_fiscal_agent": "Gainwell Technologies (Fiscal Intermediary; pays fee-for-service claims since Feb 1, 2023)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://managedcare.medicaid.ohio.gov/wps/wcm/connect/gov/bcdc71a3-1c7f-4b89-9590-6594e7292ed2/Claim+and+Prior+Authorization+Submission+FAQ_July+2023_V4.pdf | https://medicaid.ohio.gov/news/press-release/12-08-2020-odm-awards-fiscal-intermediary-contract-to-gainwell-technologies",
+   "mmis_source_date": "2023-07",
+   "mmis_note": "Ohio keeps its own MMIS; Gainwell is the fiscal intermediary.",
+   "tpl_holder": "Not verified (the Gainwell FI stores TPL data; recovery vendor not named)",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "https://managedcare.medicaid.ohio.gov/wps/wcm/connect/gov/bcdc71a3-1c7f-4b89-9590-6594e7292ed2/Claim+and+Prior+Authorization+Submission+FAQ_July+2023_V4.pdf",
+   "tpl_source_date": "2023-07",
+   "tpl_note": "",
+   "upic_jurisdiction": "Midwest",
+   "upic_holder": "CoventBridge (USA) LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600079I_7530",
+   "upic_source_date": "2016-05-24 to 2027-07-18",
+   "upic_note": "",
+   "rac_region_part_ab": "1",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC21C0007_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Performant Recovery, Inc. for Region 1; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; state record gives start 2023-02-01)",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "2025-04-28 (Region 5 award date; Cotiviti reviews began summer 2025)",
+   "source_numbers": {
+    "mmis": [
+     "S65",
+     "S66"
+    ],
+    "tpl": [
+     "S65"
+    ],
+    "upic": [
+     "S2",
+     "S5"
+    ],
+    "rac": [
+     "S1",
+     "S11",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "OK",
+   "jurisdiction": "Oklahoma",
+   "mmis_fiscal_agent": "Gainwell Technologies (OHCA fiscal agent; party to OHCA data agreement)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://oklahoma.gov/content/dam/ok/en/okhca/docs/providers/claim-tools/electronic-data-interchange/2026%20EDEA%20Agreement.pdf",
+   "mmis_source_date": "2026",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southwest",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530 | https://www.qlarant.com/upic/",
+   "upic_source_date": "2017-09-15 to 2027-11-30",
+   "upic_note": "Directory gives Qlarant's Easton, MD office for the SW UPIC.",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "2025-04-28 (Region 5 award date; Cotiviti reviews began summer 2025)",
+   "source_numbers": {
+    "mmis": [
+     "S67"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S7",
+     "S8"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "OR",
+   "jurisdiction": "Oregon",
+   "mmis_fiscal_agent": "Not verified (a secondary list says Gainwell)",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://www.oregon.gov/oha/hsd/ohp/pages/webportal.aspx | https://asteroid.ai/market-maps/medicaid/",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S68",
+     "S97"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "PA",
+   "jurisdiction": "Pennsylvania",
+   "mmis_fiscal_agent": "Gainwell Technologies (DHS MMIS / PROMISe, sole-source)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.emarketplace.state.pa.us/PrintVersion.aspx?id=54632&m=SS",
+   "mmis_source_date": "2023-11-01; renewal 2025-11-01 to 2028-10-31",
+   "mmis_note": "",
+   "tpl_holder": "DHS Division of Third Party Liability (in-house) for casualty recovery; other TPL vendors not verified",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://www.pa.gov/agencies/dhs/resources/for-residents/casualty-recovery.html",
+   "tpl_source_date": "read 2026-11-21",
+   "tpl_note": "",
+   "upic_jurisdiction": "Northeast (NE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2016-11-01 to 2027-10-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S69"
+    ],
+    "tpl": [
+     "S95"
+    ],
+    "upic": [
+     "S2",
+     "S3",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "RI",
+   "jurisdiction": "Rhode Island",
+   "mmis_fiscal_agent": "Gainwell Technologies (fiscal agent)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://eohhs.ri.gov/sites/g/files/xkgbur226/files/2026-05/Billing%20101.pdf",
+   "mmis_source_date": "2026-05",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Northeast (NE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2016-11-01 to 2027-10-31",
+   "upic_note": "",
+   "rac_region_part_ab": "1",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC21C0007_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Performant Recovery, Inc. for Region 1; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S70"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S3",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S11",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "SC",
+   "jurisdiction": "South Carolina",
+   "mmis_fiscal_agent": "Not verified (legacy MMIS being replaced; no company named)",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://www.scdhhs.gov/sites/dhhs/files/20260429%20Vendor%20Conference%20Deck.pdf",
+   "mmis_source_date": "2026-04-29",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southeast (SE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2017-08-04 to 2027-02-17",
+   "upic_note": "",
+   "rac_region_part_ab": "3",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) names Cotiviti, LLC for Region 3; Region 5 listed as Performant.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 3, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S71"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S4",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S9",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "SD",
+   "jurisdiction": "South Dakota",
+   "mmis_fiscal_agent": "Not verified (legacy MMIS modernized in phases; no company named)",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://mylrc.sdlegislature.gov/api/Documents/Attachment/122601.pdf?Year=2019",
+   "mmis_source_date": "2019-05-23",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S72"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "TN",
+   "jurisdiction": "Tennessee",
+   "mmis_fiscal_agent": "Gainwell Technologies (MMIS, contract NV3-12056)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.tn.gov/tenncare/information-statistics/tenncare-contracts.html",
+   "mmis_source_date": "2026-11-13",
+   "mmis_note": "Gainwell also holds contract 90711 (Provider Enrollment Data Solution).",
+   "tpl_holder": "Benefit Recovery (TennCare contract 77202, Third-Party Liability Services)",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://www.tn.gov/tenncare/information-statistics/tenncare-contracts.html",
+   "tpl_source_date": "2026-11-13",
+   "tpl_note": "Not HMS or Gainwell.",
+   "upic_jurisdiction": "Southeast (SE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2017-08-04 to 2027-02-17",
+   "upic_note": "",
+   "rac_region_part_ab": "3",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) names Cotiviti, LLC for Region 3; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 3, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S73"
+    ],
+    "tpl": [
+     "S73"
+    ],
+    "upic": [
+     "S2",
+     "S4",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S9",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "TX",
+   "jurisdiction": "Texas",
+   "mmis_fiscal_agent": "Accenture (leads TMHP; administers Texas Medicaid)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.tmhp.com/about-tmhp",
+   "mmis_source_date": "2023-03-22",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southwest",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530 | https://www.qlarant.com/upic/",
+   "upic_source_date": "2017-09-15 to 2027-11-30",
+   "upic_note": "Directory gives Qlarant's Easton, MD office for the SW UPIC.",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "none verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED (claims system is not a Veritas company; TPL not verified)",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S74"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S7",
+     "S8"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "UT",
+   "jurisdiction": "Utah",
+   "mmis_fiscal_agent": "State PRISM system; company not named",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://medicaid.utah.gov/prism/",
+   "mmis_source_date": "2023-05-01",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S75"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "VT",
+   "jurisdiction": "Vermont",
+   "mmis_fiscal_agent": "Gainwell Technologies (MMIS and Fiscal Agent Services, contract 42868)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://dvha.vermont.gov/sites/dvha/files/documents/Administration/Gainwell_Technologies_Contract__42868_Executed.pdf",
+   "mmis_source_date": "2022-01-01 to 2026-12-31",
+   "mmis_note": "",
+   "tpl_holder": "Gainwell Technologies (TPL and estate recovery functions in MMIS contract 42868)",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "https://dvha.vermont.gov/sites/dvha/files/documents/Administration/Gainwell_Technologies_Contract__42868_Executed.pdf",
+   "tpl_source_date": "2022-01-01 to 2026-12-31",
+   "tpl_note": "",
+   "upic_jurisdiction": "Northeast (NE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2016-11-01 to 2027-10-31",
+   "upic_note": "",
+   "rac_region_part_ab": "1",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC21C0007_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Performant Recovery, Inc. for Region 1; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked); Gainwell (TPL; Veritas-owned since 2020-10-01)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S76"
+    ],
+    "tpl": [
+     "S76"
+    ],
+    "upic": [
+     "S2",
+     "S3",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S11",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "VA",
+   "jurisdiction": "Virginia",
+   "mmis_fiscal_agent": "Conduent (Fiscal Agent Services contractor)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.dmas.virginia.gov/for-providers/",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southeast (SE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2017-08-04 to 2027-02-17",
+   "upic_note": "Directory lists Virginia under both NE and SE UPIC blocks (both SafeGuard).",
+   "rac_region_part_ab": "3",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) names Cotiviti, LLC for Region 3; Region 5 listed as Performant.",
+   "veritas_payment_side": "none verified",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 3, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED (claims system is not a Veritas company; TPL not verified)",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S77"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S4",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S9",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "WA",
+   "jurisdiction": "Washington",
+   "mmis_fiscal_agent": "Acentra Health (CNSI) ProviderOne per trade press only",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://www.executivegov.com/articles/cnsi-receives-five-year-providerone-mmis-contract-extension-from-washington-state-health-care-authority-ceo-todd-stottlemy",
+   "mmis_source_date": "2021-03-18 (secondary)",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S78"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "WV",
+   "jurisdiction": "West Virginia",
+   "mmis_fiscal_agent": "Gainwell Technologies (BMS fiscal agent)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://bms.wv.gov/providers/gainwell-technology",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Health Management Systems (HMS), a Gainwell company (contracted by WV DoHS Bureau for Medical Services)",
+   "tpl_status": "VERIFIED",
+   "tpl_source_url": "http://www.wvrecovery.com/",
+   "tpl_source_date": "read 2026-11-21",
+   "tpl_note": "Statement is on the HMS-run state program site.",
+   "upic_jurisdiction": "Southeast (SE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2017-08-04 to 2027-02-17",
+   "upic_note": "",
+   "rac_region_part_ab": "3",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) names Cotiviti, LLC for Region 3; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked); HMS (TPL; Gainwell-owned since 2021-04-01)",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 3, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S79"
+    ],
+    "tpl": [
+     "S92"
+    ],
+    "upic": [
+     "S2",
+     "S4",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S9",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "WI",
+   "jurisdiction": "Wisconsin",
+   "mmis_fiscal_agent": "Gainwell Technologies (Medicaid fiscal agent)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://docs.legis.wisconsin.gov/misc/lfb/budget/2025_27_biennial_budget/302_budget_papers/425_health_services_foodshare_and_medical_assistance_administration_medicaid_and_foodshare_contracts.pdf",
+   "mmis_source_date": "2025",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Midwest",
+   "upic_holder": "CoventBridge (USA) LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600079I_7530",
+   "upic_source_date": "2016-05-24 to 2027-07-18",
+   "upic_note": "",
+   "rac_region_part_ab": "2",
+   "rac_ab_holder": "Performant Recovery, Inc. (\"Performant, a Machinify company\")",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names Cotiviti, LLC for Region 2 (Performant took Region 2 under a Mar 24, 2022 award); Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked)",
+   "veritas_integrity_side": "Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES",
+   "strongest_link": "C: Cotiviti RAC Region 5 only",
+   "earliest_possible_overlap_date": "2025-04-28 (Region 5 award date; Cotiviti reviews began summer 2025)",
+   "source_numbers": {
+    "mmis": [
+     "S80"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S5"
+    ],
+    "rac": [
+     "S1",
+     "S12",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "WY",
+   "jurisdiction": "Wyoming",
+   "mmis_fiscal_agent": "Acentra Health (Fiscal Agent, Benefit Management System)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://wyomingmedicaid.com/portal/Wyoming_BMS",
+   "mmis_source_date": "read 2026-11-21",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "none verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED (claims system is not a Veritas company; TPL not verified)",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S81"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "PR",
+   "jurisdiction": "Puerto Rico",
+   "mmis_fiscal_agent": "Gainwell/DXC (Core MMIS)",
+   "mmis_status": "VERIFIED",
+   "mmis_source_url": "https://www.salud.pr.gov/menuInst/download/890",
+   "mmis_source_date": "2021-07",
+   "mmis_note": "Older source (July 2021); current status not re-checked.",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southeast (SE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2017-08-04 to 2027-02-17",
+   "upic_note": "",
+   "rac_region_part_ab": "3",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) names Cotiviti, LLC for Region 3; Region 5 listed as Performant.",
+   "veritas_payment_side": "Gainwell (MMIS/fiscal agent; Veritas-owned since 2020-10-01; state contract start not checked) [older record]",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 3, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "YES (older record only)",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "2021-05-06 (full Veritas ownership of SafeGuard's parent; Veritas held about 12-14.5% of it from Oct 1, 2020)",
+   "source_numbers": {
+    "mmis": [
+     "S82"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S4",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S9",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "VI",
+   "jurisdiction": "U.S. Virgin Islands",
+   "mmis_fiscal_agent": "Not verified; USVI DHS post says Gainwell took over Medicaid provider enrollment on March 2, 2026",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "https://www.facebook.com/usvidhs/posts/-important-update-for-medicaid-providersstarting-monday-march-2-2026-provider-en/1230317629288590/",
+   "mmis_source_date": "2026-03",
+   "mmis_note": "Seen only as a search excerpt of an agency social-media post.",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "Southeast (SE UPIC)",
+   "upic_holder": "SafeGuard Services LLC",
+   "upic_owner": "Peraton (Veritas Capital) since May 6, 2021",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530 | https://www.peraton.com/investigative-services/",
+   "upic_source_date": "2017-08-04 to 2027-02-17",
+   "upic_note": "",
+   "rac_region_part_ab": "3",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE- | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) names Cotiviti, LLC for Region 3; Region 5 listed as Performant.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "SafeGuard UPIC (Peraton, 100% Veritas); Cotiviti RAC Region 3, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "A: SafeGuard UPIC",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [
+     "S83"
+    ],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S4",
+     "S21"
+    ],
+    "rac": [
+     "S1",
+     "S9",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "GU",
+   "jurisdiction": "Guam",
+   "mmis_fiscal_agent": "Not verified",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "",
+   "mmis_source_date": "",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "AS",
+   "jurisdiction": "American Samoa",
+   "mmis_fiscal_agent": "Not verified",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "",
+   "mmis_source_date": "",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  },
+  {
+   "code": "MP",
+   "jurisdiction": "Northern Mariana Islands",
+   "mmis_fiscal_agent": "Not verified",
+   "mmis_status": "NOT VERIFIED",
+   "mmis_source_url": "",
+   "mmis_source_date": "",
+   "mmis_note": "",
+   "tpl_holder": "Not verified",
+   "tpl_status": "NOT VERIFIED",
+   "tpl_source_url": "",
+   "tpl_source_date": "",
+   "tpl_note": "",
+   "upic_jurisdiction": "West",
+   "upic_holder": "Qlarant Integrity Solutions LLC",
+   "upic_owner": "not Veritas",
+   "upic_status": "VERIFIED",
+   "upic_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map | https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "upic_source_date": "2017-02-16 to 2026-12-31",
+   "upic_note": "",
+   "rac_region_part_ab": "4",
+   "rac_ab_holder": "Cotiviti GOV Services LLC",
+   "rac_region5_holder": "Cotiviti GOV Services LLC (nationwide DMEPOS/home health/hospice)",
+   "rac_status": "VERIFIED",
+   "rac_source_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program | https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm | https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed | https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "rac_source_date": "RAC page modified 2026-09-28; Regions 3-5 awarded 2025-04-28",
+   "rac_note": "Directory (2024) still names HMS Federal Solutions for Region 4 and Performant for Region 5. The RAC page (2026) is newer: Cotiviti GOV Services won Regions 3, 4 and 5 on Apr 28, 2025.",
+   "veritas_payment_side": "not verified",
+   "veritas_integrity_side": "Cotiviti RAC Region 4, Part A/B (Veritas and KKR, equal stakes); Cotiviti RAC Region 5, DME/home health/hospice, nationwide",
+   "same_owner_both_sides": "NOT VERIFIED",
+   "strongest_link": "B: Cotiviti RAC Part A/B",
+   "earliest_possible_overlap_date": "",
+   "source_numbers": {
+    "mmis": [],
+    "tpl": [],
+    "upic": [
+     "S2",
+     "S6"
+    ],
+    "rac": [
+     "S1",
+     "S13",
+     "S14",
+     "S10"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  {
+   "number": "S1",
+   "id": "RAC_PAGE",
+   "url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Recovery-Audit-Program",
+   "what_it_says": "CMS, Medicare Fee-for-Service Recovery Audit Program page (RAC regions, holders, award news)",
+   "source_date": "page last modified 2026-09-28",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AL",
+    "AK",
+    "AZ",
+    "AR",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "DC",
+    "FL",
+    "GA",
+    "HI",
+    "ID",
+    "IL",
+    "IN",
+    "IA",
+    "KS",
+    "KY",
+    "LA",
+    "ME",
+    "MD",
+    "MA",
+    "MI",
+    "MN",
+    "MS",
+    "MO",
+    "MT",
+    "NE",
+    "NV",
+    "NH",
+    "NJ",
+    "NM",
+    "NY",
+    "NC",
+    "ND",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "RI",
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VT",
+    "VA",
+    "WA",
+    "WV",
+    "WI",
+    "WY",
+    "PR",
+    "VI",
+    "GU",
+    "AS",
+    "MP"
+   ]
+  },
+  {
+   "number": "S2",
+   "id": "RCD",
+   "url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/Review-Contractor-Directory-Interactive-Map",
+   "what_it_says": "CMS Review Contractor Directory - Interactive Map (state-by-state UPIC and RAC listings)",
+   "source_date": "page last modified 2024-11-27 (RAC entries are out of date)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AL",
+    "AK",
+    "AZ",
+    "AR",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "DC",
+    "FL",
+    "GA",
+    "HI",
+    "ID",
+    "IL",
+    "IA",
+    "KS",
+    "KY",
+    "LA",
+    "ME",
+    "MD",
+    "MA",
+    "MI",
+    "MN",
+    "MS",
+    "MO",
+    "MT",
+    "NE",
+    "NV",
+    "NH",
+    "NJ",
+    "NM",
+    "NY",
+    "NC",
+    "ND",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "RI",
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VT",
+    "VA",
+    "WA",
+    "WV",
+    "WI",
+    "WY",
+    "PR",
+    "VI",
+    "GU",
+    "AS",
+    "MP"
+   ]
+  },
+  {
+   "number": "S3",
+   "id": "USAS_NE",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530",
+   "what_it_says": "USAspending: SafeGuard Services LLC, UPIC North-Eastern jurisdiction task order HHSM500T0001",
+   "source_date": "2016-11-01 to 2027-10-31",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "CT",
+    "DE",
+    "DC",
+    "ME",
+    "MD",
+    "MA",
+    "NH",
+    "NJ",
+    "NY",
+    "PA",
+    "RI",
+    "VT"
+   ]
+  },
+  {
+   "number": "S4",
+   "id": "USAS_SE",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600083I_7530",
+   "what_it_says": "USAspending: SafeGuard Services LLC, UPIC South-Eastern jurisdiction task order HHSM500T0002",
+   "source_date": "2017-08-04 to 2027-02-17",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AL",
+    "FL",
+    "GA",
+    "NC",
+    "SC",
+    "TN",
+    "VA",
+    "WV",
+    "PR",
+    "VI"
+   ]
+  },
+  {
+   "number": "S5",
+   "id": "USAS_MW",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600079I_7530",
+   "what_it_says": "USAspending: CoventBridge (USA) LLC, Midwestern jurisdiction UPIC task order HHSM500T0001",
+   "source_date": "2016-05-24 to 2027-07-18",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "IL",
+    "IN",
+    "IA",
+    "KS",
+    "KY",
+    "MI",
+    "MN",
+    "MO",
+    "NE",
+    "OH",
+    "WI"
+   ]
+  },
+  {
+   "number": "S6",
+   "id": "USAS_W",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+   "what_it_says": "USAspending: Qlarant Integrity Solutions LLC, UPIC Western jurisdiction task order",
+   "source_date": "2017-02-16 to 2026-12-31",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AK",
+    "AZ",
+    "CA",
+    "HI",
+    "ID",
+    "MT",
+    "NV",
+    "ND",
+    "OR",
+    "SD",
+    "UT",
+    "WA",
+    "WY",
+    "GU",
+    "AS",
+    "MP"
+   ]
+  },
+  {
+   "number": "S7",
+   "id": "USAS_SW",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530",
+   "what_it_says": "USAspending: Qlarant Integrity Solutions LLC, UPIC South-Western jurisdiction task order",
+   "source_date": "2017-09-15 to 2027-11-30",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AR",
+    "CO",
+    "LA",
+    "MS",
+    "NM",
+    "OK",
+    "TX"
+   ]
+  },
+  {
+   "number": "S8",
+   "id": "QLARANT_SW",
+   "url": "https://www.qlarant.com/upic/",
+   "what_it_says": "Qlarant: \"CMS awarded the UPIC Southwest contract to Qlarant in 2017\"",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AR",
+    "CO",
+    "LA",
+    "MS",
+    "NM",
+    "OK",
+    "TX"
+   ]
+  },
+  {
+   "number": "S9",
+   "id": "USAS_RAC3",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ006_7530_-NONE-_-NONE-",
+   "what_it_says": "USAspending: Cotiviti GOV Services LLC, Recovery Audit Contractor Region 3 (75FCMC25CJ006)",
+   "source_date": "2025-05-01 to 2033-10-30",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AL",
+    "FL",
+    "GA",
+    "NC",
+    "SC",
+    "TN",
+    "VA",
+    "WV",
+    "PR",
+    "VI"
+   ]
+  },
+  {
+   "number": "S10",
+   "id": "USAS_RAC5",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC25CJ008_7530_-NONE-_-NONE-",
+   "what_it_says": "USAspending: Cotiviti GOV Services LLC, Recovery Audit Contractor Region 5 (75FCMC25CJ008)",
+   "source_date": "2025-05-01 to 2033-10-30",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AL",
+    "AK",
+    "AZ",
+    "AR",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "DC",
+    "FL",
+    "GA",
+    "HI",
+    "ID",
+    "IL",
+    "IN",
+    "IA",
+    "KS",
+    "KY",
+    "LA",
+    "ME",
+    "MD",
+    "MA",
+    "MI",
+    "MN",
+    "MS",
+    "MO",
+    "MT",
+    "NE",
+    "NV",
+    "NH",
+    "NJ",
+    "NM",
+    "NY",
+    "NC",
+    "ND",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "RI",
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VT",
+    "VA",
+    "WA",
+    "WV",
+    "WI",
+    "WY",
+    "PR",
+    "VI",
+    "GU",
+    "AS",
+    "MP"
+   ]
+  },
+  {
+   "number": "S11",
+   "id": "USAS_RAC1",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC21C0007_7530_-NONE-_-NONE-",
+   "what_it_says": "USAspending: Performant Recovery, Inc., RAC Region 1 (75FCMC21C0007)",
+   "source_date": "2021-03-26 to 2029-09-25",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "CT",
+    "IN",
+    "KY",
+    "ME",
+    "MA",
+    "MI",
+    "NH",
+    "NY",
+    "OH",
+    "RI",
+    "VT"
+   ]
+  },
+  {
+   "number": "S12",
+   "id": "USAS_RAC2",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0008_7530_-NONE-_-NONE-",
+   "what_it_says": "USAspending: Performant Recovery, Inc., RAC Region 2 (75FCMC22C0008)",
+   "source_date": "2022-03-24 to 2031-07-01",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AR",
+    "CO",
+    "IL",
+    "IA",
+    "KS",
+    "LA",
+    "MN",
+    "MS",
+    "MO",
+    "NE",
+    "NM",
+    "OK",
+    "TX",
+    "WI"
+   ]
+  },
+  {
+   "number": "S13",
+   "id": "HMS_10Q_2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1196501/000117184316013099/f10q_110916p.htm",
+   "what_it_says": "HMS Holdings 10-Q: \"On October 31, 2016, CMS announced the award of RAC Region 4 to our wholly owned subsidiary HMS Federal Solutions.\"",
+   "source_date": "2016-11-09 (filed)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AK",
+    "AZ",
+    "CA",
+    "DE",
+    "DC",
+    "HI",
+    "ID",
+    "MD",
+    "MT",
+    "NV",
+    "NJ",
+    "ND",
+    "OR",
+    "PA",
+    "SD",
+    "UT",
+    "WA",
+    "WY",
+    "GU",
+    "AS",
+    "MP"
+   ]
+  },
+  {
+   "number": "S14",
+   "id": "COTIVITI_HMS",
+   "url": "https://www.cotiviti.com/press-release/veritas-capital-backed-gainwell-completes-acquisition-of-hms-condensed",
+   "what_it_says": "Cotiviti release: acquired HMS business lines from Gainwell incl. \"Federal Business: Including CMS RAC Region 4, Veterans Affairs RAC, and Healthcare Fraud Prevention Partnership\"",
+   "source_date": "undated (2021, after Gainwell closed on HMS)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AK",
+    "AZ",
+    "CA",
+    "DE",
+    "DC",
+    "HI",
+    "ID",
+    "MD",
+    "MT",
+    "NV",
+    "NJ",
+    "ND",
+    "OR",
+    "PA",
+    "SD",
+    "UT",
+    "WA",
+    "WY",
+    "GU",
+    "AS",
+    "MP"
+   ]
+  },
+  {
+   "number": "S15",
+   "id": "PERSPECTA_992",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724670/000119312518185743/d452443dex992.htm",
+   "what_it_says": "Perspecta release (8-K Ex. 99.2): Veritas affiliates received $400 million and about 23 million shares, \"approximately 14 percent\" of Perspecta",
+   "source_date": "2018-06-01 (release); filed 2018-06-06",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "ALL rows: ownership chain (owner and since-date columns)"
+   ]
+  },
+  {
+   "number": "S16",
+   "id": "SC13DA_2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724670/000114036121002382/nc10019356x3_sc13da.htm",
+   "what_it_says": "Schedule 13D/A No. 2 on Perspecta (Veritas filers): SI Organization Holdings / Veritas Capital Fund IV 18,877,244 shares, 11.7%; Ramzi M. Musallam 23,273,341 shares, 14.5%",
+   "source_date": "2021-01-27 (date of event)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "ALL rows: ownership chain (owner and since-date columns)"
+   ]
+  },
+  {
+   "number": "S17",
+   "id": "DXC_2020",
+   "url": "https://dxc.com/us/en/about-us/newsroom/press-releases/10012020",
+   "what_it_says": "DXC release: sale of US state and local health and human services business to Veritas Capital completed (Gainwell)",
+   "source_date": "2020-10-01",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "ALL rows: ownership chain (owner and since-date columns)"
+   ]
+  },
+  {
+   "number": "S18",
+   "id": "HMS_8K_2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/1196501/000110465921045610/tm2111544d1_8k.htm",
+   "what_it_says": "HMS Holdings 8-K: HMS became a wholly owned subsidiary of Gainwell",
+   "source_date": "2021-04-01",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "ALL rows: ownership chain (owner and since-date columns)"
+   ]
+  },
+  {
+   "number": "S19",
+   "id": "PERSPECTA_8K_2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724670/000114036121016207/nc10023424x11_8k.htm",
+   "what_it_says": "Perspecta 8-K: Perspecta became a wholly owned subsidiary of Jaguar ParentCo (Veritas/Peraton)",
+   "source_date": "2021-05-06",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "ALL rows: ownership chain (owner and since-date columns)"
+   ]
+  },
+  {
+   "number": "S20",
+   "id": "VERITAS_PERSPECTA",
+   "url": "https://www.veritascapital.com/?p=222",
+   "what_it_says": "Veritas release: Perspecta combines with Peraton, a Veritas portfolio company",
+   "source_date": "2021-05-06",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "ALL rows: ownership chain (owner and since-date columns)"
+   ]
+  },
+  {
+   "number": "S21",
+   "id": "PERATON_SG",
+   "url": "https://www.peraton.com/investigative-services/",
+   "what_it_says": "Peraton Investigative Services page: SafeGuard Services is \"a Peraton company\"",
+   "source_date": "read 2026-11-19 (site check)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AL",
+    "CT",
+    "DE",
+    "DC",
+    "FL",
+    "GA",
+    "ME",
+    "MD",
+    "MA",
+    "NH",
+    "NJ",
+    "NY",
+    "NC",
+    "PA",
+    "RI",
+    "SC",
+    "TN",
+    "VT",
+    "VA",
+    "WV",
+    "PR",
+    "VI"
+   ]
+  },
+  {
+   "number": "S22",
+   "id": "SATNEWS_2017",
+   "url": "https://satnews.com/2017/07/31/peraton-former-harris-government-services-business-now-has-an-official-name/",
+   "what_it_says": "SatNews: Veritas-acquired Harris government services business named Peraton",
+   "source_date": "2017-07-31",
+   "read_on": "2026-11-21",
+   "primary": false,
+   "used_for": [
+    "ALL rows: ownership chain (owner and since-date columns)"
+   ]
+  },
+  {
+   "number": "S23",
+   "id": "VERSCEND_2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657197/000155837018007234/ex-99d1.htm",
+   "what_it_says": "Verscend (a Veritas portfolio company) completes purchase of Cotiviti (SEC Ex. 99)",
+   "source_date": "2018-08-27",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "ALL rows: ownership chain (owner and since-date columns)"
+   ]
+  },
+  {
+   "number": "S24",
+   "id": "VERITAS_COTIVITI",
+   "url": "https://www.veritascapital.com/cotiviti-completes-recapitalization-with-kkr-and-long-standing-owner-veritas/",
+   "what_it_says": "Veritas release: \"KKR and Veritas are now co-sponsors with equal ownership stakes in Cotiviti\"",
+   "source_date": "2024-05-02",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "ALL rows: ownership chain (owner and since-date columns)"
+   ]
+  },
+  {
+   "number": "S25",
+   "id": "GAO_B415062",
+   "url": "https://www.gao.gov/assets/b-415062%2Cb-415062.2.pdf",
+   "what_it_says": "GAO decision B-415062 (AdvanceMed protest of SE UPIC award to SafeGuard): sustained",
+   "source_date": "2017-11-17",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "context only (already on david-medeiros.com/same-owner/)"
+   ]
+  },
+  {
+   "number": "S26",
+   "id": "SAME_OWNER",
+   "url": "https://www.david-medeiros.com/same-owner/",
+   "what_it_says": "Site page already verified Nov 19, 2026 (ownership chain, CT contracts)",
+   "source_date": "2026-11-19",
+   "read_on": "2026-11-21",
+   "primary": false,
+   "used_for": [
+    "CT"
+   ]
+  },
+  {
+   "number": "S27",
+   "id": "AL_ALERT",
+   "url": "https://medicaid.alabama.gov/alert_detail.aspx?ID=16627",
+   "what_it_says": "Alabama Medicaid alert: \"the Medicaid Management Information System (MMIS), operated by Gainwell\"",
+   "source_date": "dates on page 9/20/2025; read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AL"
+   ]
+  },
+  {
+   "number": "S28",
+   "id": "AK_CONDUENT",
+   "url": "https://www.news.conduent.com/news/alaska-awards-92-million-contract-to-conduent-to-enhance-medicaid-program-delivery-systems",
+   "what_it_says": "Conduent release: Alaska awards $92 million contract to Conduent (Medicaid systems); Alaska provider portal footer (c)2026 Conduent",
+   "source_date": "2025-01-15",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AK"
+   ]
+  },
+  {
+   "number": "S29",
+   "id": "AK_DHCS",
+   "url": "https://health.alaska.gov/dhcs/Pages/default.aspx",
+   "what_it_says": "Alaska DHCS page: Recipient Helpline e-mail memberhelp@gainwelltechnologies.com",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AK (note only)"
+   ]
+  },
+  {
+   "number": "S30",
+   "id": "AZ_AHCCCS",
+   "url": "https://www.azahcccs.gov/shared/News/GeneralNews/MainframeModernizationContractAward.html",
+   "what_it_says": "AHCCCS: PMMIS \"manages all of the critical Medicaid business functions for Arizona and Hawaii\"; NTT Data roadmap contract",
+   "source_date": "2021-11-05",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AZ",
+    "HI"
+   ]
+  },
+  {
+   "number": "S31",
+   "id": "AR_FAQ",
+   "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/helpful-information-for-providers/provider-faqs/",
+   "what_it_says": "Arkansas DHS provider FAQ: send adjustments to Gainwell Technologies; \"The Arkansas Medicaid fiscal agent\"; Form HP-AR-004 mail to Gainwell Technologies",
+   "source_date": "undated; read 2026-11-21 (search excerpt)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AR"
+   ]
+  },
+  {
+   "number": "S32",
+   "id": "CA_DHCS",
+   "url": "https://www.dhcs.ca.gov/services/medi-cal-resources/for-medi-cal-providers-for-medi-cal-providers/",
+   "what_it_says": "DHCS: CA-MMIS \"and its contracted Fiscal Intermediary (FI)\" (company not named)",
+   "source_date": "page modified 2026-09-28",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "CA"
+   ]
+  },
+  {
+   "number": "S33",
+   "id": "CO_HCPF_MMIS",
+   "url": "https://hcpf.colorado.gov/mmis-procurement",
+   "what_it_says": "HCPF MMIS page: Colorado interChange \"managed by Gainwell\"; module table: Core MMIS Gainwell->Gainwell; Third Party Liability Gainwell->Gainwell",
+   "source_date": "read 2026-11-21 (changes dated May 2025)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "CO"
+   ]
+  },
+  {
+   "number": "S34",
+   "id": "CO_HELP",
+   "url": "https://hcpf.colorado.gov/provider-help",
+   "what_it_says": "HCPF provider help: \"Fiscal Agent Gainwell Technologies\"",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "CO"
+   ]
+  },
+  {
+   "number": "S35",
+   "id": "CT_DSS_PR",
+   "url": "https://portal.ct.gov/dss/press-room/press-releases/ct-dss-and-gainwell-technologies-announces-security-incident-affecting-provider-portal",
+   "what_it_says": "CT DSS release: \"Gainwell Technologies, the state's fiscal agent and account administrator for the Connecticut Medicaid program (HUSKY)\"",
+   "source_date": "2026 (incident June 25, 2026)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "CT"
+   ]
+  },
+  {
+   "number": "S36",
+   "id": "CT_PORTAL",
+   "url": "https://www.ctdssmap.com/CTPortal/",
+   "what_it_says": "CT Medical Assistance Program site \"provided by Gainwell Technologies\"; \"Procedures for Updating Client Third Party Liability Information NEW HMS Phone Number\" (posted 6/7/23)",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "CT"
+   ]
+  },
+  {
+   "number": "S37",
+   "id": "DE_DENTAL",
+   "url": "https://medicaidpublications.dhss.delaware.gov/docs/Search?Command=Core_Download&EntryId=212",
+   "what_it_says": "DMAP Dental Billing manual: \"Gainwell Technologies (Gainwell) is the Fiscal Agent for the Delaware Medical Assistance Program\"",
+   "source_date": "read 2026-11-21; Part C manual revised 11/17/2023 says the same",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "DE"
+   ]
+  },
+  {
+   "number": "S38",
+   "id": "DC_MDL",
+   "url": "https://dhcf.dc.gov/publication/medicaid-director-letter-mdl-26-01-dhcf-fiscal-agent-transition-gainwell-technologies",
+   "what_it_says": "DHCF Medicaid Director Letter MDL 26-01: DHCF Fiscal Agent Transition to Gainwell Technologies (effective March 2, 2026)",
+   "source_date": "2026-02-03",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "DC"
+   ]
+  },
+  {
+   "number": "S39",
+   "id": "FL_FACTS",
+   "url": "https://facts.fldfs.com/Search/ContractDetail.aspx?AgencyId=680000&ContractId=MED37",
+   "what_it_says": "Florida FACTS: AHCA contract MED037 \"Medicaid Fiscal Agent Services\", vendor GAINWELL TECHNOLOGIES LLC",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "FL"
+   ]
+  },
+  {
+   "number": "S40",
+   "id": "FL_AHCA",
+   "url": "https://ahca.myflorida.com/provider/support.html",
+   "what_it_says": "AHCA Provider Support: \"Gainwell Technologies - Florida Medicaid's fiscal agent\"",
+   "source_date": "read 2026-11-21 (search excerpt)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "FL"
+   ]
+  },
+  {
+   "number": "S41",
+   "id": "GA_MMIS",
+   "url": "https://www.mmis.georgia.gov/portal/",
+   "what_it_says": "GAMMIS: \"Gainwell Technologies is the fiscal agent for the Georgia Department of Community Health\"",
+   "source_date": "read 2026-11-21 (c)2026",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "GA"
+   ]
+  },
+  {
+   "number": "S42",
+   "id": "ID_IDHW",
+   "url": "https://healthandwelfare.idaho.gov/providers/idaho-medicaid-providers/information-medicaid-providers",
+   "what_it_says": "Idaho DHW: \"Idaho Medicaid contracts with Gainwell Technologies for the MMIS claims processing center\"",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "ID"
+   ]
+  },
+  {
+   "number": "S43",
+   "id": "IL_SMHP",
+   "url": "https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/illinoishitsmhpu2021final50.pdf",
+   "what_it_says": "Illinois HFS State Medicaid HIT Plan Update: HFS MMIS implemented 1982, legacy; IMPACT provider system",
+   "source_date": "2022-03-30",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "IL"
+   ]
+  },
+  {
+   "number": "S44",
+   "id": "IN_PARTNER",
+   "url": "https://www.in.gov/medicaid/partners/medicaid-partners/gainwell-technologies/",
+   "what_it_says": "Indiana Medicaid: Gainwell \"contracted with the state of Indiana since 1991 ... responsible for ... Core MMIS\"; \"fiscal agent for the IHCP\"",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "IN"
+   ]
+  },
+  {
+   "number": "S45",
+   "id": "IA_SECONDARY",
+   "url": "https://medicaidmonitor.org/state/ia",
+   "what_it_says": "Secondary: \"Noridian Healthcare Solutions operates Iowa Medicaid's Core MMIS Services\"",
+   "source_date": "2026-08-29 (secondary)",
+   "read_on": "2026-11-21",
+   "primary": false,
+   "used_for": [
+    "IA"
+   ]
+  },
+  {
+   "number": "S46",
+   "id": "KS_KMAP",
+   "url": "https://portal.kmap-state-ks.us/Documents/Provider/Bulletins/25047-Medicaid_as_Primary_Payor_of_Exempt_Formulas_Revised_August_2025.pdf",
+   "what_it_says": "KMAP General Bulletin 25047: \"Gainwell Technologies is the fiscal agent for KMAP\"",
+   "source_date": "2025-08",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "KS"
+   ]
+  },
+  {
+   "number": "S47",
+   "id": "KY_CHFS",
+   "url": "https://www.chfs.ky.gov/agencies/dms/dca/waivers/waiverapplicationABILTC.pdf",
+   "what_it_says": "Kentucky DMS waiver application: \"The Department contracts with Gainwell Technologies as a fiscal agent to pay claims through the MMIS\"; kymmis.com notice Apr 30, 2026",
+   "source_date": "2024-12-17",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "KY"
+   ]
+  },
+  {
+   "number": "S48",
+   "id": "LA_LDH",
+   "url": "https://ldh.la.gov/medicaid/claims-and-billing",
+   "what_it_says": "LDH: \"the Medicaid Fiscal Intermediary (Gainwell Technologies), which is responsible for the payment of claims\"",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "LA"
+   ]
+  },
+  {
+   "number": "S49",
+   "id": "ME_BULLETIN",
+   "url": "https://www.maine.gov/dhhs/oms/providers/provider-bulletins/attention-trading-partners-what-you-need-know-and-do-mainecares-new-online-portal-2026-05-0",
+   "what_it_says": "Maine OMS bulletin: \"OMS, in partnership with Gainwell Technologies, is launching an upgraded MIHMS, our claims processing system\"; MaineCare portal (c)2026 Gainwell",
+   "source_date": "2026-05",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "ME"
+   ]
+  },
+  {
+   "number": "S50",
+   "id": "MA_POSC",
+   "url": "https://www.mass.gov/mmis-and-posc-information-for-masshealth-providers",
+   "what_it_says": "MassHealth MMIS/POSC page (no vendor named)",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "MA"
+   ]
+  },
+  {
+   "number": "S51",
+   "id": "MD_EMED",
+   "url": "https://emedicaid.health.maryland.gov/emedicaid/",
+   "what_it_says": "Maryland eMedicaid page (no vendor named)",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "MD"
+   ]
+  },
+  {
+   "number": "S52",
+   "id": "MI_DTMB",
+   "url": "https://www.michigan.gov/dtmb/-/media/Project/Websites/dtmb/Procurement/Contracts/003/6200168%20CN19toPresent.pdf",
+   "what_it_says": "Michigan DTMB Change Notice 62, contract MA071B6200168C (CHAMPS) with Acentra Health, LLC",
+   "source_date": "effective 2026-02-01",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "MI"
+   ]
+  },
+  {
+   "number": "S53",
+   "id": "MN_DHS",
+   "url": "https://www.house.mn.gov/comm/docs/FiFLN4Emk0WO-365xKHq2Q.pdf",
+   "what_it_says": "Minnesota DHS IT overview to legislature: MMIS (claims payment and provider management) is a DHS system",
+   "source_date": "2021-02-09",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "MN"
+   ]
+  },
+  {
+   "number": "S54",
+   "id": "MS_DOM",
+   "url": "https://medicaid.ms.gov/wp-content/uploads/2022/12/Late-Breaking-News_121622.pdf",
+   "what_it_says": "Mississippi DOM: \"Effective October 3, 2022, the Division of Medicaid (DOM) transitioned to a new fiscal agent, Gainwell Technologies\"",
+   "source_date": "2022-12-16",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "MS"
+   ]
+  },
+  {
+   "number": "S55",
+   "id": "MO_DSS",
+   "url": "https://dss.mo.gov/mhd/hot-tips/electronic-claim-submission",
+   "what_it_says": "MO DSS: eMOMED registration via the Wipro Infocrossing Help Desk",
+   "source_date": "page dated 2014-09-22",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "MO"
+   ]
+  },
+  {
+   "number": "S56",
+   "id": "MT_DPHHS",
+   "url": "https://dphhs.mt.gov/assets/montanahealthcareprograms/PrepareFortheMontanaHealthcareClaimsSystemTransition.pdf",
+   "what_it_says": "Montana DPHHS: move from \"the current fiscal agent, Conduent\" to Gainwell (Montana Healthcare Claims System)",
+   "source_date": "transition 2026-12-14 (scheduled)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "MT"
+   ]
+  },
+  {
+   "number": "S57",
+   "id": "NE_MAXIMUS",
+   "url": "https://maximus.com/news/nebraska-mmis-provider-contract",
+   "what_it_says": "Maximus: contract to support Nebraska MMIS Provider module",
+   "source_date": "2022-08-17",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "NE"
+   ]
+  },
+  {
+   "number": "S58",
+   "id": "NV_PORTAL",
+   "url": "https://www.medicaid.nv.gov/providers/edi",
+   "what_it_says": "Nevada Medicaid provider portal \"Powered by Gainwell\"; Gainwell Technologies Contact Center",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "NV"
+   ]
+  },
+  {
+   "number": "S59",
+   "id": "NH_DHHS",
+   "url": "https://www.dhhs.nh.gov/conduent-provider-relations",
+   "what_it_says": "NH DHHS: \"Conduent Provider Relations\" (nhproviderrelations@conduent.com)",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "NH"
+   ]
+  },
+  {
+   "number": "S60",
+   "id": "NJ_MMIS_DOC",
+   "url": "https://www.njmmis.com/documentDownload.aspx?document=autoPayAuthAgree.pdf",
+   "what_it_says": "NJ MMIS form: \"Gainwell Technologies, acting as Fiscal Agent for the State of New Jersey, Division of Medical Assistance\"",
+   "source_date": "read 2026-11-21 (search excerpt)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "NJ"
+   ]
+  },
+  {
+   "number": "S61",
+   "id": "NY_DOH",
+   "url": "https://health.ny.gov/funding/single_source/c014305_x22.htm",
+   "what_it_says": "NYS DOH: extension of the CSRA eMedNY contract (C014305) \"to ... continue providing MMIS fiscal agent services\"; Comptroller approval 11/12/2024; vendor CSRA State and Local Solutions LLC",
+   "source_date": "2024-11-12",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "NY"
+   ]
+  },
+  {
+   "number": "S62",
+   "id": "NY_EMEDNY",
+   "url": "https://www.emedny.org/",
+   "what_it_says": "eMedNY: \"Billing related questions can be directed to GDIT\"",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "NY"
+   ]
+  },
+  {
+   "number": "S63",
+   "id": "NC_GDIT",
+   "url": "https://www.gdit.com/about-gdit/press-releases/gdit-awarded-usd524-million-north-carolina-medicaid-management-information/",
+   "what_it_says": "GDIT: $524 million North Carolina MMIS contract extension; NCTracks site footer \"CSRA\"",
+   "source_date": "release date not shown; read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "NC"
+   ]
+  },
+  {
+   "number": "S64",
+   "id": "ND_CONDUENT",
+   "url": "https://investor.conduent.com/news-releases/news-release-details/conduent-upgrade-medicaid-management-information-system",
+   "what_it_says": "Conduent: to upgrade North Dakota MMIS technology",
+   "source_date": "2021-12-01",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "ND"
+   ]
+  },
+  {
+   "number": "S65",
+   "id": "OH_FAQ",
+   "url": "https://managedcare.medicaid.ohio.gov/wps/wcm/connect/gov/bcdc71a3-1c7f-4b89-9590-6594e7292ed2/Claim+and+Prior+Authorization+Submission+FAQ_July+2023_V4.pdf",
+   "what_it_says": "Ohio Medicaid FAQ: \"Gainwell Technologies, the FI vendor, pays FFS claims on behalf of Ohio Medicaid\"; \"The FI stores third-party liability (TPL) information\"",
+   "source_date": "2023-07 (v4)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "OH"
+   ]
+  },
+  {
+   "number": "S66",
+   "id": "OH_AWARD",
+   "url": "https://medicaid.ohio.gov/news/press-release/12-08-2020-odm-awards-fiscal-intermediary-contract-to-gainwell-technologies",
+   "what_it_says": "ODM: awards fiscal intermediary contract to Gainwell Technologies",
+   "source_date": "2020-12-08",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "OH"
+   ]
+  },
+  {
+   "number": "S67",
+   "id": "OK_EDEA",
+   "url": "https://oklahoma.gov/content/dam/ok/en/okhca/docs/providers/claim-tools/electronic-data-interchange/2026%20EDEA%20Agreement.pdf",
+   "what_it_says": "OHCA 2026 Electronic Data Exchange Agreement among OHCA, Gainwell Technologies, LLC and the trading partner; ohcaprovider.com (c)2026 Gainwell",
+   "source_date": "2026",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "OK"
+   ]
+  },
+  {
+   "number": "S68",
+   "id": "OR_OHA",
+   "url": "https://www.oregon.gov/oha/hsd/ohp/pages/webportal.aspx",
+   "what_it_says": "OHA MMIS provider portal page (no vendor named)",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "OR"
+   ]
+  },
+  {
+   "number": "S69",
+   "id": "PA_DGS",
+   "url": "https://www.emarketplace.state.pa.us/PrintVersion.aspx?id=54632&m=SS",
+   "what_it_says": "PA DGS sole-source form: DHS \"Medicaid Management Information System (MMIS)\", supplier Gainwell Technologies LLC (Camp Hill, PA); \"MMIS Promise Modernization\"",
+   "source_date": "term 2023-11-01 to 2025-10-31; renewal 11/1/25-10/31/28",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "PA"
+   ]
+  },
+  {
+   "number": "S70",
+   "id": "RI_EOHHS",
+   "url": "https://eohhs.ri.gov/sites/g/files/xkgbur226/files/2026-05/Billing%20101.pdf",
+   "what_it_says": "RI EOHHS Billing 101: \"EOHHS contracts with Gainwell Technologies as its Fiscal Agent to process the state's Medicaid\" claims",
+   "source_date": "2026-05",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "RI"
+   ]
+  },
+  {
+   "number": "S71",
+   "id": "SC_DECK",
+   "url": "https://www.scdhhs.gov/sites/dhhs/files/20260429%20Vendor%20Conference%20Deck.pdf",
+   "what_it_says": "SCDHHS vendor conference deck: plan to decommission the legacy MMIS (no fiscal-agent company named)",
+   "source_date": "2026-04-29",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "SC"
+   ]
+  },
+  {
+   "number": "S72",
+   "id": "SD_LRC",
+   "url": "https://mylrc.sdlegislature.gov/api/Documents/Attachment/122601.pdf?Year=2019",
+   "what_it_says": "SD DSS MMIS update to legislature: mainframe legacy MMIS modernized in phases (no vendor named)",
+   "source_date": "2019-05-23",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "SD"
+   ]
+  },
+  {
+   "number": "S73",
+   "id": "TN_CONTRACTS",
+   "url": "https://www.tn.gov/tenncare/information-statistics/tenncare-contracts.html",
+   "what_it_says": "TennCare contracts list: NV3-12056 Gainwell Technologies, LLC - MMIS; 90711 Gainwell - Provider Enrollment Data Solution; 77202 Benefit Recovery - Third-Party Liability Services; NV-75715 Deloitte - MMIS Program Integrity",
+   "source_date": "page modified 2026-11-13",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "TN"
+   ]
+  },
+  {
+   "number": "S74",
+   "id": "TX_TMHP",
+   "url": "https://www.tmhp.com/about-tmhp",
+   "what_it_says": "TMHP: \"a group of contractors under the leadership of Accenture. Accenture administers Texas Medicaid\"",
+   "source_date": "2023-03-22",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "TX"
+   ]
+  },
+  {
+   "number": "S75",
+   "id": "UT_PRISM",
+   "url": "https://medicaid.utah.gov/prism/",
+   "what_it_says": "Utah PRISM page (no vendor named)",
+   "source_date": "2023-05-01",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "UT"
+   ]
+  },
+  {
+   "number": "S76",
+   "id": "VT_CONTRACT",
+   "url": "https://dvha.vermont.gov/sites/dvha/files/documents/Administration/Gainwell_Technologies_Contract__42868_Executed.pdf",
+   "what_it_says": "DVHA contract 42868 with Gainwell Technologies LLC: subject \"MMIS ... and Fiscal Agent Services\"; includes TPL recovery and estate recovery functions",
+   "source_date": "2022-01-01 to 2026-12-31",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "VT"
+   ]
+  },
+  {
+   "number": "S77",
+   "id": "VA_DMAS",
+   "url": "https://www.dmas.virginia.gov/for-providers/",
+   "what_it_says": "DMAS: \"Fiscal Agent Services (FAS) ... FAS Contractor (Conduent)\"",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "VA"
+   ]
+  },
+  {
+   "number": "S78",
+   "id": "WA_EXECGOV",
+   "url": "https://www.executivegov.com/articles/cnsi-receives-five-year-providerone-mmis-contract-extension-from-washington-state-health-care-authority-ceo-todd-stottlemy",
+   "what_it_says": "Trade press: CNSI (now Acentra) five-year ProviderOne MMIS extension",
+   "source_date": "2021-03-18 (secondary)",
+   "read_on": "2026-11-21",
+   "primary": false,
+   "used_for": [
+    "WA"
+   ]
+  },
+  {
+   "number": "S79",
+   "id": "WV_BMS",
+   "url": "https://bms.wv.gov/providers/gainwell-technology",
+   "what_it_says": "WV BMS: \"The Bureau for Medical Services fiscal agent is Gainwell Technologies\"",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "WV"
+   ]
+  },
+  {
+   "number": "S80",
+   "id": "WI_LFB",
+   "url": "https://docs.legis.wisconsin.gov/misc/lfb/budget/2025_27_biennial_budget/302_budget_papers/425_health_services_foodshare_and_medical_assistance_administration_medicaid_and_foodshare_contracts.pdf",
+   "what_it_says": "Wisconsin Legislative Fiscal Bureau paper 425: \"Gainwell Technologies (Gainwell) is the Medicaid program's fiscal agent\"",
+   "source_date": "2025 (2025-27 budget)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "WI"
+   ]
+  },
+  {
+   "number": "S81",
+   "id": "WY_PORTAL",
+   "url": "https://wyomingmedicaid.com/portal/Wyoming_BMS",
+   "what_it_says": "Wyoming Medicaid: \"Acentra Health serves as the Fiscal Agent\" for the Benefit Management System",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "WY"
+   ]
+  },
+  {
+   "number": "S82",
+   "id": "PR_MES",
+   "url": "https://www.salud.pr.gov/menuInst/download/890",
+   "what_it_says": "Puerto Rico Medicaid Program MES document, Table 17: \"Gainwell/DXC - MMIS - Core MMIS solution providing provider enrollment, case tracking, program integrity, data warehouse, and encounter processing\"",
+   "source_date": "2021-07 (older)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "PR"
+   ]
+  },
+  {
+   "number": "S83",
+   "id": "VI_FB",
+   "url": "https://www.facebook.com/usvidhs/posts/-important-update-for-medicaid-providersstarting-monday-march-2-2026-provider-en/1230317629288590/",
+   "what_it_says": "USVI DHS post: from March 2, 2026 \"Gainwell Technologies will assume full responsibility for all Medicaid provider enrollment activities\" (seen as search excerpt only)",
+   "source_date": "2026-03",
+   "read_on": "2026-11-21",
+   "primary": false,
+   "used_for": [
+    "VI"
+   ]
+  },
+  {
+   "number": "S84",
+   "id": "CO_TPL",
+   "url": "https://hcpf.colorado.gov/third-party-liability",
+   "what_it_says": "HCPF TPL page: \"The Department utilizes a vendor, Health Management Systems (HMS), to administer the estate recovery program\"; provider recoveries by HMS",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "CO"
+   ]
+  },
+  {
+   "number": "S85",
+   "id": "FL_TPL",
+   "url": "https://ahca.myflorida.com/medicaid/medicaid-policy-quality-and-operations/medicaid-operations/third-party-liability-tpl.html",
+   "what_it_says": "AHCA TPL page: \"TPL recovery services are contracted with Health Management Systems (HMS), Inc.\"",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "FL"
+   ]
+  },
+  {
+   "number": "S86",
+   "id": "GA_TPL",
+   "url": "https://medicaid.georgia.gov/programs/third-party-liability",
+   "what_it_says": "Georgia Medicaid TPL page: TPL/COB Unit at Gainwell Technologies; \"Subrogation, Estate Recovery and Special Needs Trust programs are administered by Health Management System (HMS)\"",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "GA"
+   ]
+  },
+  {
+   "number": "S87",
+   "id": "KY_TPL",
+   "url": "https://www.chfs.ky.gov/agencies/dms/dpi/tpl/Pages/default.aspx",
+   "what_it_says": "Kentucky DMS TPL Branch: \"Non-MCO member: Gainwell Technologies\" contact",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "KY"
+   ]
+  },
+  {
+   "number": "S88",
+   "id": "MO_TPL",
+   "url": "https://mmac.mo.gov/commercial-insurance-disallowance-audits/",
+   "what_it_says": "Missouri MMAC: \"Health Management Systems (HMS) is the Third Party Liability (TPL) contractor for MO HealthNet Division\"",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "MO"
+   ]
+  },
+  {
+   "number": "S89",
+   "id": "NJ_TPL",
+   "url": "https://www.nj.gov/humanservices/dmahs/providers-stakeholders/overview/tpl.shtml",
+   "what_it_says": "NJ DMAHS TPL page: \"DMAHS's Contractor, Health Management Systems (HMS)\"",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "NJ"
+   ]
+  },
+  {
+   "number": "S90",
+   "id": "NY_TPL",
+   "url": "https://omig.ny.gov/audit/third-party-liability-and-recovery",
+   "what_it_says": "NY OMIG: \"Health Management Systems, Inc. (HMS) (Vendor) provides Third Party Liability (TPL) Match and Recovery Services\" under State Contract C202424 effective 4/7/25-4/6/28",
+   "source_date": "2025-04-07 to 2028-04-06",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "NY"
+   ]
+  },
+  {
+   "number": "S91",
+   "id": "NC_TPL",
+   "url": "https://medicaid.ncdhhs.gov/blog/2023/03/30/identifying-other-found-insurance-nc-medicaid-managed-care-members",
+   "what_it_says": "NC Medicaid: \"the Medicaid Third-Party Liability vendor Gainwell Technologies\"",
+   "source_date": "2023-03-30",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "NC"
+   ]
+  },
+  {
+   "number": "S92",
+   "id": "WV_TPL",
+   "url": "http://www.wvrecovery.com/",
+   "what_it_says": "WV Recovery Unit (run by HMS): \"Health Management Systems (HMS), a Gainwell Technologies Company, is contracted by the State of West Virginia, Department of Human Services (DoHS), Bureau for Medical Services\"",
+   "source_date": "read 2026-11-21 (vendor-run program site)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "WV"
+   ]
+  },
+  {
+   "number": "S93",
+   "id": "AZ_TPL",
+   "url": "https://www.azahcccs.gov/shared/Downloads/Reporting/AHCCCSInsuranceCarrierComplianceReport.pdf",
+   "what_it_says": "AHCCCS report: \"Health Management Systems, Inc. (HMS), through a competitively bid contract, is responsible for the verification and identification of health insurers\"",
+   "source_date": "FY ending 2017-06-30 (older)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AZ"
+   ]
+  },
+  {
+   "number": "S94",
+   "id": "KS_TPL",
+   "url": "https://khap.kdhe.ks.gov/kfmam/policydocs/tplhandbook.pdf",
+   "what_it_says": "KDHE TPL handbook: post-pay billing performed by HMS; names \"HP Enterprise Services\" as fiscal agent (so written before 2017)",
+   "source_date": "undated (older)",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "KS"
+   ]
+  },
+  {
+   "number": "S95",
+   "id": "PA_TPL",
+   "url": "https://www.pa.gov/agencies/dhs/resources/for-residents/casualty-recovery.html",
+   "what_it_says": "PA DHS: casualty recoveries by the DHS Division of Third Party Liability",
+   "source_date": "read 2026-11-21",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "PA"
+   ]
+  },
+  {
+   "number": "S96",
+   "id": "AR_TPL_BID",
+   "url": "https://humanservices.arkansas.gov/wp-content/uploads/Health-Management-Systems_AR-TPL-TECHNICAL-PROPOSAL-PACKET-Response__-RFP-710-24-0005_022024_REDACTED.pdf",
+   "what_it_says": "HMS (a Gainwell company) proposal to Arkansas DHS, TPL RFP 710-24-0005 (a bid, not an award)",
+   "source_date": "2024-02",
+   "read_on": "2026-11-21",
+   "primary": true,
+   "used_for": [
+    "AR"
+   ]
+  },
+  {
+   "number": "S97",
+   "id": "ASTEROID",
+   "url": "https://asteroid.ai/market-maps/medicaid/",
+   "what_it_says": "Secondary aggregator: MMIS vendor by state (\"Gainwell Technologies runs 28 of 51\"); used only to find primary sources",
+   "source_date": "verified 2026-10-13 per its CSV",
+   "read_on": "2026-11-21",
+   "primary": false,
+   "used_for": [
+    "CA",
+    "MD",
+    "MA",
+    "NM",
+    "OR"
+   ]
+  }
+ ]
+}

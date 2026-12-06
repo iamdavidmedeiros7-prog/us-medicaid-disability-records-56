@@ -1,0 +1,849 @@
+{
+ "name": "Traced Medicaid payments: the same seven questions for 56 U.S. jurisdictions (December 4, 2026, Release TRACE1) - version 2, dated clarification of December 4, 2026",
+ "built": "2026-12-04",
+ "publisher": "David D. Medeiros, National Public-Interest Evidence Archive",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "page": "https://www.david-medeiros.com/money-trail/traced-payments-2026-12-04/",
+ "neutral_note": "A payment is not a finding. Being paid public money, or being named on a state ledger, is not proof of wrongdoing by any company, office or person, and a difference between two public totals is not proof of an error. This page shows where public records document a payment and where the record stops; it makes no accusation. A records request is a question, and a filing is not a finding.",
+ "answer": "In all 56 jurisdictions the public record stops before the CMS-64 schedule and line of any state payment. Administration award equals CMS-64 federal share to the dollar in 31 of 51 jurisdictions (FY2025); all four comparisons agree only in Vermont. Featured by rule: Vermont (reconciles), Illinois (material gap), Wyoming (limited disclosure); Connecticut also shown (most links for one payment).",
+ "questions": [
+  {
+   "id": "Q1",
+   "name": "Payment or voucher ID",
+   "question": "Which state payment, voucher or warrant is it?"
+  },
+  {
+   "id": "Q2",
+   "name": "Legal payee and contract",
+   "question": "Who was legally paid, and under which contract?"
+  },
+  {
+   "id": "Q3",
+   "name": "Amount and date",
+   "question": "How much, and on what date?"
+  },
+  {
+   "id": "Q4",
+   "name": "Service period",
+   "question": "Which months of service does it pay for?"
+  },
+  {
+   "id": "Q5",
+   "name": "Fund and appropriation code",
+   "question": "Which fund and appropriation paid it, and does the ledger record a federal share?"
+  },
+  {
+   "id": "Q6",
+   "name": "Federal award",
+   "question": "Which federal Medicaid award (Assistance Listing 93.778) funds the federal share?"
+  },
+  {
+   "id": "Q7",
+   "name": "CMS-64 quarter, schedule and line",
+   "question": "In which quarter, and on which CMS-64 schedule and line, was the federal share claimed?"
+  }
+ ],
+ "status_words": {
+  "DOCUMENTED": "shown in the named record",
+  "INFERRED": "follows from a rule or contract term, not from a record of the payment",
+  "MISSING": "no record held; custodian and request named",
+  "DOCUMENTED (STATE TOTAL)": "documented at the state-total level only"
+ },
+ "selection_rules": {
+  "reconciles": "both CMS awards equal the CMS-64 federal shares in both years, with a public ledger line naming payee, amount and fund",
+  "material gap": "largest unexplained difference among jurisdictions with payment-level records, plus a gap in the released records",
+  "limited disclosure": "fewest chain fields among offices that released payment lines"
+ },
+ "award_vs_cms64_counts": {
+  "2024 ADM": {
+   "found": 51,
+   "equal": 35,
+   "differ": 16,
+   "none": 5
+  },
+  "2024 MAP": {
+   "found": 51,
+   "equal": 3,
+   "differ": 48,
+   "none": 5
+  },
+  "2025 ADM": {
+   "found": 51,
+   "equal": 31,
+   "differ": 20,
+   "none": 5
+  },
+  "2025 MAP": {
+   "found": 51,
+   "equal": 1,
+   "differ": 50,
+   "none": 5
+  }
+ },
+ "all_four_equal": [
+  "VT"
+ ],
+ "selection": [
+  {
+   "jurisdiction": "Vermont",
+   "records_in_hand": "public ledger (SPOTLIGHT, quarterly rows)",
+   "state_side_links_documented": "3 of 5 (payee; amount and quarter; fund and account)",
+   "federal_share_recorded_on_line": "no",
+   "fy2025_adm_award_vs_cms64": "equal",
+   "fy2025_map_award_vs_cms64": "equal",
+   "fy2024_adm_award_vs_cms64": "equal",
+   "fy2024_map_award_vs_cms64": "equal",
+   "selection": "SELECTED: reconciles",
+   "why": "The only jurisdiction of 56 where both CMS awards equal the CMS-64 federal shares to the dollar in FY2024 and FY2025; its public ledger names program and fund.",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the label \"reconciles\" in this table means the award and CMS-64 totals agree; the federal reimbursement of the Vermont payment shown is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Department of Vermont Health Access and CMS; requests DM-FOIA-20261122-VT-CMS-A (TL-f1a6ad82fc35), VT-FED-MIRROR-2026-001 (TL-441337aa5037), DM-VND-20261122-VT-M (TL-b312db1dc71e))."
+  },
+  {
+   "jurisdiction": "Illinois",
+   "records_in_hand": "released ledger (DM-VND-20261122-IL-C)",
+   "state_side_links_documented": "4 of 5 (transaction; payee and contract no.; amount and date; fund and appropriation)",
+   "federal_share_recorded_on_line": "no",
+   "fy2025_adm_award_vs_cms64": "differs by -$4,077,600",
+   "fy2025_map_award_vs_cms64": "differs by -$897,622,074",
+   "fy2024_adm_award_vs_cms64": "equal",
+   "fy2024_map_award_vs_cms64": "differs by -$815,387,531",
+   "selection": "SELECTED: material gap",
+   "why": "Largest difference between the medical-assistance award and the CMS-64 federal share of all 56 jurisdictions, in both years; its released ledger has no lines for four years (September 28, 2021 - August 13, 2025).",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the awards shown are Illinois's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Illinois Department of Healthcare and Family Services and CMS; requests DM-FOIA-20261122-IL-CMS-A (TL-39c0ae486e31), IL-FED-MIRROR-2026-001 (TL-0ebf5906384f), DM-VND-20261122-IL-M (TL-0bdfaafc206c))."
+  },
+  {
+   "jurisdiction": "Wyoming",
+   "records_in_hand": "released list (PRR-26-0001)",
+   "state_side_links_documented": "2 of 5 (payee name; amount and date)",
+   "federal_share_recorded_on_line": "no",
+   "fy2025_adm_award_vs_cms64": "differs by $10,002",
+   "fy2025_map_award_vs_cms64": "differs by $467,603",
+   "fy2024_adm_award_vs_cms64": "equal",
+   "fy2024_map_award_vs_cms64": "differs by $275,676",
+   "selection": "SELECTED: limited disclosure",
+   "why": "Of the offices that released payment lines, the fewest chain fields: no payment ID, vendor number, agency, fund or contract.",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the awards shown are Wyoming's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Wyoming Department of Health and CMS; requests DM-FOIA-20261122-WY-CMS-A (TL-01ec4910e6c4), WY-FED-MIRROR-2026-001 (TL-a84b8ab16449), DM-VND-20261122-WY-M (PRR-26-247, TL-ba9e5f0785f7))."
+  },
+  {
+   "jurisdiction": "Connecticut",
+   "records_in_hand": "public ledger (Open Expenditures, per payment line)",
+   "state_side_links_documented": "4 of 5 (payment ID and voucher; payee and contract; amount and date; fund with federal share)",
+   "federal_share_recorded_on_line": "yes",
+   "fy2025_adm_award_vs_cms64": "equal",
+   "fy2025_map_award_vs_cms64": "differs by -$20,064,288",
+   "fy2024_adm_award_vs_cms64": "equal",
+   "fy2024_map_award_vs_cms64": "differs by -$380,255",
+   "selection": "ALSO SHOWN: most links for one payment",
+   "why": "The only ledger in hand that records a federal share on each line of one payment, with a public executed contract; it does not take a featured slot because Vermont reconciles fully (Connecticut's medical-assistance award differs) and Illinois and Wyoming fit the other two rules better.",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the ledger's \"Medicaid Federal Share\" coding shows how Connecticut recorded this payment, and its administration award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Connecticut Department of Social Services and CMS; requests DM-FOIA-20261122-CT-CMS-A (TL-1282490a5058), CT-FED-MIRROR-2026-001 (TL-f430c105ab60); draft DM-FOIPAY-20261204-CT-GT-PAY1, not sent)."
+  },
+  {
+   "jurisdiction": "Michigan",
+   "records_in_hand": "released spend lines (DM-VND-20261122-MI-C)",
+   "state_side_links_documented": "3 of 5 (transaction ID; legal payee and contract; amount and date)",
+   "federal_share_recorded_on_line": "no",
+   "fy2025_adm_award_vs_cms64": "differs by -$70,852",
+   "fy2025_map_award_vs_cms64": "differs by -$17,268,522",
+   "fy2024_adm_award_vs_cms64": "equal",
+   "fy2024_map_award_vs_cms64": "differs by -$6,722,293",
+   "selection": "not featured",
+   "why": "Fewer links than Illinois (no fund code); smaller differences.",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: award-to-CMS-64 comparisons in this row are annual totals, a cross-check, not proof that any specific payment was federally reimbursed."
+  },
+  {
+   "jurisdiction": "North Dakota",
+   "records_in_hand": "released payment lines (DM-GOO-20261123-ND-C)",
+   "state_side_links_documented": "3 of 5 (payee; amount and date; fund, plus an Assistance Listing field)",
+   "federal_share_recorded_on_line": "no",
+   "fy2025_adm_award_vs_cms64": "equal",
+   "fy2025_map_award_vs_cms64": "differs by -$91,923",
+   "fy2024_adm_award_vs_cms64": "equal",
+   "fy2024_map_award_vs_cms64": "differs by -$1,848,977",
+   "selection": "not featured",
+   "why": "Administration award equal; no Medicaid-coded line in the release (Google payments).",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: award-to-CMS-64 comparisons in this row are annual totals, a cross-check, not proof that any specific payment was federally reimbursed."
+  },
+  {
+   "jurisdiction": "Colorado",
+   "records_in_hand": "released CMS-372 waiver reports (DM-PRR-20261122-CO-A)",
+   "state_side_links_documented": "waiver-level, not a payment",
+   "federal_share_recorded_on_line": "no",
+   "fy2025_adm_award_vs_cms64": "equal",
+   "fy2025_map_award_vs_cms64": "differs by -$157,770",
+   "fy2024_adm_award_vs_cms64": "equal",
+   "fy2024_map_award_vs_cms64": "differs by -$189,353",
+   "selection": "not featured",
+   "why": "Administration award equal; the release is annual waiver totals, not payment lines.",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: award-to-CMS-64 comparisons in this row are annual totals, a cross-check, not proof that any specific payment was federally reimbursed."
+  },
+  {
+   "jurisdiction": "West Virginia",
+   "records_in_hand": "extension letters only",
+   "state_side_links_documented": "0 of 5",
+   "federal_share_recorded_on_line": "no",
+   "fy2025_adm_award_vs_cms64": "differs by -$13,274",
+   "fy2025_map_award_vs_cms64": "differs by -$37,426",
+   "fy2024_adm_award_vs_cms64": "differs by $5",
+   "fy2024_map_award_vs_cms64": "differs by -$709,355",
+   "selection": "not featured",
+   "why": "No records yet; a formal response is promised by January 5, 2027.",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: award-to-CMS-64 comparisons in this row are annual totals, a cross-check, not proof that any specific payment was federally reimbursed."
+  }
+ ],
+ "chains": [
+  {
+   "case": "Vermont",
+   "q": "Q1",
+   "question": "Payment or voucher ID",
+   "status": "MISSING",
+   "value": "Vermont publishes one row per quarter, vendor, unit, account and fund, not each payment: no payment, voucher or warrant ID is published.",
+   "source": "Vermont Department of Finance and Management, SPOTLIGHT Vermont Vendor Payments (data.vermont.gov dataset 786x-sbp3), query vendor Gainwell, quarter ending 2025-09-30, ledger code 607230, read December 4, 2026; response SHA-256 113ea100990a94b34e9c8d8168f9ebc83d6abb980b1f082317a48304b5bf6e09",
+   "locator": "one row per qtrending/govtunit/vendor/acctno/fund",
+   "custodian": "Vermont Department of Finance and Management (VISION); Department of Vermont Health Access",
+   "requests": "DM-VND-20261122-VT-M (DVHA, Nov 22, 2026: contracts, payments and CMS-64 federal match for the claims contractors; read receipt only); VT-COMP-FIN-2026-001 (Finance and Management, Nov 24; sent)",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Vermont",
+   "q": "Q2",
+   "question": "Legal payee and contract",
+   "status": "DOCUMENTED",
+   "value": "Vendor \"Gainwell Technologies LLC\", vendor number 0000395870 (Conway, AR). Gainwell Technologies is the payee of record; the contract is not part of this dataset.",
+   "source": "Vermont Department of Finance and Management, SPOTLIGHT Vermont Vendor Payments (data.vermont.gov dataset 786x-sbp3), query vendor Gainwell, quarter ending 2025-09-30, ledger code 607230, read December 4, 2026; response SHA-256 113ea100990a94b34e9c8d8168f9ebc83d6abb980b1f082317a48304b5bf6e09",
+   "locator": "fields vendor, vno, city, state",
+   "custodian": "Vermont Department of Finance and Management",
+   "requests": "DM-VND-20261122-VT-M (DVHA, Nov 22, 2026: contracts, payments and CMS-64 federal match for the claims contractors; read receipt only); VT-COMP-FIN-2026-001 (Finance and Management, Nov 24; sent)",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Vermont",
+   "q": "Q3",
+   "question": "Amount and date",
+   "status": "DOCUMENTED",
+   "value": "$1,575,507.79 in the quarter ending September 30, 2025: unit 03460 Disabilities Aging Ind. Living, description \"Medicaid\", object 3460070000, ledger code 607230 \"TBI Waiver\". A second row in the same quarter and ledger code: $24,998.12 (unit 03150 Mental Health). In that quarter the ledger shows 75 Gainwell rows totaling $587,311,214.46, $571,108,670.48 of it from fund 20405.",
+   "source": "Vermont Department of Finance and Management, SPOTLIGHT Vermont Vendor Payments (data.vermont.gov dataset 786x-sbp3), query vendor Gainwell, quarter ending 2025-09-30, ledger code 607230, read December 4, 2026; response SHA-256 113ea100990a94b34e9c8d8168f9ebc83d6abb980b1f082317a48304b5bf6e09; all Gainwell rows for the quarter: SHA-256 ffabac2bea22c5fdf7d31eba58c077e5ee8698b64373e6774114687618d83c51",
+   "locator": "fields qtrending, govtunit, unitno, description, objcode, acctno, account, amt",
+   "custodian": "Vermont Department of Finance and Management",
+   "requests": "",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Vermont",
+   "q": "Q4",
+   "question": "Service period",
+   "status": "MISSING",
+   "value": "Only the quarter of payment is published. The months of service are in the claims behind the row (custodian: the Medicaid agency and its claims system).",
+   "source": "Vermont Department of Finance and Management, SPOTLIGHT Vermont Vendor Payments (data.vermont.gov dataset 786x-sbp3), query vendor Gainwell, quarter ending 2025-09-30, ledger code 607230, read December 4, 2026; response SHA-256 113ea100990a94b34e9c8d8168f9ebc83d6abb980b1f082317a48304b5bf6e09",
+   "locator": "qtrending only",
+   "custodian": "Department of Vermont Health Access; Department of Disabilities, Aging and Independent Living",
+   "requests": "DM-VND-20261122-VT-M (DVHA, Nov 22, 2026: contracts, payments and CMS-64 federal match for the claims contractors; read receipt only); VT-COMP-FIN-2026-001 (Finance and Management, Nov 24; sent)",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Vermont",
+   "q": "Q5",
+   "question": "Fund and appropriation code",
+   "status": "DOCUMENTED",
+   "value": "Fund 20405 \"Global Commitment Fund\" and ledger code 607230 \"TBI Waiver\" are on the row. The row does not split the federal and state shares.",
+   "source": "Vermont Department of Finance and Management, SPOTLIGHT Vermont Vendor Payments (data.vermont.gov dataset 786x-sbp3), query vendor Gainwell, quarter ending 2025-09-30, ledger code 607230, read December 4, 2026; response SHA-256 113ea100990a94b34e9c8d8168f9ebc83d6abb980b1f082317a48304b5bf6e09",
+   "locator": "fields fund, fund_description, acctno, account",
+   "custodian": "Vermont Department of Finance and Management",
+   "requests": "",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: Reconciles here means the award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Department of Vermont Health Access and CMS; requests DM-FOIA-20261122-VT-CMS-A (TL-f1a6ad82fc35), VT-FED-MIRROR-2026-001 (TL-441337aa5037), DM-VND-20261122-VT-M (TL-b312db1dc71e))."
+  },
+  {
+   "case": "Vermont",
+   "q": "Q6",
+   "question": "Federal award",
+   "status": "DOCUMENTED",
+   "value": "USAspending.gov lists CMS awards 2505VT5MAP (medical assistance; obligation $1,376,414,767) and 2505VT5ADM (administration; obligation $136,672,692) to \"HUMAN SERVICES VERMONT AGENCY OF\" (as listed) for federal fiscal year 2025. Which award paid this row is not shown.",
+   "source": "USAspending.gov award API https://api.usaspending.gov/api/v2/awards/ASST_NON_2505VT5MAP_075/, https://api.usaspending.gov/api/v2/awards/ASST_NON_2505VT5ADM_075/ (SHA-256 1f42ff0c7e8c89991423037e263551ca3b2fa745d74309d7409c039d9a82d6c6, 21e6954376eba4fd07711759a0ad10fca54dfb68137d0d88188efff056ca4a5a)",
+   "locator": "fain, total_obligation, period_of_performance",
+   "custodian": "CMS",
+   "requests": "DM-FOIA-20261122-VT-CMS-A (CMS, Nov 22, TL-f1a6ad82fc35)",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: Reconciles here means the award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Department of Vermont Health Access and CMS; requests DM-FOIA-20261122-VT-CMS-A (TL-f1a6ad82fc35), VT-FED-MIRROR-2026-001 (TL-441337aa5037), DM-VND-20261122-VT-M (TL-b312db1dc71e))."
+  },
+  {
+   "case": "Vermont",
+   "q": "Q6",
+   "question": "Federal award",
+   "status": "DOCUMENTED (STATE TOTAL)",
+   "value": "Both CMS awards equal Vermont's CMS-64 federal shares to the dollar in both years: FY2025 medical assistance $1,376,414,767 = $1,376,414,767; administration $136,672,692 = $136,672,692; FY2024 medical assistance $1,318,169,865 = $1,318,169,865; administration $131,540,397 = $131,540,397. Vermont is the only one of the 56 jurisdictions where all four agree.",
+   "source": "USAspending.gov award API; CMS Financial Management Reports FY2025 and FY2024 (https://www.medicaid.gov/medicaid/financial-management/downloads/financial-management-report-fy2025.zip, https://www.medicaid.gov/medicaid/financial-management/downloads/financial-management-report-fy2024.zip), worksheets \"MAP - Vermont\" rows 123/123 and \"ADM - Vermont\" rows 64/64, as compiled in the archive's CSV (SHA-256 71af5b45bd54b066bbe7a372f3a21dd66bb0513558c4b258b388a8beb70f0079)",
+   "locator": "Total Net Expenditures, federal share",
+   "custodian": "CMS",
+   "requests": "",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: Reconciles here means the award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Department of Vermont Health Access and CMS; requests DM-FOIA-20261122-VT-CMS-A (TL-f1a6ad82fc35), VT-FED-MIRROR-2026-001 (TL-441337aa5037), DM-VND-20261122-VT-M (TL-b312db1dc71e))."
+  },
+  {
+   "case": "Vermont",
+   "q": "Q7",
+   "question": "CMS-64 quarter, schedule and line",
+   "status": "INFERRED",
+   "value": "Quarter: federal fiscal year 2025, quarter 4 (July 1 - September 30, 2025); the ledger's own quarter ends on the same day. Under 45 CFR 95.13(b) a service expenditure counts in the quarter the state paid the provider; under 95.13(d) an administrative expenditure counts in the quarter it was paid \"or in the quarter to which the costs were allocated\". The CMS-64 for that quarter was due within 30 days after it ended (42 CFR 430.30(c)(1)): by October 30, 2025. Inferred from the rule and the date; no claim record shows it.",
+   "source": "45 CFR 95.13 (https://www.law.cornell.edu/cfr/text/45/95.13); 42 CFR 430.30(c) (https://www.law.cornell.edu/cfr/text/42/430.30)",
+   "locator": "45 CFR 95.13(b), (d); 42 CFR 430.30(c)(1)",
+   "custodian": "CMS and the state Medicaid agency",
+   "requests": "DM-FOIA-20261122-VT-CMS-A; VT-FED-MIRROR-2026-001 (CMS, Nov 24, TL-441337aa5037); DM-VND-20261122-VT-M",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: Reconciles here means the award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Department of Vermont Health Access and CMS; requests DM-FOIA-20261122-VT-CMS-A (TL-f1a6ad82fc35), VT-FED-MIRROR-2026-001 (TL-441337aa5037), DM-VND-20261122-VT-M (TL-b312db1dc71e))."
+  },
+  {
+   "case": "Vermont",
+   "q": "Q7",
+   "question": "CMS-64 quarter, schedule and line",
+   "status": "MISSING",
+   "value": "Schedule and line: not identified in any record held. The row names the program (account \"TBI Waiver\") and the fund (\"Global Commitment Fund\"); the CMS-64 schedule that carries it is not shown.",
+   "source": "no public record",
+   "locator": "Form CMS-64 schedules (CMS-64.9 benefits and waiver schedules; CMS-64.10 administration)",
+   "custodian": "Department of Vermont Health Access; CMS",
+   "requests": "DM-FOIA-20261122-VT-CMS-A; VT-FED-MIRROR-2026-001 (CMS, Nov 24, TL-441337aa5037); DM-VND-20261122-VT-M",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: Reconciles here means the award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Department of Vermont Health Access and CMS; requests DM-FOIA-20261122-VT-CMS-A (TL-f1a6ad82fc35), VT-FED-MIRROR-2026-001 (TL-441337aa5037), DM-VND-20261122-VT-M (TL-b312db1dc71e))."
+  },
+  {
+   "case": "Illinois",
+   "q": "Q1",
+   "question": "Payment or voucher ID",
+   "status": "DOCUMENTED",
+   "value": "Transaction PV 631813548.",
+   "source": "Illinois Office of the Comptroller, workbook Medeiros_FOIA.xlsx released December 2, 2026 for DM-VND-20261122-IL-C (timeline TL-199989e1b96d), sheet PAYMENTS row 59; read by Release RDPROD1 (CSV SHA-256 25cff11e7ed92abac7975e2c04d25784927c801893ed4577729fed2bdce87ee2)",
+   "locator": "columns transaction_code, transaction_no",
+   "custodian": "Illinois Office of the Comptroller",
+   "requests": "",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Illinois",
+   "q": "Q2",
+   "question": "Legal payee and contract",
+   "status": "DOCUMENTED",
+   "value": "Vendor \"SANDATA TECHNOLOGIES LLC\"; contract number 64100214005 on the line. The contract document itself is not in hand.",
+   "source": "Illinois Office of the Comptroller, workbook Medeiros_FOIA.xlsx released December 2, 2026 for DM-VND-20261122-IL-C (timeline TL-199989e1b96d), sheet PAYMENTS row 59; read by Release RDPROD1 (CSV SHA-256 25cff11e7ed92abac7975e2c04d25784927c801893ed4577729fed2bdce87ee2)",
+   "locator": "columns vendor_name, contract_no",
+   "custodian": "Illinois Department of Human Services (contract)",
+   "requests": "DM-VND-20261122-IL-M (HFS, Nov 22; read receipt only)",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Illinois",
+   "q": "Q3",
+   "question": "Amount and date",
+   "status": "DOCUMENTED",
+   "value": "$289,110.00 on 2025-09-25, invoice INV522782, state fiscal year 2026.",
+   "source": "Illinois Office of the Comptroller, workbook Medeiros_FOIA.xlsx released December 2, 2026 for DM-VND-20261122-IL-C (timeline TL-199989e1b96d), sheet PAYMENTS row 59; read by Release RDPROD1 (CSV SHA-256 25cff11e7ed92abac7975e2c04d25784927c801893ed4577729fed2bdce87ee2)",
+   "locator": "columns amount_usd, date, invoice_no, fiscal_year",
+   "custodian": "Illinois Office of the Comptroller",
+   "requests": "",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Illinois",
+   "q": "Q4",
+   "question": "Service period",
+   "status": "MISSING",
+   "value": "The invoice (INV522782) is not in the release; the months of service are not shown.",
+   "source": "Illinois Office of the Comptroller, workbook Medeiros_FOIA.xlsx released December 2, 2026 for DM-VND-20261122-IL-C (timeline TL-199989e1b96d), sheet PAYMENTS row 59; read by Release RDPROD1 (CSV SHA-256 25cff11e7ed92abac7975e2c04d25784927c801893ed4577729fed2bdce87ee2)",
+   "locator": "no service-period column",
+   "custodian": "Illinois Department of Human Services; Sandata Technologies",
+   "requests": "DM-VND-20261122-IL-M",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Illinois",
+   "q": "Q5",
+   "question": "Fund and appropriation code",
+   "status": "DOCUMENTED",
+   "value": "Agency 444 (Human Services), fund 0120 \"Home Services Medicaid Trust\", appropriation 49000599, object 1245. The line does not show a federal share.",
+   "source": "Illinois Office of the Comptroller, workbook Medeiros_FOIA.xlsx released December 2, 2026 for DM-VND-20261122-IL-C (timeline TL-199989e1b96d), sheet PAYMENTS row 59; read by Release RDPROD1 (CSV SHA-256 25cff11e7ed92abac7975e2c04d25784927c801893ed4577729fed2bdce87ee2)",
+   "locator": "columns agency, fund, fund_name, appropriation, object",
+   "custodian": "Illinois Office of the Comptroller",
+   "requests": "",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the awards shown are Illinois's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Illinois Department of Healthcare and Family Services and CMS; requests DM-FOIA-20261122-IL-CMS-A (TL-39c0ae486e31), IL-FED-MIRROR-2026-001 (TL-0ebf5906384f), DM-VND-20261122-IL-M (TL-0bdfaafc206c))."
+  },
+  {
+   "case": "Illinois",
+   "q": "Q6",
+   "question": "Federal award",
+   "status": "DOCUMENTED",
+   "value": "USAspending.gov lists CMS awards 2505IL5MAP (medical assistance; obligation $20,365,090,685) and 2505IL5ADM (administration; obligation $851,324,981) to \"ILLINOIS DEPARTMENT OF HEALTHCARE & FAMILY SERVICES\" (as listed) for federal fiscal year 2025. Which award, if any, paid this line is not shown.",
+   "source": "USAspending.gov award API https://api.usaspending.gov/api/v2/awards/ASST_NON_2505IL5MAP_075/, https://api.usaspending.gov/api/v2/awards/ASST_NON_2505IL5ADM_075/",
+   "locator": "fain, total_obligation",
+   "custodian": "CMS",
+   "requests": "DM-FOIA-20261122-IL-CMS-A (CMS, Nov 22, TL-39c0ae486e31)",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the awards shown are Illinois's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Illinois Department of Healthcare and Family Services and CMS; requests DM-FOIA-20261122-IL-CMS-A (TL-39c0ae486e31), IL-FED-MIRROR-2026-001 (TL-0ebf5906384f), DM-VND-20261122-IL-M (TL-0bdfaafc206c))."
+  },
+  {
+   "case": "Illinois",
+   "q": "Q6",
+   "question": "Federal award",
+   "status": "DOCUMENTED (STATE TOTAL)",
+   "value": "The CMS awards and Illinois's CMS-64 federal shares differ: FY2025 medical assistance award $20,365,090,685 vs CMS-64 $21,262,712,759 (difference -$897,622,074); administration $851,324,981 vs $855,402,581 (difference -$4,077,600); FY2024 medical assistance $19,064,022,090 vs $19,879,409,621 (difference -$815,387,531); administration equal ($800,897,134). The medical-assistance difference is the largest of the 56 jurisdictions in both years. Public records do not explain it; part of a difference can be recorded under another award ID.",
+   "source": "USAspending.gov award API; CMS Financial Management Reports FY2025 and FY2024, worksheets \"MAP - Illinois\" rows 123/123 and \"ADM - Illinois\" rows 64/64 (CSV SHA-256 71af5b45bd54b066bbe7a372f3a21dd66bb0513558c4b258b388a8beb70f0079)",
+   "locator": "Total Net Expenditures, federal share",
+   "custodian": "CMS (award letters and CMS-64 reconciliation)",
+   "requests": "DM-FOIA-20261123-US-CMS-PAY (CMS, Nov 23, TL-0c139dba1500)",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the awards shown are Illinois's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Illinois Department of Healthcare and Family Services and CMS; requests DM-FOIA-20261122-IL-CMS-A (TL-39c0ae486e31), IL-FED-MIRROR-2026-001 (TL-0ebf5906384f), DM-VND-20261122-IL-M (TL-0bdfaafc206c))."
+  },
+  {
+   "case": "Illinois",
+   "q": "Gap",
+   "question": "Gap in the released records",
+   "status": "MISSING",
+   "value": "The released ledger has no lines dated between 2021-09-28 and 2025-08-13 (state fiscal years 2022-2025) for any of the five vendor names; the Comptroller wrote that it provided expenditure data and keeps payment data five years.",
+   "source": "Illinois Office of the Comptroller, workbook Medeiros_FOIA.xlsx released December 2, 2026 for DM-VND-20261122-IL-C (timeline TL-199989e1b96d), all lines; read by Release RDPROD1 (CSV SHA-256 25cff11e7ed92abac7975e2c04d25784927c801893ed4577729fed2bdce87ee2)",
+   "locator": "all 2,198 lines; last line before the gap 2021-09-27, first after 2025-08-14",
+   "custodian": "Illinois Office of the Comptroller",
+   "requests": "DM-VND-20261122-IL-C (produced); draft DM-FOIPAY-20261204-IL-C-GAP1 (not sent)",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Illinois",
+   "q": "Q7",
+   "question": "CMS-64 quarter, schedule and line",
+   "status": "INFERRED",
+   "value": "Quarter: federal fiscal year 2025, quarter 4 (July 1 - September 30, 2025). Under 45 CFR 95.13(b) a service expenditure counts in the quarter the state paid the provider; under 95.13(d) an administrative expenditure counts in the quarter it was paid \"or in the quarter to which the costs were allocated\". The CMS-64 for that quarter was due within 30 days after it ended (42 CFR 430.30(c)(1)): by October 30, 2025. Inferred from the rule and the date; no claim record shows it.",
+   "source": "45 CFR 95.13 (https://www.law.cornell.edu/cfr/text/45/95.13); 42 CFR 430.30(c) (https://www.law.cornell.edu/cfr/text/42/430.30)",
+   "locator": "45 CFR 95.13(b), (d); 42 CFR 430.30(c)(1)",
+   "custodian": "CMS and the state Medicaid agency",
+   "requests": "DM-FOIA-20261122-IL-CMS-A; IL-FED-MIRROR-2026-001 (CMS, Nov 24, TL-0ebf5906384f); DM-VND-20261122-IL-M",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the awards shown are Illinois's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Illinois Department of Healthcare and Family Services and CMS; requests DM-FOIA-20261122-IL-CMS-A (TL-39c0ae486e31), IL-FED-MIRROR-2026-001 (TL-0ebf5906384f), DM-VND-20261122-IL-M (TL-0bdfaafc206c))."
+  },
+  {
+   "case": "Illinois",
+   "q": "Q7",
+   "question": "CMS-64 quarter, schedule and line",
+   "status": "MISSING",
+   "value": "Schedule and line: not identified in any record held. Whether the Department of Human Services claimed a federal share for this line, and on which schedule, is not shown.",
+   "source": "no public record",
+   "locator": "Form CMS-64 schedules (CMS-64.9 benefits and waiver schedules; CMS-64.10 administration)",
+   "custodian": "Illinois Department of Healthcare and Family Services (the Medicaid agency); CMS",
+   "requests": "DM-FOIA-20261122-IL-CMS-A; IL-FED-MIRROR-2026-001 (CMS, Nov 24, TL-0ebf5906384f); DM-VND-20261122-IL-M",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the awards shown are Illinois's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Illinois Department of Healthcare and Family Services and CMS; requests DM-FOIA-20261122-IL-CMS-A (TL-39c0ae486e31), IL-FED-MIRROR-2026-001 (TL-0ebf5906384f), DM-VND-20261122-IL-M (TL-0bdfaafc206c))."
+  },
+  {
+   "case": "Wyoming",
+   "q": "Q1",
+   "question": "Payment or voucher ID",
+   "status": "MISSING",
+   "value": "The release has no payment, warrant or voucher number.",
+   "source": "Wyoming State Auditor's Office, vendor payment list released December 1, 2026 for PRR-26-0001 / DN-VND-20261122-WY-C (timeline TL-5f6248a7c1e2), line 555 (in page order); read by Release RDPROD1 (CSV SHA-256 627571bbfd9cbabbc70133be07ba70c8c8a193e5d9e1e39357ff6b30fdca5bd3)",
+   "locator": "columns: payment date, vendor name, category, amount only",
+   "custodian": "Wyoming State Auditor's Office",
+   "requests": "DM-VND-20261122-WY-C (closed complete Dec 1, 2026); draft DM-FOIPAY-20261204-WY-C-FIELDS1 (not sent)",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Wyoming",
+   "q": "Q2",
+   "question": "Legal payee and contract",
+   "status": "DOCUMENTED",
+   "value": "Vendor name \"CONDUENT INCORPORATED\" only: no vendor number and no contract number.",
+   "source": "Wyoming State Auditor's Office, vendor payment list released December 1, 2026 for PRR-26-0001 / DN-VND-20261122-WY-C (timeline TL-5f6248a7c1e2), line 555 (in page order); read by Release RDPROD1 (CSV SHA-256 627571bbfd9cbabbc70133be07ba70c8c8a193e5d9e1e39357ff6b30fdca5bd3)",
+   "locator": "column vendor_name",
+   "custodian": "Wyoming State Auditor's Office; Wyoming Department of Health (contract)",
+   "requests": "DM-VND-20261122-WY-M (Department of Health, PRR-26-247; acknowledged)",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Wyoming",
+   "q": "Q3",
+   "question": "Amount and date",
+   "status": "DOCUMENTED",
+   "value": "$806,836.57 on 2022-01-18, category \"Professional Fees\". It is the last of 434 lines to Conduent, Xerox and ACS State Healthcare that the list shows (January 2015 - January 2022).",
+   "source": "Wyoming State Auditor's Office, vendor payment list released December 1, 2026 for PRR-26-0001 / DN-VND-20261122-WY-C (timeline TL-5f6248a7c1e2), line 555 (in page order); read by Release RDPROD1 (CSV SHA-256 627571bbfd9cbabbc70133be07ba70c8c8a193e5d9e1e39357ff6b30fdca5bd3)",
+   "locator": "columns payment_date, amount_usd, category",
+   "custodian": "Wyoming State Auditor's Office",
+   "requests": "",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Wyoming",
+   "q": "Q4",
+   "question": "Service period",
+   "status": "MISSING",
+   "value": "No service period.",
+   "source": "Wyoming State Auditor's Office, vendor payment list released December 1, 2026 for PRR-26-0001 / DN-VND-20261122-WY-C (timeline TL-5f6248a7c1e2), line 555 (in page order); read by Release RDPROD1 (CSV SHA-256 627571bbfd9cbabbc70133be07ba70c8c8a193e5d9e1e39357ff6b30fdca5bd3)",
+   "locator": "-",
+   "custodian": "Wyoming Department of Health",
+   "requests": "DM-VND-20261122-WY-M",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Wyoming",
+   "q": "Q5",
+   "question": "Fund and appropriation code",
+   "status": "MISSING",
+   "value": "No paying agency, fund or account on the line.",
+   "source": "Wyoming State Auditor's Office, vendor payment list released December 1, 2026 for PRR-26-0001 / DN-VND-20261122-WY-C (timeline TL-5f6248a7c1e2), line 555 (in page order); read by Release RDPROD1 (CSV SHA-256 627571bbfd9cbabbc70133be07ba70c8c8a193e5d9e1e39357ff6b30fdca5bd3)",
+   "locator": "-",
+   "custodian": "Wyoming State Auditor's Office",
+   "requests": "draft DM-FOIPAY-20261204-WY-C-FIELDS1; WY-COMP-FIN-2026-001 (closed: no records at the Auditor, pointed to the Department of Health, TL-ee52fb891dc3)",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the awards shown are Wyoming's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Wyoming Department of Health and CMS; requests DM-FOIA-20261122-WY-CMS-A (TL-01ec4910e6c4), WY-FED-MIRROR-2026-001 (TL-a84b8ab16449), DM-VND-20261122-WY-M (PRR-26-247, TL-ba9e5f0785f7))."
+  },
+  {
+   "case": "Wyoming",
+   "q": "Q6",
+   "question": "Federal award",
+   "status": "DOCUMENTED",
+   "value": "USAspending.gov lists CMS awards 2205WY5ADM (administration; obligation $53,168,706; 2021-10-01 to 2022-09-30) and 2205WY5MAP (medical assistance; obligation $409,751,240; 2021-10-01 to 2023-09-30) to \"DEPARTMENT OF HEALTH WYOMING\" (as listed). Which award, if any, paid this line is not shown.",
+   "source": "USAspending.gov award API https://api.usaspending.gov/api/v2/awards/ASST_NON_2205WY5ADM_075/, https://api.usaspending.gov/api/v2/awards/ASST_NON_2205WY5MAP_075/ (SHA-256 df6e53706a2d510a5fe4e594fb9122d217e1655e4e68976766f2a8137bd23e91, 3b9d2c44d723b647d9a6249c35395294a7af87811f6e0bca6ac828c6e6f76f8d)",
+   "locator": "fain, total_obligation",
+   "custodian": "CMS",
+   "requests": "DM-FOIA-20261122-WY-CMS-A (CMS, Nov 22, TL-01ec4910e6c4)",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the awards shown are Wyoming's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Wyoming Department of Health and CMS; requests DM-FOIA-20261122-WY-CMS-A (TL-01ec4910e6c4), WY-FED-MIRROR-2026-001 (TL-a84b8ab16449), DM-VND-20261122-WY-M (PRR-26-247, TL-ba9e5f0785f7))."
+  },
+  {
+   "case": "Wyoming",
+   "q": "Q6",
+   "question": "Federal award",
+   "status": "DOCUMENTED (STATE TOTAL)",
+   "value": "FY2022 CMS-64 federal share: administration $53,172,342 (award $53,168,706; difference -$3,636); medical assistance $409,526,064 (award $409,751,240; difference $225,176).",
+   "source": "CMS Financial Management Report FY2022 (https://www.medicaid.gov/medicaid/financial-management/downloads/financial-management-report-fy2022.zip), worksheets \"ADM - Wyoming\" row 63 and \"MAP - Wyoming\" row 121 (CSV SHA-256 71af5b45bd54b066bbe7a372f3a21dd66bb0513558c4b258b388a8beb70f0079)",
+   "locator": "Total Net Expenditures, federal share",
+   "custodian": "CMS",
+   "requests": "",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the awards shown are Wyoming's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Wyoming Department of Health and CMS; requests DM-FOIA-20261122-WY-CMS-A (TL-01ec4910e6c4), WY-FED-MIRROR-2026-001 (TL-a84b8ab16449), DM-VND-20261122-WY-M (PRR-26-247, TL-ba9e5f0785f7))."
+  },
+  {
+   "case": "Wyoming",
+   "q": "Q7",
+   "question": "CMS-64 quarter, schedule and line",
+   "status": "INFERRED",
+   "value": "Quarter: federal fiscal year 2022, quarter 2 (January 1 - March 31, 2022). Under 45 CFR 95.13(b) a service expenditure counts in the quarter the state paid the provider; under 95.13(d) an administrative expenditure counts in the quarter it was paid \"or in the quarter to which the costs were allocated\". The CMS-64 for that quarter was due within 30 days after it ended (42 CFR 430.30(c)(1)): by April 30, 2022. Inferred from the rule and the date; no claim record shows it.",
+   "source": "45 CFR 95.13 (https://www.law.cornell.edu/cfr/text/45/95.13); 42 CFR 430.30(c) (https://www.law.cornell.edu/cfr/text/42/430.30)",
+   "locator": "45 CFR 95.13(b), (d); 42 CFR 430.30(c)(1)",
+   "custodian": "CMS and the state Medicaid agency",
+   "requests": "DM-FOIA-20261122-WY-CMS-A; WY-FED-MIRROR-2026-001 (CMS, Nov 24, TL-a84b8ab16449); DM-VND-20261122-WY-M",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the awards shown are Wyoming's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Wyoming Department of Health and CMS; requests DM-FOIA-20261122-WY-CMS-A (TL-01ec4910e6c4), WY-FED-MIRROR-2026-001 (TL-a84b8ab16449), DM-VND-20261122-WY-M (PRR-26-247, TL-ba9e5f0785f7))."
+  },
+  {
+   "case": "Wyoming",
+   "q": "Q7",
+   "question": "CMS-64 quarter, schedule and line",
+   "status": "MISSING",
+   "value": "Schedule and line: not identified in any record held. With no paying agency or fund on the line, even the state ledger step cannot be checked.",
+   "source": "no public record",
+   "locator": "Form CMS-64 schedules (CMS-64.9 benefits and waiver schedules; CMS-64.10 administration)",
+   "custodian": "Wyoming Department of Health; CMS",
+   "requests": "DM-FOIA-20261122-WY-CMS-A; WY-FED-MIRROR-2026-001 (CMS, Nov 24, TL-a84b8ab16449); DM-VND-20261122-WY-M",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the awards shown are Wyoming's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Wyoming Department of Health and CMS; requests DM-FOIA-20261122-WY-CMS-A (TL-01ec4910e6c4), WY-FED-MIRROR-2026-001 (TL-a84b8ab16449), DM-VND-20261122-WY-M (PRR-26-247, TL-ba9e5f0785f7))."
+  },
+  {
+   "case": "Connecticut",
+   "q": "Q1",
+   "question": "Payment or voucher ID",
+   "status": "DOCUMENTED",
+   "value": "Payment 0019779629, Automated Clearing House, status \"Paid-Reconciled\"; voucher (shown as \"Invoice ID\") DSSM100339156; purchase order DSSM10000052010; 14 distribution lines.",
+   "source": "Connecticut Office of the State Comptroller, Open Expenditures (data.ct.gov dataset ajdm-rvz7), query payment_id 0019779629, read December 4, 2026; response SHA-256 30bd3ac07283e810fb1048bf431c4b93917d217309d54f148189c68e8ffd9204",
+   "locator": "fields payment_id, payment_method, payment_status, invoice_id, purchase_order_number",
+   "custodian": "Connecticut Office of the State Comptroller (Core-CT)",
+   "requests": "",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Connecticut",
+   "q": "Q2",
+   "question": "Legal payee and contract",
+   "status": "DOCUMENTED",
+   "value": "Vendor \"GT INDEPENDENCE\" (vendor ID 0000222277, \"LLC - Partnership\"); contract 23DSS7113MD-DDS/ADS on every line. The executed contract with Guardiantrac, LLC dba GT Independence (\"Fiscal Intermediary Services\") runs 9/1/2023 to 8/31/2026 (page 2), names the Acquired Brain Injury waivers among the programs served (page 14, A.2.1.1), sets the Department of Social Services maximum at $91,243,512 and monthly per-participant fees of $160, $100, $75 and $35 (page 70).",
+   "source": "Connecticut Office of the State Comptroller, Open Expenditures (data.ct.gov dataset ajdm-rvz7), query payment_id 0019779629, read December 4, 2026; response SHA-256 30bd3ac07283e810fb1048bf431c4b93917d217309d54f148189c68e8ffd9204; Executed contract 23DSS7113MD (CTsource public contract record 6014, attachment 9743; 153 pages; SHA-256 d896c4e39c743ebec2fc50742ef6a78759c78497acd4746ace23b677d0d31a43)",
+   "locator": "checkbook fields vendor, vendor_id, contract_number; contract pages 2, 14, 70",
+   "custodian": "Connecticut Department of Social Services",
+   "requests": "",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Connecticut",
+   "q": "Q3",
+   "question": "Amount and date",
+   "status": "DOCUMENTED",
+   "value": "$1,084,440.00 on 2025-09-23.",
+   "source": "Connecticut Office of the State Comptroller, Open Expenditures (data.ct.gov dataset ajdm-rvz7), query payment_id 0019779629, read December 4, 2026; response SHA-256 30bd3ac07283e810fb1048bf431c4b93917d217309d54f148189c68e8ffd9204",
+   "locator": "fields amount, payment_date",
+   "custodian": "Connecticut Office of the State Comptroller",
+   "requests": "",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Connecticut",
+   "q": "Q4",
+   "question": "Service period",
+   "status": "MISSING",
+   "value": "Not in the ledger. Contract page 74 (P.3.9) says monthly requests on form W-1270 are paid \"prior to the first of the month billed\", which points to October 2025 for a monthly fee; the same section also provides quarterly administrative payments and advance funds. The W-1270 for voucher DSSM100339156 decides.",
+   "source": "Connecticut Office of the State Comptroller, Open Expenditures (data.ct.gov dataset ajdm-rvz7), query payment_id 0019779629, read December 4, 2026; response SHA-256 30bd3ac07283e810fb1048bf431c4b93917d217309d54f148189c68e8ffd9204; Executed contract 23DSS7113MD (CTsource public contract record 6014, attachment 9743; 153 pages; SHA-256 d896c4e39c743ebec2fc50742ef6a78759c78497acd4746ace23b677d0d31a43)",
+   "locator": "contract page 74",
+   "custodian": "Connecticut Department of Social Services; GT Independence",
+   "requests": "draft DM-FOIPAY-20261204-CT-GT-PAY1 (not sent)",
+   "clarification_2026_12_04": ""
+  },
+  {
+   "case": "Connecticut",
+   "q": "Q5",
+   "question": "Fund and appropriation code",
+   "status": "DOCUMENTED",
+   "value": "General Fund 11000 \"Medicaid\", ledger codes 51131 and 55070: $546,720.00. Fund 12060 \"Medicaid Federal Share\", ledger codes 51131 and 55050: $524,080.00. General Fund \"Connecticut Home Care Program\": $13,640.00. Each of 6 federal-share lines equals one General Fund \"Medicaid\" line; line 14 ($22,640.00) has no partner. This is the only ledger in hand that records a federal share on the lines of one payment.",
+   "source": "Connecticut Office of the State Comptroller, Open Expenditures (data.ct.gov dataset ajdm-rvz7), query payment_id 0019779629, read December 4, 2026; response SHA-256 30bd3ac07283e810fb1048bf431c4b93917d217309d54f148189c68e8ffd9204",
+   "locator": "fields fund_code, fund, department (holds the appropriation label for these rows), account",
+   "custodian": "Connecticut Office of the State Comptroller",
+   "requests": "draft DM-FOIPAY-20261204-CT-GT-PAY1 (not sent) items 3-5",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the ledger's \"Medicaid Federal Share\" coding shows how Connecticut recorded this payment, and its administration award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Connecticut Department of Social Services and CMS; requests DM-FOIA-20261122-CT-CMS-A (TL-1282490a5058), CT-FED-MIRROR-2026-001 (TL-f430c105ab60); draft DM-FOIPAY-20261204-CT-GT-PAY1, not sent)."
+  },
+  {
+   "case": "Connecticut",
+   "q": "Q6",
+   "question": "Federal award",
+   "status": "DOCUMENTED",
+   "value": "USAspending.gov lists CMS awards 2505CT5ADM (administration; obligation $283,444,635) and 2505CT5MAP (medical assistance; obligation $6,652,993,015) for federal fiscal year 2025. Which award paid the fund 12060 lines is not shown.",
+   "source": "USAspending.gov award API https://api.usaspending.gov/api/v2/awards/ASST_NON_2505CT5ADM_075/, https://api.usaspending.gov/api/v2/awards/ASST_NON_2505CT5MAP_075/",
+   "locator": "fain, total_obligation",
+   "custodian": "CMS",
+   "requests": "DM-FOIA-20261122-CT-CMS-A (CMS, Nov 22, TL-1282490a5058); draft DM-FOIPAY-20261204-CT-GT-PAY1 (not sent) item 4",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the ledger's \"Medicaid Federal Share\" coding shows how Connecticut recorded this payment, and its administration award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Connecticut Department of Social Services and CMS; requests DM-FOIA-20261122-CT-CMS-A (TL-1282490a5058), CT-FED-MIRROR-2026-001 (TL-f430c105ab60); draft DM-FOIPAY-20261204-CT-GT-PAY1, not sent)."
+  },
+  {
+   "case": "Connecticut",
+   "q": "Q6",
+   "question": "Federal award",
+   "status": "DOCUMENTED (STATE TOTAL)",
+   "value": "Administration awards equal the CMS-64 federal share to the dollar in FY2025 ($283,444,635) and FY2024 ($281,946,641); medical assistance differs (FY2025 -$20,064,288; FY2024 -$380,255).",
+   "source": "USAspending.gov award API; CMS Financial Management Reports FY2025 and FY2024 (CSV SHA-256 71af5b45bd54b066bbe7a372f3a21dd66bb0513558c4b258b388a8beb70f0079)",
+   "locator": "Total Net Expenditures, federal share",
+   "custodian": "CMS",
+   "requests": "",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the ledger's \"Medicaid Federal Share\" coding shows how Connecticut recorded this payment, and its administration award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Connecticut Department of Social Services and CMS; requests DM-FOIA-20261122-CT-CMS-A (TL-1282490a5058), CT-FED-MIRROR-2026-001 (TL-f430c105ab60); draft DM-FOIPAY-20261204-CT-GT-PAY1, not sent)."
+  },
+  {
+   "case": "Connecticut",
+   "q": "Q7",
+   "question": "CMS-64 quarter, schedule and line",
+   "status": "INFERRED",
+   "value": "Quarter: federal fiscal year 2025, quarter 4 (July 1 - September 30, 2025). Under 45 CFR 95.13(b) a service expenditure counts in the quarter the state paid the provider; under 95.13(d) an administrative expenditure counts in the quarter it was paid \"or in the quarter to which the costs were allocated\". The CMS-64 for that quarter was due within 30 days after it ended (42 CFR 430.30(c)(1)): by October 30, 2025. Inferred from the rule and the date; no claim record shows it.",
+   "source": "45 CFR 95.13 (https://www.law.cornell.edu/cfr/text/45/95.13); 42 CFR 430.30(c) (https://www.law.cornell.edu/cfr/text/42/430.30)",
+   "locator": "45 CFR 95.13(b), (d); 42 CFR 430.30(c)(1)",
+   "custodian": "CMS and the state Medicaid agency",
+   "requests": "DM-FOIA-20261122-CT-CMS-A; CT-FED-MIRROR-2026-001 (CMS, Nov 24, TL-f430c105ab60); DM-FOIA-20261123-US-CMS-PAY; draft DM-FOIPAY-20261204-CT-GT-PAY1 (not sent) item 4",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the ledger's \"Medicaid Federal Share\" coding shows how Connecticut recorded this payment, and its administration award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Connecticut Department of Social Services and CMS; requests DM-FOIA-20261122-CT-CMS-A (TL-1282490a5058), CT-FED-MIRROR-2026-001 (TL-f430c105ab60); draft DM-FOIPAY-20261204-CT-GT-PAY1, not sent)."
+  },
+  {
+   "case": "Connecticut",
+   "q": "Q7",
+   "question": "CMS-64 quarter, schedule and line",
+   "status": "MISSING",
+   "value": "Schedule and line: not identified in any record held. Administration lines would go on Form CMS-64.10; waiver-service lines on the CMS-64.9 waiver schedule of the waiver served (for example CT.0302). A 50% split fits both: 50% is the floor of the federal medical assistance percentage (42 U.S.C. 1396d(b)) and the general rate for administration (42 CFR 433.15(b)(7)).",
+   "source": "no public record",
+   "locator": "Form CMS-64 schedules (CMS-64.9 benefits and waiver schedules; CMS-64.10 administration)",
+   "custodian": "Connecticut Department of Social Services (claiming record); CMS",
+   "requests": "DM-FOIA-20261122-CT-CMS-A; CT-FED-MIRROR-2026-001 (CMS, Nov 24, TL-f430c105ab60); DM-FOIA-20261123-US-CMS-PAY; draft DM-FOIPAY-20261204-CT-GT-PAY1 (not sent) item 4",
+   "clarification_2026_12_04": "Clarification added December 4, 2026: the ledger's \"Medicaid Federal Share\" coding shows how Connecticut recorded this payment, and its administration award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Connecticut Department of Social Services and CMS; requests DM-FOIA-20261122-CT-CMS-A (TL-1282490a5058), CT-FED-MIRROR-2026-001 (TL-f430c105ab60); draft DM-FOIPAY-20261204-CT-GT-PAY1, not sent)."
+  }
+ ],
+ "six_states": [
+  {
+   "jurisdiction": "Colorado",
+   "requests": "DM-PRR-20261122-CO-A; DM-VND-20261122-CO-M",
+   "released": "12 CMS-372 annual reports for the Brain Injury waiver (CO.0288), SFY2013-14 to SFY2024-25 ($361,170,458.53; 185 rows)",
+   "payment_id": "No",
+   "legal_payee": "No (provider detail blinded)",
+   "amount_and_date": "Yes (annual totals by service)",
+   "service_period": "Yes (waiver year)",
+   "fund_or_appropriation": "No",
+   "federal_award_or_assistance_listing": "No",
+   "cms64_line": "No",
+   "what_it_establishes": "Waiver-level spending by year and service: the totals a CMS-64 waiver schedule should match. Not a payment."
+  },
+  {
+   "jurisdiction": "Illinois",
+   "requests": "DM-VND-20261122-IL-C",
+   "released": "2,198 Comptroller expenditure lines for five vendor names, July 2010 - November 2026, none dated September 28, 2021 - August 13, 2025",
+   "payment_id": "Yes (all 2,198 lines)",
+   "legal_payee": "Yes (vendor name; contract number on 1,601 lines)",
+   "amount_and_date": "Yes",
+   "service_period": "No",
+   "fund_or_appropriation": "Yes (fund, appropriation and object on all lines)",
+   "federal_award_or_assistance_listing": "No",
+   "cms64_line": "No",
+   "what_it_establishes": "The state-ledger links (for example transaction 631813548, 2025-09-25, $289,110.00, fund 0120)."
+  },
+  {
+   "jurisdiction": "Michigan",
+   "requests": "DM-VND-20261122-MI-C",
+   "released": "451 contract and spend lines (446 payment lines); the purchasing office holds no Medicaid claims-system contract for Gainwell and 11 other names",
+   "payment_id": "Yes",
+   "legal_payee": "Yes (legal name and contract)",
+   "amount_and_date": "Yes",
+   "service_period": "No",
+   "fund_or_appropriation": "No",
+   "federal_award_or_assistance_listing": "No",
+   "cms64_line": "No",
+   "what_it_establishes": "Contract-to-payment lines at the purchasing office."
+  },
+  {
+   "jurisdiction": "Wyoming",
+   "requests": "DM-VND-20261122-WY-C; DM-GOO-20261123-WY-C",
+   "released": "840 payment lines, 2015-01-08 to 2026-11-12",
+   "payment_id": "No",
+   "legal_payee": "Name only",
+   "amount_and_date": "Yes",
+   "service_period": "No",
+   "fund_or_appropriation": "No",
+   "federal_award_or_assistance_listing": "No",
+   "cms64_line": "No",
+   "what_it_establishes": "Payee and amount by date only."
+  },
+  {
+   "jurisdiction": "North Dakota",
+   "requests": "DM-GOO-20261123-ND-C",
+   "released": "3,089 state payment lines to Google units, SFY2015-SFY2027",
+   "payment_id": "No",
+   "legal_payee": "Yes (as recorded)",
+   "amount_and_date": "Yes",
+   "service_period": "No",
+   "fund_or_appropriation": "Yes (fund description)",
+   "federal_award_or_assistance_listing": "Field present on every line; 17 lines carry a number (66.605, 84.126, 94.003, 97.042, 97.067); none is 93.778",
+   "cms64_line": "No",
+   "what_it_establishes": "The one ledger field that joins a state payment to a federal award (Assistance Listing per line)."
+  },
+  {
+   "jurisdiction": "West Virginia",
+   "requests": "DM-PRR-20261122-WV-A; -WV-B; DM-VND-20261122-WV-M",
+   "released": "Extension letters dated December 2, 2026; a formal response is promised by January 5, 2027",
+   "payment_id": "No",
+   "legal_payee": "No",
+   "amount_and_date": "No",
+   "service_period": "No",
+   "fund_or_appropriation": "No",
+   "federal_award_or_assistance_listing": "No",
+   "cms64_line": "No",
+   "what_it_establishes": "Nothing yet."
+  }
+ ],
+ "missing_records": [
+  {
+   "case": "All",
+   "missing_record": "The state's claiming record: which CMS-64 quarter, schedule and line each traced payment was claimed on",
+   "custodian": "Each state Medicaid agency; CMS (Medicaid Budget and Expenditure System)",
+   "date_range": "FFY2022 Q2 (WY), FFY2025 Q4 (VT, IL, CT)",
+   "request_that_covers_it": "DM-FOIA-20261122-[code]-CMS-A and [code]-FED-MIRROR-2026-001 for every jurisdiction; DM-FOIA-20261123-US-CMS-PAY; no CMS control number yet"
+  },
+  {
+   "case": "Vermont",
+   "missing_record": "Payment-level records (voucher or warrant IDs) behind the quarterly row \"TBI Waiver\", $1,575,507.79, quarter ending September 30, 2025, and the claims it paid",
+   "custodian": "Vermont Department of Finance and Management; Department of Vermont Health Access",
+   "date_range": "July 1 - September 30, 2025",
+   "request_that_covers_it": "DM-VND-20261122-VT-M (Nov 22, 2026, TL-b312db1dc71e; read receipt only); VT-COMP-FIN-2026-001 (Nov 24, TL-c8a0352070fe; sent)"
+  },
+  {
+   "case": "Illinois",
+   "missing_record": "Expenditure lines dated September 28, 2021 - August 13, 2025 for the five vendor names",
+   "custodian": "Illinois Office of the Comptroller",
+   "date_range": "state fiscal years 2022-2025",
+   "request_that_covers_it": "DM-VND-20261122-IL-C (produced with the gap); draft DM-FOIPAY-20261204-IL-C-GAP1 (not sent)"
+  },
+  {
+   "case": "Illinois",
+   "missing_record": "Invoice INV522782 (service period) and the federal claim for transaction 631813548",
+   "custodian": "Illinois Department of Human Services; Illinois Department of Healthcare and Family Services",
+   "date_range": "September 2025",
+   "request_that_covers_it": "DM-VND-20261122-IL-M (Nov 22, 2026; read receipt only)"
+  },
+  {
+   "case": "Illinois",
+   "missing_record": "Records that explain the difference between the CMS medical-assistance award and the CMS-64 federal share (FY2024 and FY2025)",
+   "custodian": "CMS",
+   "date_range": "FFY2024-FFY2025",
+   "request_that_covers_it": "DM-FOIA-20261123-US-CMS-PAY; IL-FED-MIRROR-2026-001"
+  },
+  {
+   "case": "Wyoming",
+   "missing_record": "Payment or warrant number, paying agency, fund and account for the released vendor payment lines",
+   "custodian": "Wyoming State Auditor's Office",
+   "date_range": "January 2015 - January 2026",
+   "request_that_covers_it": "PRR-26-0001 (closed complete Dec 1, 2026); draft DM-FOIPAY-20261204-WY-C-FIELDS1 (not sent)"
+  },
+  {
+   "case": "Wyoming",
+   "missing_record": "Contract, invoices and federal claim for the Conduent payments",
+   "custodian": "Wyoming Department of Health",
+   "date_range": "January 2015 - January 2022",
+   "request_that_covers_it": "DM-VND-20261122-WY-M (PRR-26-247, acknowledged)"
+  },
+  {
+   "case": "Connecticut",
+   "missing_record": "Form W-1270 payment request for voucher DSSM100339156, program split, Core-CT grant chartfields, and why line 14 has no federal partner",
+   "custodian": "Connecticut Department of Social Services; Office of the State Comptroller; GT Independence",
+   "date_range": "September 2025",
+   "request_that_covers_it": "none yet; draft DM-FOIPAY-20261204-CT-GT-PAY1 (not sent); related CT-COMP-FIN-2026-001 (OSC R000127-112426)"
+  }
+ ],
+ "followup_drafts_not_sent": [
+  "DM-FOIPAY-20261204-CT-GT-PAY1",
+  "DM-FOIPAY-20261204-IL-C-GAP1",
+  "DM-FOIPAY-20261204-WY-C-FIELDS1"
+ ],
+ "sources": {
+  "vermont_query": "https://data.vermont.gov/resource/786x-sbp3.json?$where=upper%28vendor%29%20like%20%27%25GAINWELL%25%27%20AND%20qtrending%3D%272025-09-30T00%3A00%3A00%27%20AND%20acctno%3D%27607230%27&$limit=50",
+  "vermont_rows_sha256": "113ea100990a94b34e9c8d8168f9ebc83d6abb980b1f082317a48304b5bf6e09",
+  "vermont_quarter_sha256": "ffabac2bea22c5fdf7d31eba58c077e5ee8698b64373e6774114687618d83c51",
+  "connecticut_query": "https://data.ct.gov/resource/ajdm-rvz7.json?$where=payment_id%3D%270019779629%27&$order=invoice_line_distribution_number&$limit=100",
+  "connecticut_sha256": "30bd3ac07283e810fb1048bf431c4b93917d217309d54f148189c68e8ffd9204",
+  "connecticut_contract": "https://webprocure.proactiscloud.com/maincontractboard/contractviewdoc.do?docid=9743&eboid=51&mimeType=application%2Fpdf&docName=23DSS7113MD_Guardiantrac%20dba%20GT%20Independence_executed.pdf&docUniqueName=23DSS7113MD_Guardiantrac%20dba%20GT%20Independence_executed.pdf&contract=6014",
+  "connecticut_contract_sha256": "d896c4e39c743ebec2fc50742ef6a78759c78497acd4746ace23b677d0d31a43",
+  "illinois_release_csv_sha256": "25cff11e7ed92abac7975e2c04d25784927c801893ed4577729fed2bdce87ee2",
+  "wyoming_release_csv_sha256": "627571bbfd9cbabbc70133be07ba70c8c8a193e5d9e1e39357ff6b30fdca5bd3",
+  "cms_fmr_page": "https://www.medicaid.gov/medicaid/financial-management/state-expenditure-reporting-for-medicaid-chip/expenditure-reports-mbescbes/index.html",
+  "cms_fmr_compiled_csv_sha256": "71af5b45bd54b066bbe7a372f3a21dd66bb0513558c4b258b388a8beb70f0079",
+  "usaspending_read_utc": "2026-12-04T19:30:19Z",
+  "rules": [
+   "https://www.law.cornell.edu/cfr/text/45/95.13",
+   "https://www.law.cornell.edu/cfr/text/42/430.30",
+   "https://www.law.cornell.edu/cfr/text/42/433.15",
+   "https://www.law.cornell.edu/uscode/text/42/1396d"
+  ]
+ },
+ "files": [
+  {
+   "path": "datasets/traced-payments-2026-12-04-chains.csv",
+   "sha256": "fd9ed42876fd1552a455cb3a7f2a273663d64835ebc2bb23ab65438624528562"
+  },
+  {
+   "path": "datasets/traced-payments-2026-12-04-award-vs-cms64-56.csv",
+   "sha256": "3a3a33f6720186a27ec1a014f478a1b92bd1d62f3bb9199ae3fd82149256b58d"
+  },
+  {
+   "path": "datasets/traced-payments-2026-12-04-selection.csv",
+   "sha256": "86e09d3e129f9dd5156df6688e1494187589b73a55df8aebd77135ad5ba73c7f"
+  },
+  {
+   "path": "datasets/traced-payments-2026-12-04-six-states.csv",
+   "sha256": "75bc7f0073a8482e76fe4aba618f75c25d3f6b2a6dc8dcfc9c1b8eaf5e4c9d09"
+  },
+  {
+   "path": "datasets/traced-payments-2026-12-04-missing-records.csv",
+   "sha256": "dd14f7c647b2b8162d22a6900b22621ecff7d92f867caeb8f8752a706cdc03cf"
+  },
+  {
+   "path": "datasets/traced-payments-2026-12-04-connecticut-payment-lines.csv",
+   "sha256": "739a320aa19a51091655dee3309bf56d0de60c396e85e658d624866daf1e83db"
+  },
+  {
+   "path": "datasets/traced-payments-2026-12-04-vermont-gainwell-rows-2025q3.csv",
+   "sha256": "0c93a77ebc80d746859be4520862128ca2eb6181b98c6eeb5b7ff42a8309a7ef"
+  }
+ ],
+ "clarification_2026_12_04": {
+  "reason": "Codex review #1635: an annual-total match between a federal award and a state's CMS-64 share is a cross-check, not proof that a specific payment was federally reimbursed.",
+  "general": "Clarification added December 4, 2026: \"Reconciles\" on this page means the federal award and CMS-64 totals agree for the year; the federal reimbursement of any specific payment shown here is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodians: each state Medicaid agency and CMS; requests DM-FOIA-20261122-[code]-CMS-A and [code]-FED-MIRROR-2026-001; no CMS control number yet).",
+  "national": "Clarification added December 4, 2026: an annual match between a federal award and a state's CMS-64 federal share is a cross-check of totals, not proof that any specific payment was federally reimbursed; the federal reimbursement of each payment on this page is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodians: each state Medicaid agency and CMS; requests DM-FOIA-20261122-[code]-CMS-A and [code]-FED-MIRROR-2026-001; no CMS control number yet).",
+  "selection": "Clarification added December 4, 2026: the label \"reconciles\" in this table means the award and CMS-64 totals agree; the federal reimbursement of the Vermont payment shown is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Department of Vermont Health Access and CMS; requests DM-FOIA-20261122-VT-CMS-A (TL-f1a6ad82fc35), VT-FED-MIRROR-2026-001 (TL-441337aa5037), DM-VND-20261122-VT-M (TL-b312db1dc71e)).",
+  "by_case": {
+   "VT": "Clarification added December 4, 2026: Reconciles here means the award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Department of Vermont Health Access and CMS; requests DM-FOIA-20261122-VT-CMS-A (TL-f1a6ad82fc35), VT-FED-MIRROR-2026-001 (TL-441337aa5037), DM-VND-20261122-VT-M (TL-b312db1dc71e)).",
+   "IL": "Clarification added December 4, 2026: the awards shown are Illinois's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Illinois Department of Healthcare and Family Services and CMS; requests DM-FOIA-20261122-IL-CMS-A (TL-39c0ae486e31), IL-FED-MIRROR-2026-001 (TL-0ebf5906384f), DM-VND-20261122-IL-M (TL-0bdfaafc206c)).",
+   "WY": "Clarification added December 4, 2026: the awards shown are Wyoming's yearly federal awards; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Wyoming Department of Health and CMS; requests DM-FOIA-20261122-WY-CMS-A (TL-01ec4910e6c4), WY-FED-MIRROR-2026-001 (TL-a84b8ab16449), DM-VND-20261122-WY-M (PRR-26-247, TL-ba9e5f0785f7)).",
+   "CT": "Clarification added December 4, 2026: the ledger's \"Medicaid Federal Share\" coding shows how Connecticut recorded this payment, and its administration award and CMS-64 totals agree; the federal reimbursement of this specific payment is not yet verified, because the quarterly claim detail/allocation schedule tying it to the CMS-64 line has not been produced (custodian: Connecticut Department of Social Services and CMS; requests DM-FOIA-20261122-CT-CMS-A (TL-1282490a5058), CT-FED-MIRROR-2026-001 (TL-f430c105ab60); draft DM-FOIPAY-20261204-CT-GT-PAY1, not sent)."
+  },
+  "selection_rule_reconciles_means": "the federal awards and CMS-64 totals agree for the year (a cross-check of totals only)"
+ },
+ "previous_version": {
+  "url": "https://www.david-medeiros.com/datasets/traced-payments-2026-12-04.json",
+  "sha256": "a8b26d5b3b312f34f22f8812ffc799e75e1f90b327239cf5fec7ac0e27c9cdd8",
+  "note": "unchanged; this version adds the clarification keys only"
+ }
+}

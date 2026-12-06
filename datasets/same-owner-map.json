@@ -1,0 +1,2128 @@
+{
+ "title": "Same owner map: Veritas Capital, Peraton, SafeGuard Services LLC, Gainwell Technologies and HMS",
+ "url": "https://www.david-medeiros.com/datasets/same-owner-map.json",
+ "csv": "https://www.david-medeiros.com/datasets/same-owner-map.csv",
+ "page": "https://www.david-medeiros.com/same-owner/",
+ "dateModified": "2026-11-19T16:23:41-05:00",
+ "checked": "2026-11-19",
+ "creator": "David Medeiros",
+ "made_by": "Made by Claude from public records",
+ "rights": "© 2026 David Medeiros. All rights reserved.",
+ "note": "Each person is named for review, not a finding. A shared owner is a fact, not proof of wrongdoing. State annual reports list only the officers and directors a company chooses to file; private companies do not have to publish their boards. Florida Division of Corporations records have no link here; look them up by document number.",
+ "status_legend": {
+  "VERIFIED": "checked in the named public record on the source date or on November 19, 2026"
+ },
+ "edge_types": {
+  "owns": "the first company owns the second (in whole or, where noted, in part)",
+  "parent_of": "the second company is a subsidiary of the first, as the source lists it",
+  "officer_of": "the person holds the named title or office at the company, as the source gives it",
+  "director_of": "the person is listed as a director, board member or LLC manager",
+  "advisory_board_member_of": "the person is on Peraton's Advisory Board (advice only; not the board of directors)",
+  "contract_with": "the company holds the named contract or task order with the agency (no dollar amounts shown)"
+ },
+ "counts": {
+  "nodes": 73,
+  "edges": 106,
+  "nodes_by_type": {
+   "company": 12,
+   "government_agency": 2,
+   "person": 59
+  },
+  "edges_by_type": {
+   "owns": 5,
+   "parent_of": 7,
+   "contract_with": 4,
+   "officer_of": 60,
+   "director_of": 23,
+   "advisory_board_member_of": 7
+  },
+  "people": 59
+ },
+ "not_public": [
+  "Who invests in the Veritas funds.",
+  "The boards of Peraton Corp., Peraton Holding Corp., Jaguar ParentCo Inc., Gainwell Acquisition Corp. and Gainwell Intermediate Holding Corp.",
+  "Gainwell's full board (only Knickrehm and Saleh are named, in 2023).",
+  "Veritas Capital's own board (Form ADV lists owners and officers only)."
+ ],
+ "nodes": [
+  {
+   "id": "veritas-capital",
+   "type": "company",
+   "name": "Veritas Capital",
+   "description": "Investment firm at the top of the chain"
+  },
+  {
+   "id": "peraton",
+   "type": "company",
+   "name": "Peraton (Peraton Inc.; Veritas lists \"Peraton Corp.\")",
+   "description": "Owned by Veritas Capital; parent company of SafeGuard Services LLC"
+  },
+  {
+   "id": "safeguard-services",
+   "type": "company",
+   "name": "SafeGuard Services LLC",
+   "description": "CMS's Northeast Unified Program Integrity Contractor (UPIC)"
+  },
+  {
+   "id": "gainwell-technologies",
+   "type": "company",
+   "name": "Gainwell Technologies LLC",
+   "description": "Connecticut's Medicaid fiscal agent (claims system contract 05DSS6701IW)"
+  },
+  {
+   "id": "hms",
+   "type": "company",
+   "name": "Health Management Systems, Inc. (HMS)",
+   "description": "Owned by Gainwell since April 1, 2021; Connecticut DSS contract 12DSS0602FO"
+  },
+  {
+   "id": "cotiviti",
+   "type": "company",
+   "name": "Cotiviti",
+   "description": "Co-owned by Veritas Capital and KKR (equal stakes)"
+  },
+  {
+   "id": "kkr",
+   "type": "company",
+   "name": "KKR",
+   "description": "Co-owner of Cotiviti"
+  },
+  {
+   "id": "perspecta",
+   "type": "company",
+   "name": "Perspecta Inc. (historical)",
+   "description": "SafeGuard's parent 2018-2021; combined with Peraton on May 6, 2021"
+  },
+  {
+   "id": "dxc-technology",
+   "type": "company",
+   "name": "DXC Technology (historical)",
+   "description": "Listed SafeGuard as a subsidiary (2017); sold its U.S. state and local health and human services business, which became Gainwell, on October 1, 2020"
+  },
+  {
+   "id": "hewlett-packard-enterprise",
+   "type": "company",
+   "name": "Hewlett Packard Enterprise (historical)",
+   "description": "Listed SafeGuard as a subsidiary (2016); DSS posts the claims-system contract under its name"
+  },
+  {
+   "id": "hp",
+   "type": "company",
+   "name": "HP (historical)",
+   "description": "Listed SafeGuard as a subsidiary (2009)"
+  },
+  {
+   "id": "eds",
+   "type": "company",
+   "name": "EDS, Electronic Data Systems (historical)",
+   "description": "Formed SafeGuard (listed December 31, 2005)"
+  },
+  {
+   "id": "cms",
+   "type": "government_agency",
+   "name": "Centers for Medicare & Medicaid Services (CMS)",
+   "description": "Federal agency that contracts with the UPIC"
+  },
+  {
+   "id": "ct-dss",
+   "type": "government_agency",
+   "name": "Connecticut Department of Social Services (DSS)",
+   "description": "State Medicaid agency"
+  },
+  {
+   "id": "person-ramzi-musallam",
+   "type": "person",
+   "name": "Ramzi Musallam",
+   "also_written": [
+    "Ramzi Samih Musallam",
+    "Ramzi M. Musallam"
+   ],
+   "url": "https://www.david-medeiros.com/people/ramzi-musallam/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-hugh-evans",
+   "type": "person",
+   "name": "Hugh Evans",
+   "also_written": [
+    "Hugh David Evans"
+   ],
+   "url": "https://www.david-medeiros.com/people/hugh-evans/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-benjamin-polk",
+   "type": "person",
+   "name": "Benjamin Polk",
+   "also_written": [
+    "Benjamin Michael Polk"
+   ],
+   "url": "https://www.david-medeiros.com/people/benjamin-polk/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-jason-donner",
+   "type": "person",
+   "name": "Jason M. Donner",
+   "also_written": [
+    "Jason Marc Donner"
+   ],
+   "url": "https://www.david-medeiros.com/people/jason-donner/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-dipo-ashiru",
+   "type": "person",
+   "name": "Dipo Ashiru",
+   "also_written": [
+    "Oladipo Majid Ashiru"
+   ],
+   "url": "https://www.david-medeiros.com/people/dipo-ashiru/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-james-dimitri",
+   "type": "person",
+   "name": "James Dimitri",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/james-dimitri/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-daniel-sugar",
+   "type": "person",
+   "name": "Daniel Sugar",
+   "also_written": [
+    "Daniel H. Sugar"
+   ],
+   "url": "https://www.david-medeiros.com/people/daniel-sugar/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-sean-cahill",
+   "type": "person",
+   "name": "Sean Cahill",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/sean-cahill/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-jason-mcauliffe",
+   "type": "person",
+   "name": "Jason McAuliffe",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/jason-mcauliffe/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-ashish-chandarana",
+   "type": "person",
+   "name": "Ashish Chandarana",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/ashish-chandarana/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-brendan-dillon",
+   "type": "person",
+   "name": "Brendan Dillon",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/brendan-dillon/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-todd-herlihy",
+   "type": "person",
+   "name": "Todd Herlihy",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/todd-herlihy/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-sumit-khatod",
+   "type": "person",
+   "name": "Sumit Khatod",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/sumit-khatod/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-jay-longosz",
+   "type": "person",
+   "name": "Jay Longosz",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/jay-longosz/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-rick-cosgrove",
+   "type": "person",
+   "name": "Rick Cosgrove",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/rick-cosgrove/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-jeffrey-wu",
+   "type": "person",
+   "name": "Jeffrey Wu",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/jeffrey-wu/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-matthew-middleton",
+   "type": "person",
+   "name": "Matthew Middleton",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/matthew-middleton/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-ethan-portnoy",
+   "type": "person",
+   "name": "Ethan Portnoy",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/ethan-portnoy/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-steve-schorer",
+   "type": "person",
+   "name": "Steve Schorer",
+   "also_written": [
+    "Steven T. Schorer",
+    "Steven Schorer"
+   ],
+   "url": "https://www.david-medeiros.com/people/steve-schorer/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-aneal-krishnan",
+   "type": "person",
+   "name": "Aneal Krishnan",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/aneal-krishnan/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-james-winner",
+   "type": "person",
+   "name": "James M. Winner",
+   "also_written": [
+    "Jim Winner"
+   ],
+   "url": "https://www.david-medeiros.com/people/james-winner/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-kenneth-sharp",
+   "type": "person",
+   "name": "Kenneth P. Sharp",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/kenneth-sharp/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-salim-omar",
+   "type": "person",
+   "name": "Salim Omar",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/salim-omar/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-bob-genter",
+   "type": "person",
+   "name": "Bob Genter",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/bob-genter/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-bridget-coulon",
+   "type": "person",
+   "name": "Bridget Coulon",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/bridget-coulon/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-todd-borkey",
+   "type": "person",
+   "name": "Todd Borkey",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/todd-borkey/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-tom-terjesen",
+   "type": "person",
+   "name": "Tom Terjesen",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/tom-terjesen/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-szu-yang",
+   "type": "person",
+   "name": "Szu Yang",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/szu-yang/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-christy-wilder",
+   "type": "person",
+   "name": "Christy Wilder",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/christy-wilder/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-bill-mertz",
+   "type": "person",
+   "name": "Bill Mertz",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/bill-mertz/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-tom-afferton",
+   "type": "person",
+   "name": "Tom Afferton",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/tom-afferton/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-gabe-camarillo",
+   "type": "person",
+   "name": "Gabe Camarillo",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/gabe-camarillo/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-justin-ciaccio",
+   "type": "person",
+   "name": "Justin Ciaccio",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/justin-ciaccio/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-mark-jahshan",
+   "type": "person",
+   "name": "Mark Jahshan",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/mark-jahshan/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-amy-rall",
+   "type": "person",
+   "name": "Amy Rall",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/amy-rall/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-vishal-tulsian",
+   "type": "person",
+   "name": "Vishal Tulsian",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/vishal-tulsian/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-steve-kropac",
+   "type": "person",
+   "name": "Steve Kropac",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/steve-kropac/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-bob-ashley",
+   "type": "person",
+   "name": "Lt. Gen. Bob Ashley",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/bob-ashley/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-george-barnes",
+   "type": "person",
+   "name": "George Barnes",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/george-barnes/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-robert-cardillo",
+   "type": "person",
+   "name": "Robert Cardillo",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/robert-cardillo/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-david-cattler",
+   "type": "person",
+   "name": "David Cattler",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/david-cattler/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-scott-howell",
+   "type": "person",
+   "name": "Lt. Gen. Scott Howell",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/scott-howell/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-kevin-meiners",
+   "type": "person",
+   "name": "Kevin Meiners",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/kevin-meiners/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-constantine-saab",
+   "type": "person",
+   "name": "Constantine \"Costa\" Saab",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/constantine-saab/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-daniel-hinze",
+   "type": "person",
+   "name": "Daniel Hinze",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/daniel-hinze/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-steven-irish",
+   "type": "person",
+   "name": "Steven R. Irish",
+   "also_written": [
+    "Steven R. Irish"
+   ],
+   "url": "https://www.david-medeiros.com/people/steven-irish/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-frank-armiger",
+   "type": "person",
+   "name": "Frank Armiger",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/frank-armiger/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-elizabeth-snavely",
+   "type": "person",
+   "name": "Elizabeth Snavely",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/elizabeth-snavely/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-robert-harrington",
+   "type": "person",
+   "name": "Robert Harrington",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/robert-harrington/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-asem-shaalan",
+   "type": "person",
+   "name": "Asem M. Shaalan",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/asem-shaalan/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-william-van-blarcum",
+   "type": "person",
+   "name": "William Van Blarcum",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/william-van-blarcum/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-mark-knickrehm",
+   "type": "person",
+   "name": "Mark Knickrehm",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/mark-knickrehm/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-paul-saleh",
+   "type": "person",
+   "name": "Paul Saleh",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/paul-saleh/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-bill-allison",
+   "type": "person",
+   "name": "Bill Allison",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/bill-allison/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-gary-call",
+   "type": "person",
+   "name": "Dr. Gary Call",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/gary-call/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-christopher-knibb",
+   "type": "person",
+   "name": "Christopher Knibb",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/christopher-knibb/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-timothy-fairbanks",
+   "type": "person",
+   "name": "Timothy Fairbanks",
+   "also_written": [
+    "Tim Fairbanks"
+   ],
+   "url": "https://www.david-medeiros.com/people/timothy-fairbanks/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-stephen-costalas",
+   "type": "person",
+   "name": "Stephen Costalas",
+   "also_written": [
+    "Steve Costalas"
+   ],
+   "url": "https://www.david-medeiros.com/people/stephen-costalas/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  },
+  {
+   "id": "person-david-hart",
+   "type": "person",
+   "name": "David Hart",
+   "also_written": [],
+   "url": "https://www.david-medeiros.com/people/david-hart/",
+   "named_for_review": true,
+   "note": "Named for review, not a finding."
+  }
+ ],
+ "edges": [
+  {
+   "from": "veritas-capital",
+   "type": "owns",
+   "to": "peraton",
+   "title": null,
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital portfolio page",
+   "source_url": "https://www.veritascapital.com/portfolio/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED",
+   "note": "Veritas lists \"Peraton Corp.\" as a current portfolio company."
+  },
+  {
+   "from": "veritas-capital",
+   "type": "owns",
+   "to": "gainwell-technologies",
+   "title": null,
+   "since": "2020-10-01",
+   "until": null,
+   "source_label": "DXC Technology release, October 1, 2020",
+   "source_url": "https://dxc.com/us/en/about-us/newsroom/press-releases/10012020",
+   "source_date": "2020-10-01",
+   "also_sources": [
+    {
+     "source_label": "Veritas Capital portfolio page",
+     "source_url": "https://www.veritascapital.com/portfolio/",
+     "source_date": null,
+     "key": "veritas_portfolio"
+    }
+   ],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "veritas-capital",
+   "type": "owns",
+   "to": "cotiviti",
+   "title": null,
+   "since": "2018-08-27",
+   "until": null,
+   "source_label": "Verscend and Cotiviti, SEC Exhibit 99 (completion of the purchase, August 27, 2018)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1657197/000155837018007234/ex-99d1.htm",
+   "source_date": "2018-08-27",
+   "also_sources": [
+    {
+     "source_label": "Veritas Capital release, May 2, 2024 (Cotiviti and KKR)",
+     "source_url": "https://www.veritascapital.com/cotiviti-completes-recapitalization-with-kkr-and-long-standing-owner-veritas/",
+     "source_date": null,
+     "key": "kkr_2024"
+    }
+   ],
+   "status": "VERIFIED",
+   "note": "Bought through Verscend, a Veritas portfolio company; co-owned with KKR with equal stakes since May 2, 2024."
+  },
+  {
+   "from": "kkr",
+   "type": "owns",
+   "to": "cotiviti",
+   "title": null,
+   "since": "2024-05-02",
+   "until": null,
+   "source_label": "Veritas Capital release, May 2, 2024 (Cotiviti and KKR)",
+   "source_url": "https://www.veritascapital.com/cotiviti-completes-recapitalization-with-kkr-and-long-standing-owner-veritas/",
+   "source_date": "2024-05-02",
+   "also_sources": [],
+   "status": "VERIFIED",
+   "note": "\"KKR and Veritas are now co-sponsors with equal ownership stakes in Cotiviti.\""
+  },
+  {
+   "from": "peraton",
+   "type": "parent_of",
+   "to": "safeguard-services",
+   "title": null,
+   "since": "2021-05-06",
+   "until": null,
+   "source_label": "Peraton, Investigative Services page",
+   "source_url": "https://www.peraton.com/investigative-services/",
+   "source_date": "2026-11-19",
+   "also_sources": [
+    {
+     "source_label": "Veritas Capital release, May 6, 2021 (Perspecta)",
+     "source_url": "https://www.veritascapital.com/?p=222",
+     "source_date": null,
+     "key": "veritas_2021"
+    },
+    {
+     "source_label": "SafeGuard Services, \"Mission\" page",
+     "source_url": "https://www.sgsdetect.com/vision",
+     "source_date": null,
+     "key": "sgs_vision"
+    }
+   ],
+   "status": "VERIFIED",
+   "note": "Peraton calls SafeGuard Services a \"Peraton company\"; Perspecta (SafeGuard's parent) combined with Peraton on May 6, 2021."
+  },
+  {
+   "from": "veritas-capital",
+   "type": "owns",
+   "to": "perspecta",
+   "title": null,
+   "since": "2021-05-06",
+   "until": null,
+   "source_label": "Veritas Capital release, May 6, 2021 (Perspecta)",
+   "source_url": "https://www.veritascapital.com/?p=222",
+   "source_date": "2021-05-06",
+   "also_sources": [
+    {
+     "source_label": "Perspecta Form 8-K (SEC), May 6, 2021",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1724670/000114036121016207/nc10023424x11_8k.htm",
+     "source_date": null,
+     "key": "perspecta_8k"
+    }
+   ],
+   "status": "VERIFIED",
+   "note": "\"Perspecta will combine with Peraton, a portfolio company of Veritas.\""
+  },
+  {
+   "from": "gainwell-technologies",
+   "type": "parent_of",
+   "to": "hms",
+   "title": null,
+   "since": "2021-04-01",
+   "until": null,
+   "source_label": "HMS Form 8-K (SEC), April 1, 2021",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1196501/000110465921045610/tm2111544d1_8k.htm",
+   "source_date": "2021-04-01",
+   "also_sources": [],
+   "status": "VERIFIED",
+   "note": "HMS Holdings Corp. \"became a wholly owned subsidiary of Gainwell.\""
+  },
+  {
+   "from": "eds",
+   "type": "parent_of",
+   "to": "safeguard-services",
+   "title": null,
+   "since": "2005-12-31",
+   "until": null,
+   "source_label": "EDS, SEC Exhibit 21 (subsidiaries as of December 31, 2005)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1007456/000119312506048541/dex21.htm",
+   "source_date": "2005-12-31",
+   "also_sources": [],
+   "status": "VERIFIED",
+   "note": "Listed as \"EDS Safeguard Services LLC\"."
+  },
+  {
+   "from": "hp",
+   "type": "parent_of",
+   "to": "safeguard-services",
+   "title": null,
+   "since": "2009-12-17",
+   "until": null,
+   "source_label": "HP, SEC Exhibit 21, filed December 17, 2009",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/47217/000104746909010806/a2195472zex-21.htm",
+   "source_date": "2009-12-17",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "hewlett-packard-enterprise",
+   "type": "parent_of",
+   "to": "safeguard-services",
+   "title": null,
+   "since": "2016-10-31",
+   "until": null,
+   "source_label": "Hewlett Packard Enterprise, SEC Exhibit 21 (subsidiaries), filed December 15, 2016",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1645590/000162828016022051/ex-21x10312016.htm",
+   "source_date": "2016-12-15",
+   "also_sources": [],
+   "status": "VERIFIED",
+   "note": "Subsidiary list as of October 31, 2016, filed December 15, 2016."
+  },
+  {
+   "from": "dxc-technology",
+   "type": "parent_of",
+   "to": "safeguard-services",
+   "title": null,
+   "since": "2017-12-19",
+   "until": null,
+   "source_label": "DXC Technology, SEC Exhibit 21, filed December 19, 2017",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1688568/000119312517373703/d485385dex211.htm",
+   "source_date": "2017-12-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "perspecta",
+   "type": "parent_of",
+   "to": "safeguard-services",
+   "title": null,
+   "since": "2018-03-31",
+   "until": "2021-05-06",
+   "source_label": "Perspecta, SEC Exhibit 21 (subsidiaries as of March 31, 2018)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001724670/000172467018000008/usps10-kex21listofsubsidia.htm",
+   "source_date": "2018-03-31",
+   "also_sources": [
+    {
+     "source_label": "Perspecta, SEC Exhibit 21 (subsidiaries as of March 31, 2020)",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1724670/000172467020000034/perspecta331202010-kex211l.htm",
+     "source_date": null,
+     "key": "perspecta_ex21_2020"
+    }
+   ],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "safeguard-services",
+   "type": "contract_with",
+   "to": "cms",
+   "title": "CMS task order HHSM500T0001, Northeast UPIC",
+   "since": "2016-11-01",
+   "until": "2027-10-31",
+   "source_label": "USAspending, CMS task order HHSM500T0001 to SafeGuard Services LLC (Northeast UPIC)",
+   "source_url": "https://www.usaspending.gov/award/CONT_AWD_HHSM500T0001_7530_HHSM500201600083I_7530",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED",
+   "note": "No dollar amounts are shown here."
+  },
+  {
+   "from": "gainwell-technologies",
+   "type": "contract_with",
+   "to": "ct-dss",
+   "title": "Contract 05DSS6701IW (Medicaid claims system, MMIS)",
+   "since": "2005-08-17",
+   "until": null,
+   "source_label": "State contract portal (CTsource), contract 05DSS6701IW",
+   "source_url": "https://webprocure.proactiscloud.com/wp-contract/public/contract/11495?customerId=51",
+   "source_date": "2026-11-19",
+   "also_sources": [
+    {
+     "source_label": "DSS notice, May 22, 2026",
+     "source_url": "https://portal.ct.gov/dss/press-room/press-releases/connecticut-department-of-social-services-and-gainwell-technologies-notice-of-data-security-incident",
+     "source_date": null,
+     "key": "dss_notice"
+    }
+   ],
+   "status": "VERIFIED",
+   "note": "No dollar amounts are shown here."
+  },
+  {
+   "from": "hewlett-packard-enterprise",
+   "type": "contract_with",
+   "to": "ct-dss",
+   "title": "Contract 05DSS6701IW, as posted by DSS under \"Hewlett Packard\" (original through amendment 7) and \"HP Enterprises\" (amendments 8 and 9)",
+   "since": null,
+   "until": null,
+   "source_label": "DSS contracts page, Medical Care Operations (contract 05DSS6701IW files)",
+   "source_url": "https://portal.ct.gov/dss/fiscal/contracts/contracts---mop-medical-care-operations",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED",
+   "note": "No dollar amounts are shown here."
+  },
+  {
+   "from": "hms",
+   "type": "contract_with",
+   "to": "ct-dss",
+   "title": "Contract 12DSS0602FO",
+   "since": null,
+   "until": null,
+   "source_label": "State contract portal (CTsource), contract 12DSS0602FO",
+   "source_url": "https://webprocure.proactiscloud.com/wp-contract/public/contract/8939?customerId=51",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED",
+   "note": "No dollar amounts are shown here."
+  },
+  {
+   "from": "person-ramzi-musallam",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Chief Executive Officer & Managing Partner (since 10/2012)",
+   "since": null,
+   "until": null,
+   "source_label": "SEC Form ADV, Veritas Capital Fund Management, L.L.C. (CRD 157123), annual amendment filed 3/31/2026, Schedules A and B",
+   "source_url": "https://reports.adviserinfo.sec.gov/reports/ADV/157123/PDF/157123.pdf",
+   "source_date": "2026-03-31",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-ramzi-musallam",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Chief Executive Officer & Managing Partner",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-ramzi-musallam",
+   "type": "director_of",
+   "to": "peraton",
+   "title": "Director, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, Peraton Inc., document F05000004620, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-ramzi-musallam",
+   "type": "director_of",
+   "to": "peraton",
+   "title": "Director, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, Peraton Inc., taxpayer 15215979046, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/15215979046",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-hugh-evans",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Managing Partner (since 12/2014)",
+   "since": null,
+   "until": null,
+   "source_label": "SEC Form ADV, Veritas Capital Fund Management, L.L.C. (CRD 157123), annual amendment filed 3/31/2026, Schedules A and B",
+   "source_url": "https://reports.adviserinfo.sec.gov/reports/ADV/157123/PDF/157123.pdf",
+   "source_date": "2026-03-31",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-hugh-evans",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Managing Partner",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-benjamin-polk",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Partner (since 10/2012)",
+   "since": null,
+   "until": null,
+   "source_label": "SEC Form ADV, Veritas Capital Fund Management, L.L.C. (CRD 157123), annual amendment filed 3/31/2026, Schedules A and B",
+   "source_url": "https://reports.adviserinfo.sec.gov/reports/ADV/157123/PDF/157123.pdf",
+   "source_date": "2026-03-31",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-benjamin-polk",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Partner",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-jason-donner",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Chief Financial Officer (since 01/2006)",
+   "since": null,
+   "until": null,
+   "source_label": "SEC Form ADV, Veritas Capital Fund Management, L.L.C. (CRD 157123), annual amendment filed 3/31/2026, Schedules A and B",
+   "source_url": "https://reports.adviserinfo.sec.gov/reports/ADV/157123/PDF/157123.pdf",
+   "source_date": "2026-03-31",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-dipo-ashiru",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "General Counsel & Chief Compliance Officer (since 08/2021)",
+   "since": null,
+   "until": null,
+   "source_label": "SEC Form ADV, Veritas Capital Fund Management, L.L.C. (CRD 157123), annual amendment filed 3/31/2026, Schedules A and B",
+   "source_url": "https://reports.adviserinfo.sec.gov/reports/ADV/157123/PDF/157123.pdf",
+   "source_date": "2026-03-31",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-dipo-ashiru",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "General Counsel & Chief Compliance Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-james-dimitri",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Partner, Co-Head of Flagship Private Equity",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-daniel-sugar",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Partner, Co-Head of Flagship Private Equity",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-daniel-sugar",
+   "type": "director_of",
+   "to": "peraton",
+   "title": "Director, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, Peraton Inc., document F05000004620, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-daniel-sugar",
+   "type": "director_of",
+   "to": "peraton",
+   "title": "Director, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, Peraton Inc., taxpayer 15215979046, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/15215979046",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-sean-cahill",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Chief Financial Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-jason-mcauliffe",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Chief Operating Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-ashish-chandarana",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Partner, Head of Portfolio Optimization",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-brendan-dillon",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Partner, Head of Capital Formation, Credit & Capital Markets",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-todd-herlihy",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Partner, Flagship",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-sumit-khatod",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Partner, Flagship",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-jay-longosz",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Partner, Flagship",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-rick-cosgrove",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Partner, Vantage",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-jeffrey-wu",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Partner, Vantage",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-matthew-middleton",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Principal, Flagship",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-matthew-middleton",
+   "type": "director_of",
+   "to": "peraton",
+   "title": "VP, Director, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, Peraton Inc., document F05000004620, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-matthew-middleton",
+   "type": "director_of",
+   "to": "peraton",
+   "title": "Director, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, Peraton Inc., taxpayer 15215979046, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/15215979046",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-ethan-portnoy",
+   "type": "officer_of",
+   "to": "veritas-capital",
+   "title": "Principal, Flagship",
+   "since": null,
+   "until": null,
+   "source_label": "Veritas Capital team page",
+   "source_url": "https://www.veritascapital.com/team/",
+   "source_date": "2026-11-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-ethan-portnoy",
+   "type": "director_of",
+   "to": "peraton",
+   "title": "Director, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, Peraton Inc., document F05000004620, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-ethan-portnoy",
+   "type": "director_of",
+   "to": "peraton",
+   "title": "Director, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, Peraton Inc., taxpayer 15215979046, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/15215979046",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-steve-schorer",
+   "type": "director_of",
+   "to": "peraton",
+   "title": "President, Director, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, Peraton Inc., document F05000004620, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-steve-schorer",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "President, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, Peraton Inc., taxpayer 15215979046, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/15215979046",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-steve-schorer",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Chairman & CEO",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-aneal-krishnan",
+   "type": "director_of",
+   "to": "peraton",
+   "title": "Director, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, Peraton Inc., taxpayer 15215979046, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/15215979046",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-aneal-krishnan",
+   "type": "director_of",
+   "to": "perspecta",
+   "title": "Director, Perspecta Inc. (after the May 6, 2021 buyout)",
+   "since": null,
+   "until": null,
+   "source_label": "Perspecta Form 8-K (SEC), May 6, 2021",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1724670/000114036121016207/nc10023424x11_8k.htm",
+   "source_date": "2021-05-06",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-james-winner",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Secretary, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, Peraton Inc., document F05000004620, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-james-winner",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Secretary, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, Peraton Inc., taxpayer 15215979046, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/15215979046",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-james-winner",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Chief Legal Officer, General Counsel",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-james-winner",
+   "type": "officer_of",
+   "to": "safeguard-services",
+   "title": "Secretary",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, SafeGuard Services LLC (filed as SafeGuard Services of Delaware LLC), document M07000004210, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-james-winner",
+   "type": "officer_of",
+   "to": "safeguard-services",
+   "title": "Secretary",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, SafeGuard Services LLC, taxpayer 12047343699, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/12047343699",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-kenneth-sharp",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Treasurer, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, Peraton Inc., document F05000004620, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-kenneth-sharp",
+   "type": "officer_of",
+   "to": "safeguard-services",
+   "title": "Treasurer",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, SafeGuard Services LLC (filed as SafeGuard Services of Delaware LLC), document M07000004210, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-salim-omar",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "CFO, Peraton Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, Peraton Inc., taxpayer 15215979046, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/15215979046",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-salim-omar",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Chief Financial Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-salim-omar",
+   "type": "officer_of",
+   "to": "safeguard-services",
+   "title": "CFO",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, SafeGuard Services LLC, taxpayer 12047343699, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/12047343699",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-bob-genter",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "President & Chief Operating Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-bridget-coulon",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Chief Human Resources Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-todd-borkey",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Chief Technology Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-tom-terjesen",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Chief Information Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-szu-yang",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Chief Contracts Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-christy-wilder",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Chief Security Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-bill-mertz",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Chief Procurement Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-tom-afferton",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "President, Cyber & Intel Sector",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-gabe-camarillo",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "President, Defense Sector",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-justin-ciaccio",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "President, National Aerospace Sector",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-mark-jahshan",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "President, Space Sector",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-amy-rall",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "President, Federal Civilian Sector",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-vishal-tulsian",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "President, Health, State & Local Sector",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-steve-kropac",
+   "type": "officer_of",
+   "to": "peraton",
+   "title": "Vice President & General Manager, Peraton Labs",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton leadership page (changed July 15, 2026)",
+   "source_url": "https://www.peraton.com/company/leadership",
+   "source_date": "2026-07-15",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-bob-ashley",
+   "type": "advisory_board_member_of",
+   "to": "peraton",
+   "title": "Member, Peraton Advisory Board (advice only, not the board of directors)",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton Advisory Board page (changed July 25, 2026)",
+   "source_url": "https://www.peraton.com/company/advisory-board",
+   "source_date": "2026-07-25",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-george-barnes",
+   "type": "advisory_board_member_of",
+   "to": "peraton",
+   "title": "Member, Peraton Advisory Board (advice only, not the board of directors)",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton Advisory Board page (changed July 25, 2026)",
+   "source_url": "https://www.peraton.com/company/advisory-board",
+   "source_date": "2026-07-25",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-robert-cardillo",
+   "type": "advisory_board_member_of",
+   "to": "peraton",
+   "title": "Member, Peraton Advisory Board (advice only, not the board of directors)",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton Advisory Board page (changed July 25, 2026)",
+   "source_url": "https://www.peraton.com/company/advisory-board",
+   "source_date": "2026-07-25",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-david-cattler",
+   "type": "advisory_board_member_of",
+   "to": "peraton",
+   "title": "Member, Peraton Advisory Board (advice only, not the board of directors)",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton Advisory Board page (changed July 25, 2026)",
+   "source_url": "https://www.peraton.com/company/advisory-board",
+   "source_date": "2026-07-25",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-scott-howell",
+   "type": "advisory_board_member_of",
+   "to": "peraton",
+   "title": "Member, Peraton Advisory Board (advice only, not the board of directors)",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton Advisory Board page (changed July 25, 2026)",
+   "source_url": "https://www.peraton.com/company/advisory-board",
+   "source_date": "2026-07-25",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-kevin-meiners",
+   "type": "advisory_board_member_of",
+   "to": "peraton",
+   "title": "Member, Peraton Advisory Board (advice only, not the board of directors)",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton Advisory Board page (changed July 25, 2026)",
+   "source_url": "https://www.peraton.com/company/advisory-board",
+   "source_date": "2026-07-25",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-constantine-saab",
+   "type": "advisory_board_member_of",
+   "to": "peraton",
+   "title": "Member, Peraton Advisory Board (advice only, not the board of directors)",
+   "since": null,
+   "until": null,
+   "source_label": "Peraton Advisory Board page (changed July 25, 2026)",
+   "source_url": "https://www.peraton.com/company/advisory-board",
+   "source_date": "2026-07-25",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-daniel-hinze",
+   "type": "director_of",
+   "to": "safeguard-services",
+   "title": "Manager, President",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, SafeGuard Services LLC (filed as SafeGuard Services of Delaware LLC), document M07000004210, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-daniel-hinze",
+   "type": "officer_of",
+   "to": "safeguard-services",
+   "title": "President",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, SafeGuard Services LLC, taxpayer 12047343699, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/12047343699",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-steven-irish",
+   "type": "director_of",
+   "to": "safeguard-services",
+   "title": "Manager",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, SafeGuard Services LLC (filed as SafeGuard Services of Delaware LLC), document M07000004210, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-steven-irish",
+   "type": "director_of",
+   "to": "safeguard-services",
+   "title": "Director",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, SafeGuard Services LLC, taxpayer 12047343699, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/12047343699",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-frank-armiger",
+   "type": "director_of",
+   "to": "safeguard-services",
+   "title": "Manager",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, SafeGuard Services LLC (filed as SafeGuard Services of Delaware LLC), document M07000004210, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-frank-armiger",
+   "type": "director_of",
+   "to": "safeguard-services",
+   "title": "Director",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, SafeGuard Services LLC, taxpayer 12047343699, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/12047343699",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-elizabeth-snavely",
+   "type": "director_of",
+   "to": "safeguard-services",
+   "title": "Manager",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, SafeGuard Services LLC (filed as SafeGuard Services of Delaware LLC), document M07000004210, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-elizabeth-snavely",
+   "type": "director_of",
+   "to": "safeguard-services",
+   "title": "Director",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, SafeGuard Services LLC, taxpayer 12047343699, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/12047343699",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-robert-harrington",
+   "type": "director_of",
+   "to": "safeguard-services",
+   "title": "Manager",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, SafeGuard Services LLC (filed as SafeGuard Services of Delaware LLC), document M07000004210, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-asem-shaalan",
+   "type": "officer_of",
+   "to": "safeguard-services",
+   "title": "Comptroller, Asst. Treasurer",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, SafeGuard Services LLC (filed as SafeGuard Services of Delaware LLC), document M07000004210, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-asem-shaalan",
+   "type": "officer_of",
+   "to": "safeguard-services",
+   "title": "Controller",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, SafeGuard Services LLC, taxpayer 12047343699, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/12047343699",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-william-van-blarcum",
+   "type": "officer_of",
+   "to": "safeguard-services",
+   "title": "Asst. Secretary",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, SafeGuard Services LLC (filed as SafeGuard Services of Delaware LLC), document M07000004210, 2026 annual report (filed 01/19/2026)",
+   "source_url": null,
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-william-van-blarcum",
+   "type": "officer_of",
+   "to": "safeguard-services",
+   "title": "Assistant Secretary",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, SafeGuard Services LLC, taxpayer 12047343699, public information report 2026",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/12047343699",
+   "source_date": "2026",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-mark-knickrehm",
+   "type": "director_of",
+   "to": "gainwell-technologies",
+   "title": "Chairman of the Board and Chief Executive Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Gainwell release, April 19, 2023",
+   "source_url": "https://www.gainwelltechnologies.com/resources/news/gainwell-technologies-appoints-mark-knickrehm-as-chairman-and-ceo/",
+   "source_date": "2023-04-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-mark-knickrehm",
+   "type": "director_of",
+   "to": "hms",
+   "title": "Director; President & Chief Executive Officer, Health Management Systems, Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, Health Management Systems, Inc., document F93000002486, 2026 annual report (filed 02/28/2026)",
+   "source_url": null,
+   "source_date": "2026-02-28",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-paul-saleh",
+   "type": "director_of",
+   "to": "gainwell-technologies",
+   "title": "Board member (\"Saleh will continue to serve on Gainwell's board\") (as of Apr 19, 2023; current status not shown)",
+   "since": null,
+   "until": null,
+   "source_label": "Gainwell release, April 19, 2023",
+   "source_url": "https://www.gainwelltechnologies.com/resources/news/gainwell-technologies-appoints-mark-knickrehm-as-chairman-and-ceo/",
+   "source_date": "2023-04-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-bill-allison",
+   "type": "officer_of",
+   "to": "gainwell-technologies",
+   "title": "Chief Client Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Gainwell release, August 12, 2026",
+   "source_url": "https://www.gainwelltechnologies.com/resources/news/gainwell-technologies-to-showcase-how-states-are-modernizing-medicaid-at-mesc-2026/",
+   "source_date": "2026-08-12",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-gary-call",
+   "type": "officer_of",
+   "to": "gainwell-technologies",
+   "title": "Chief Medical Officer",
+   "since": null,
+   "until": null,
+   "source_label": "Gainwell article, January 19, 2026",
+   "source_url": "https://www.gainwelltechnologies.com/resources/blogs/ai-enabled-clinical-claim-reviews-improving-accuracy-speed-and-trust/",
+   "source_date": "2026-01-19",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-christopher-knibb",
+   "type": "officer_of",
+   "to": "gainwell-technologies",
+   "title": "CFO",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, Gainwell Technologies LLC, taxpayer 12715101775, public information report 2024",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/12715101775",
+   "source_date": "2024",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-timothy-fairbanks",
+   "type": "officer_of",
+   "to": "gainwell-technologies",
+   "title": "\"CHIEF FINA\" (the Texas register cuts titles at 10 letters)",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, Gainwell Technologies LLC, taxpayer 12715101775, public information report 2024",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/12715101775",
+   "source_date": "2024",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-timothy-fairbanks",
+   "type": "officer_of",
+   "to": "hms",
+   "title": "CFO, Health Management Systems, Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, Health Management Systems, Inc., document F93000002486, 2026 annual report (filed 02/28/2026)",
+   "source_url": null,
+   "source_date": "2026-02-28",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-timothy-fairbanks",
+   "type": "officer_of",
+   "to": "hms",
+   "title": "\"CHIEF FINA\" (the Texas register cuts titles at 10 letters), Health Management Systems, Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Texas Comptroller, Health Management Systems, Inc., taxpayer 11327704331, public information report 2024",
+   "source_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search/11327704331",
+   "source_date": "2024",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-stephen-costalas",
+   "type": "director_of",
+   "to": "hms",
+   "title": "Director; General Counsel & Secretary, Health Management Systems, Inc.",
+   "since": null,
+   "until": null,
+   "source_label": "Florida Division of Corporations, Health Management Systems, Inc., document F93000002486, 2026 annual report (filed 02/28/2026)",
+   "source_url": null,
+   "source_date": "2026-02-28",
+   "also_sources": [],
+   "status": "VERIFIED"
+  },
+  {
+   "from": "person-david-hart",
+   "type": "officer_of",
+   "to": "hms",
+   "title": "Vice President, Government Payment Integrity Solutions, HMS",
+   "since": null,
+   "until": null,
+   "source_label": "Gainwell NHCAA 2026 event page (changed Oct 26, 2026)",
+   "source_url": "https://www.gainwelltechnologies.com/resources/events/national-health-care-anti-fraud-association-nhcaa-annual-training-conference-2026/",
+   "source_date": "2026-10-26",
+   "also_sources": [],
+   "status": "VERIFIED"
+  }
+ ]
+}
