@@ -1,0 +1,133 @@
+{
+ "name": "archive-2026.sqlite in parts of 512 KiB (December 7, 2026)",
+ "built": "2026-12-07",
+ "release": "FMT4",
+ "publisher": "David D. Medeiros, National Public-Interest Evidence Archive",
+ "note": "A filing is not a finding.",
+ "database": "https://www.david-medeiros.com/data/archive-2026.sqlite",
+ "database_sha256": "0c71cf65410421d3c63df0de4b7551853f577076d498151c2232d0eb5d262050",
+ "database_bytes": 7114752,
+ "sqlite_page_size": 4096,
+ "part_bytes": 524288,
+ "parts": 14,
+ "chunks": [
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.000",
+   "file": "archive-2026.sqlite.000",
+   "offset": 0,
+   "bytes": 524288,
+   "sha256": "2ea62e07b4798587614239802ce2a31318769690f8033bf80e99878841b227e4",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.000"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.001",
+   "file": "archive-2026.sqlite.001",
+   "offset": 524288,
+   "bytes": 524288,
+   "sha256": "cf26b5e52c6a5725a21e233a41e688b2089343692a0351055b99e391cd462d50",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.001"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.002",
+   "file": "archive-2026.sqlite.002",
+   "offset": 1048576,
+   "bytes": 524288,
+   "sha256": "a083ab4796f675a8a209eeadf543948533cdf17d14a1cb4777febcacdbadca06",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.002"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.003",
+   "file": "archive-2026.sqlite.003",
+   "offset": 1572864,
+   "bytes": 524288,
+   "sha256": "cf8b9b8ced7bdfe2c451cfcc5119a2fc65a2f8a7a495c06937ad8162e2f21620",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.003"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.004",
+   "file": "archive-2026.sqlite.004",
+   "offset": 2097152,
+   "bytes": 524288,
+   "sha256": "2e017f3a416b09bc5781f6d01705394336162b46ef7c1a94cef7b6a3a6317c06",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.004"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.005",
+   "file": "archive-2026.sqlite.005",
+   "offset": 2621440,
+   "bytes": 524288,
+   "sha256": "e1bb52e76a85186578d337c35e4684b6dbf8efacc72ab1fafbc0938b846f10b5",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.005"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.006",
+   "file": "archive-2026.sqlite.006",
+   "offset": 3145728,
+   "bytes": 524288,
+   "sha256": "8d6eab416163d5ee86340c15fc75e4520a6a0c85972307aefcfa1a7c4389c018",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.006"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.007",
+   "file": "archive-2026.sqlite.007",
+   "offset": 3670016,
+   "bytes": 524288,
+   "sha256": "860cde200a07736af6d83e96dc86f3e4529e43fd4b9216c0ed8cf0146edf1f81",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.007"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.008",
+   "file": "archive-2026.sqlite.008",
+   "offset": 4194304,
+   "bytes": 524288,
+   "sha256": "cfc960f9364a1fa9b03bbe556515cfd7ba2a03463080fd985ac82e8d95f990f6",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.008"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.009",
+   "file": "archive-2026.sqlite.009",
+   "offset": 4718592,
+   "bytes": 524288,
+   "sha256": "47ff973bfeb3fa269a30791a68256da6b1e1d77bc8f7fa5c6d41809aabb45acc",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.009"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.010",
+   "file": "archive-2026.sqlite.010",
+   "offset": 5242880,
+   "bytes": 524288,
+   "sha256": "a273a49c793450b4756f66123ab33f7cd7b62ef12f55186c3917bea5e8379f0a",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.010"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.011",
+   "file": "archive-2026.sqlite.011",
+   "offset": 5767168,
+   "bytes": 524288,
+   "sha256": "8bbd5dd239beae6d383a277dd09ee2cbd318f831e97a15aee686446b501b4364",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.011"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.012",
+   "file": "archive-2026.sqlite.012",
+   "offset": 6291456,
+   "bytes": 524288,
+   "sha256": "190ea426d4cb2158d213ee0d9c1221e3966c387bfe7ab4dae010df44e9524927",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.012"
+  },
+  {
+   "path": "data/sqlite-chunks-2026-12-07/archive-2026.sqlite.013",
+   "file": "archive-2026.sqlite.013",
+   "offset": 6815744,
+   "bytes": 299008,
+   "sha256": "4b8d602dc3ffd0fe6fb20b8b2f3db46bca915087cb700b74ac2c8f4848e97718",
+   "url": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/archive-2026.sqlite.013"
+  }
+ ],
+ "how_to_rejoin": "Download the parts in order and join them (for example: cat archive-2026.sqlite.0* > archive-2026.sqlite, or copy /b on Windows). The joined file must have the SHA-256 above, which is the same file as /data/archive-2026.sqlite.",
+ "why": "Phones load 14 small files side by side faster and more reliably than one 7 MB file, can resume after a dropped connection, and the SQL workbench keeps checked parts on the device. This host does not answer HTTP range requests for the whole database file (checked December 7, 2026: a request for bytes 0-99 of /data/archive-2026.sqlite returned the full 7,114,752-byte file with status 200), so the parts are separate whole files.",
+ "httpvfs_config": "https://www.david-medeiros.com/data/sqlite-chunks-2026-12-07/config.json",
+ "tool": "https://www.david-medeiros.com/sql-workbench/#fmt4-sql-fast",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "cloudflare_pages_limit_note": "Every part is far under the 25 MiB per-file limit of Cloudflare Pages (largest part 524288 bytes)."
+}

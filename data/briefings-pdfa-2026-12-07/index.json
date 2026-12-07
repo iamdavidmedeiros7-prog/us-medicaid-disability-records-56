@@ -1,0 +1,293 @@
+{
+ "name": "Two-page PDF/A-2b briefings of the national hub pages (December 7, 2026)",
+ "built": "2026-12-07",
+ "release": "FMT4",
+ "publisher": "David D. Medeiros, National Public-Interest Evidence Archive",
+ "note": "A filing is not a finding.",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "what_is_in_each": "Page 1: the hub page title, its address, the archive's national scope line, the page's own summary (meta description) and whole paragraphs copied as published. Page 2: the page's section headings in page order, the data files it links, a reading note and how to cite. Paragraphs that pair \"ABI Resources\" with a dollar amount are left out. The live page is the reference copy.",
+ "pdfa": {
+  "claimed_conformance": "PDF/A-2b (ISO 19005-2:2011, level B)",
+  "fonts": "Bitstream Vera Sans (embedded subsets)",
+  "output_intent": "sRGB IEC61966-2.1 (ICC profile embedded)",
+  "xmp": "pdfaid:part 2, pdfaid:conformance B; document information matches the XMP",
+  "validator": "veraPDF is not installed on the build computer and nothing was downloaded, so the archive ran its own clause-by-clause check (work/pdfa_check.py in the release folder; the clauses are listed below) and the qpdf 12.4.2 syntax check through pikepdf 10.17.0.",
+  "clauses_checked": [
+   {
+    "clause": "6.1.2",
+    "requirement": "File header %PDF-1.n (n 0-7) at byte 0, then a comment line with at least 4 bytes above 127"
+   },
+   {
+    "clause": "6.1.3",
+    "requirement": "Trailer has /ID (two byte strings); no /Encrypt; nothing after the last %%EOF except an end-of-line"
+   },
+   {
+    "clause": "6.1.7",
+    "requirement": "No stream uses /F, /FFilter or /FDecodeParms (external streams)"
+   },
+   {
+    "clause": "6.1.7.2",
+    "requirement": "No LZWDecode filter anywhere; Metadata stream is not filtered"
+   },
+   {
+    "clause": "6.2.2",
+    "requirement": "Catalog /OutputIntents holds a GTS_PDFA1 intent with an embedded ICC profile (DestOutputProfile, /N matches the profile colour space)"
+   },
+   {
+    "clause": "6.2.4.3",
+    "requirement": "Device colour used only as the output intent allows: DeviceRGB/DeviceGray with an RGB intent; no DeviceCMYK operators"
+   },
+   {
+    "clause": "6.2.11.4",
+    "requirement": "Every font used by a page (resources, also inside form XObjects) is embedded (FontFile, FontFile2 or FontFile3)"
+   },
+   {
+    "clause": "6.2.11.5",
+    "requirement": "Simple fonts: /Widths has LastChar-FirstChar+1 entries"
+   },
+   {
+    "clause": "6.2.11.6",
+    "requirement": "Symbolic TrueType fonts have no /Encoding; their embedded cmap has exactly one subtable or a (3,0) subtable"
+   },
+   {
+    "clause": "6.2.11.7",
+    "requirement": "Every font has a /ToUnicode map (level U would need it; checked here as good practice)"
+   },
+   {
+    "clause": "6.3",
+    "requirement": "Annotations (if any) carry the Print flag and are not Hidden/Invisible/NoView; no forbidden annotation types"
+   },
+   {
+    "clause": "6.5/6.6",
+    "requirement": "No JavaScript, Launch, Sound, Movie, ResetForm, ImportData, Hide, SetOCGState, Rendition or Trans actions; no /AA in catalog or pages; no /OpenAction script"
+   },
+   {
+    "clause": "6.6.2",
+    "requirement": "Catalog /Metadata is an XMP stream with pdfaid:part 2 and pdfaid:conformance B inside an xpacket"
+   },
+   {
+    "clause": "6.6.2.3",
+    "requirement": "Document information entries match the XMP (Title=dc:title, Author=dc:creator, Subject=dc:description, Keywords=pdf:Keywords, Creator=xmp:CreatorTool, Producer=pdf:Producer, CreationDate=xmp:CreateDate, ModDate=xmp:ModifyDate)"
+   },
+   {
+    "clause": "6.8",
+    "requirement": "No embedded files (/EmbeddedFiles), no XFA, no NeedsRendering"
+   },
+   {
+    "clause": "6.1.13",
+    "requirement": "Implementation limits: no string over 32767 bytes, no name over 127 bytes"
+   }
+  ],
+  "result": "PASS"
+ },
+ "files": [
+  {
+   "paragraphs_used": 6,
+   "paragraphs_available": 45,
+   "headings_used": 17,
+   "headings_available": 17,
+   "files_listed": 8,
+   "unmapped_characters": 0,
+   "hub": "national-medicaid-money",
+   "url": "https://www.david-medeiros.com/national-medicaid-money/",
+   "title": "Briefing: Federal Medicaid money in all 56 U.S. jurisdictions, FY2015-FY2024: what each state reported and received",
+   "hub_page_sha256_read": "8d44fbea119bc6b97dbcf57393dfdf003fc324b9ef8baa2b954ed1032d6704c5",
+   "file": "https://www.david-medeiros.com/data/briefings-pdfa-2026-12-07/national-medicaid-money-briefing-2026-12-07.pdf",
+   "bytes": 54108,
+   "sha256": "7cdd3b45aae190f7da177403e0dd5c9f0bd8b0f64e9e1098344f7ac448c17173",
+   "pages": 2,
+   "pdfa_check": {
+    "result": "PASS",
+    "clauses_passed": 16,
+    "clauses": 16,
+    "fonts": [
+     "/AAAAAA+BitstreamVeraSans-Bold",
+     "/AAAAAA+BitstreamVeraSans-Roman"
+    ],
+    "qpdf_syntax_problems": []
+   }
+  },
+  {
+   "paragraphs_used": 7,
+   "paragraphs_available": 70,
+   "headings_used": 26,
+   "headings_available": 32,
+   "files_listed": 8,
+   "unmapped_characters": 0,
+   "hub": "same-owner",
+   "url": "https://www.david-medeiros.com/same-owner/",
+   "title": "Briefing: Same owner: who checks the checker?",
+   "hub_page_sha256_read": "56dbfbbc1db50531214936182033b7d53142b37e80cebee4ef7a11f811430ab4",
+   "file": "https://www.david-medeiros.com/data/briefings-pdfa-2026-12-07/same-owner-briefing-2026-12-07.pdf",
+   "bytes": 54053,
+   "sha256": "4b1a575d4fd57281c8addc193068223709168c228af90a78f1e05b7d34ab802f",
+   "pages": 2,
+   "pdfa_check": {
+    "result": "PASS",
+    "clauses_passed": 16,
+    "clauses": 16,
+    "fonts": [
+     "/AAAAAA+BitstreamVeraSans-Bold",
+     "/AAAAAA+BitstreamVeraSans-Roman"
+    ],
+    "qpdf_syntax_problems": []
+   }
+  },
+  {
+   "paragraphs_used": 6,
+   "paragraphs_available": 41,
+   "headings_used": 18,
+   "headings_available": 18,
+   "files_listed": 8,
+   "unmapped_characters": 0,
+   "hub": "closed-loop",
+   "url": "https://www.david-medeiros.com/closed-loop/",
+   "title": "Briefing: Closed-loop map: who runs and who owns the Medicaid home-care checking system (50 states + DC)",
+   "hub_page_sha256_read": "4c7273f96a71cbbc4c7be61b5ac47176b82d88e26a924a7feccebbe32e977e8d",
+   "file": "https://www.david-medeiros.com/data/briefings-pdfa-2026-12-07/closed-loop-briefing-2026-12-07.pdf",
+   "bytes": 54183,
+   "sha256": "eeed2d3a73b635560ee2f63cbf1983bed7935ab43e4b49037337d6a5e8097f44",
+   "pages": 2,
+   "pdfa_check": {
+    "result": "PASS",
+    "clauses_passed": 16,
+    "clauses": 16,
+    "fonts": [
+     "/AAAAAA+BitstreamVeraSans-Bold",
+     "/AAAAAA+BitstreamVeraSans-Roman"
+    ],
+    "qpdf_syntax_problems": []
+   }
+  },
+  {
+   "paragraphs_used": 6,
+   "paragraphs_available": 28,
+   "headings_used": 8,
+   "headings_available": 8,
+   "files_listed": 6,
+   "unmapped_characters": 0,
+   "hub": "jurisdictions",
+   "url": "https://www.david-medeiros.com/jurisdictions/",
+   "title": "Briefing: All 56 U.S. Jurisdictions: Medicaid Waiver Waitlists, CMS-372(S) Care Proof & Contractor Audit Oversight",
+   "hub_page_sha256_read": "96a4d9e20c41c4348c5c1da6cbae154ced81be9d4b6e665302d68ae149ebef4d",
+   "file": "https://www.david-medeiros.com/data/briefings-pdfa-2026-12-07/jurisdictions-briefing-2026-12-07.pdf",
+   "bytes": 53792,
+   "sha256": "60e3b6b3c5ab861936c721ed8287c7b9a8ba5814b627c911f2b8618b71299a16",
+   "pages": 2,
+   "pdfa_check": {
+    "result": "PASS",
+    "clauses_passed": 16,
+    "clauses": 16,
+    "fonts": [
+     "/AAAAAA+BitstreamVeraSans-Bold",
+     "/AAAAAA+BitstreamVeraSans-Roman"
+    ],
+    "qpdf_syntax_problems": []
+   }
+  },
+  {
+   "paragraphs_used": 9,
+   "paragraphs_available": 9,
+   "headings_used": 4,
+   "headings_available": 4,
+   "files_listed": 2,
+   "unmapped_characters": 0,
+   "hub": "hcbs-waitlists-by-state",
+   "url": "https://www.david-medeiros.com/hcbs-waitlists-by-state/",
+   "title": "Briefing: HCBS waiver waitlists by state: brain injury waiver waiting lists in all 56 jurisdictions",
+   "hub_page_sha256_read": "71c3cf41de8dc05b337cfc067d349099cecde44e1c6db7c516f455078dd548e2",
+   "file": "https://www.david-medeiros.com/data/briefings-pdfa-2026-12-07/hcbs-waitlists-by-state-briefing-2026-12-07.pdf",
+   "bytes": 52813,
+   "sha256": "51c0410d12915436aeafeaea5bd522a447a1ac382882e6a75326dff56f303688",
+   "pages": 2,
+   "pdfa_check": {
+    "result": "PASS",
+    "clauses_passed": 16,
+    "clauses": 16,
+    "fonts": [
+     "/AAAAAA+BitstreamVeraSans-Bold",
+     "/AAAAAA+BitstreamVeraSans-Roman"
+    ],
+    "qpdf_syntax_problems": []
+   }
+  },
+  {
+   "paragraphs_used": 12,
+   "paragraphs_available": 21,
+   "headings_used": 5,
+   "headings_available": 5,
+   "files_listed": 4,
+   "unmapped_characters": 0,
+   "hub": "statutory-element-matrix",
+   "url": "https://www.david-medeiros.com/statutory-element-matrix/",
+   "title": "Briefing: Statutory element matrix",
+   "hub_page_sha256_read": "3f0807390de30e0a7755f0fa9542b829dd6eebd95a9362c6e5815ae906932ddd",
+   "file": "https://www.david-medeiros.com/data/briefings-pdfa-2026-12-07/statutory-element-matrix-briefing-2026-12-07.pdf",
+   "bytes": 53239,
+   "sha256": "42cb09212c7577f42b9d0454587fe02d90d1637a9b251bf21a8f41840ca50ed0",
+   "pages": 2,
+   "pdfa_check": {
+    "result": "PASS",
+    "clauses_passed": 16,
+    "clauses": 16,
+    "fonts": [
+     "/AAAAAA+BitstreamVeraSans-Bold",
+     "/AAAAAA+BitstreamVeraSans-Roman"
+    ],
+    "qpdf_syntax_problems": []
+   }
+  },
+  {
+   "paragraphs_used": 4,
+   "paragraphs_available": 4,
+   "headings_used": 4,
+   "headings_available": 4,
+   "files_listed": 2,
+   "unmapped_characters": 0,
+   "hub": "custodian-missing-records-ledger",
+   "url": "https://www.david-medeiros.com/custodian-missing-records-ledger/",
+   "title": "Briefing: Custodian missing-records ledger",
+   "hub_page_sha256_read": "2d429037551aa2368b73bea8979dcbf459914aa0e6129fe8236fe130096448ce",
+   "file": "https://www.david-medeiros.com/data/briefings-pdfa-2026-12-07/custodian-missing-records-ledger-briefing-2026-12-07.pdf",
+   "bytes": 52231,
+   "sha256": "f8e77f8910da0190abbf511d19206589e27266837d701b77a965dfec41ac2ae5",
+   "pages": 2,
+   "pdfa_check": {
+    "result": "PASS",
+    "clauses_passed": 16,
+    "clauses": 16,
+    "fonts": [
+     "/AAAAAA+BitstreamVeraSans-Bold",
+     "/AAAAAA+BitstreamVeraSans-Roman"
+    ],
+    "qpdf_syntax_problems": []
+   }
+  },
+  {
+   "paragraphs_used": 5,
+   "paragraphs_available": 5,
+   "headings_used": 5,
+   "headings_available": 5,
+   "files_listed": 8,
+   "unmapped_characters": 0,
+   "hub": "service-to-payment-verification-standard",
+   "url": "https://www.david-medeiros.com/service-to-payment-verification-standard/",
+   "title": "Briefing: Service-to-payment verification standard",
+   "hub_page_sha256_read": "32f0dd1c7e196354d16c1e698ae84ea24daad1fe4fc26fc29ee3bb434e3e29b2",
+   "file": "https://www.david-medeiros.com/data/briefings-pdfa-2026-12-07/service-to-payment-verification-standard-briefing-2026-12-07.pdf",
+   "bytes": 52310,
+   "sha256": "5492643db2f96e30d817e03f5c99ea7ac99c8b29abf267d7fcabeaa02e4c23e4",
+   "pages": 2,
+   "pdfa_check": {
+    "result": "PASS",
+    "clauses_passed": 16,
+    "clauses": 16,
+    "fonts": [
+     "/AAAAAA+BitstreamVeraSans-Bold",
+     "/AAAAAA+BitstreamVeraSans-Roman"
+    ],
+    "qpdf_syntax_problems": []
+   }
+  }
+ ]
+}

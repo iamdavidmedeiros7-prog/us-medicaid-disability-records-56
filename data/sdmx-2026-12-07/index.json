@@ -1,0 +1,126 @@
+{
+ "name": "SDMX editions of the archive statistical cubes (December 7, 2026)",
+ "built": "2026-12-07",
+ "release": "FMT4",
+ "publisher": "David D. Medeiros, National Public-Interest Evidence Archive",
+ "note": "A filing is not a finding.",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "agency": "DDM_ARCHIVE",
+ "registry_status": "Maintenance agency DDM_ARCHIVE is this archive (www.david-medeiros.com); it is not registered with the SDMX Global Registry. This structure message is the reference copy of every data structure, code list and concept used here.",
+ "structure": "https://www.david-medeiros.com/data/sdmx-2026-12-07/structure.json",
+ "datasets": [
+  {
+   "cube": "cms64-medicaid-spending-56",
+   "jsonstat_source": "https://www.david-medeiros.com/data/jsonstat-2026-12-06/cms64-medicaid-spending-56.json",
+   "sdmx_json": "https://www.david-medeiros.com/data/sdmx-2026-12-07/cms64-medicaid-spending-56.json",
+   "sdmx_csv": "https://www.david-medeiros.com/data/sdmx-2026-12-07/cms64-medicaid-spending-56.csv",
+   "dataflow": "DDM_ARCHIVE:DF_CMS64(1.0.0)",
+   "data_structure": "DDM_ARCHIVE:DSD_CMS64(1.0.0)",
+   "counts": {
+    "observations": 10920,
+    "cells_in_cube": 11088,
+    "with_value": 10920,
+    "null_with_published_wording": 0,
+    "notes": 0,
+    "units": [
+     "USD"
+    ]
+   },
+   "sdmx_json_sha256": "9a99e8bda9aeaec54a7fe898057ce4613239bc39961d1e0a4455368b2aedae38",
+   "sdmx_csv_sha256": "5a72d84123eecc34e6099b1076b9583bdb06c58b3ece991b7e4c7c6f91c71ec0"
+  },
+  {
+   "cube": "participants-1915c-56",
+   "jsonstat_source": "https://www.david-medeiros.com/data/jsonstat-2026-12-06/participants-1915c-56.json",
+   "sdmx_json": "https://www.david-medeiros.com/data/sdmx-2026-12-07/participants-1915c-56.json",
+   "sdmx_csv": "https://www.david-medeiros.com/data/sdmx-2026-12-07/participants-1915c-56.csv",
+   "dataflow": "DDM_ARCHIVE:DF_P1915C(1.0.0)",
+   "data_structure": "DDM_ARCHIVE:DSD_P1915C(1.0.0)",
+   "counts": {
+    "observations": 504,
+    "cells_in_cube": 504,
+    "with_value": 441,
+    "null_with_published_wording": 63,
+    "notes": 2,
+    "units": [
+     "PERSONS",
+     "PERCENT"
+    ]
+   },
+   "sdmx_json_sha256": "a2e108b3332c20172cf7797a322480a8b80e1cdf5a1816e7b84c482dc831c809",
+   "sdmx_csv_sha256": "520148ec5d573c4eb19eb46d96db7499901691f2875db1e21f4fb1a9373e6679"
+  },
+  {
+   "cube": "waiver-waitlist-status-56",
+   "jsonstat_source": "https://www.david-medeiros.com/data/jsonstat-2026-12-06/waiver-waitlist-status-56.json",
+   "sdmx_json": "https://www.david-medeiros.com/data/sdmx-2026-12-07/waiver-waitlist-status-56.json",
+   "sdmx_csv": "https://www.david-medeiros.com/data/sdmx-2026-12-07/waiver-waitlist-status-56.csv",
+   "dataflow": "DDM_ARCHIVE:DF_WAITLIST(1.0.0)",
+   "data_structure": "DDM_ARCHIVE:DSD_WAITLIST(1.0.0)",
+   "counts": {
+    "observations": 280,
+    "cells_in_cube": 280,
+    "with_value": 123,
+    "null_with_published_wording": 157,
+    "notes": 10,
+    "units": [
+     "FLAG_1_0"
+    ]
+   },
+   "sdmx_json_sha256": "ce4501d6738babc2366d49eb9d3d2ac452c492be5873989dd82d49ff5ab6e0ec",
+   "sdmx_csv_sha256": "a60fe4c3a1a7bba21bd781524152f8243d38dfca4a4652b9e5539fdcbd4ff1e2"
+  },
+  {
+   "cube": "ct-abi-waiver-capacity",
+   "jsonstat_source": "https://www.david-medeiros.com/data/jsonstat-2026-12-06/ct-abi-waiver-capacity.json",
+   "sdmx_json": "https://www.david-medeiros.com/data/sdmx-2026-12-07/ct-abi-waiver-capacity.json",
+   "sdmx_csv": "https://www.david-medeiros.com/data/sdmx-2026-12-07/ct-abi-waiver-capacity.csv",
+   "dataflow": "DDM_ARCHIVE:DF_CTABICAP(1.0.0)",
+   "data_structure": "DDM_ARCHIVE:DSD_CTABICAP(1.0.0)",
+   "counts": {
+    "observations": 18,
+    "cells_in_cube": 36,
+    "with_value": 16,
+    "null_with_published_wording": 2,
+    "notes": 12,
+    "units": [
+     "PERSONS"
+    ]
+   },
+   "sdmx_json_sha256": "deda85f357a9b4c952ec7caa3ecb89cd4bdaa709864edaac7333975af6ed684d",
+   "sdmx_csv_sha256": "cffb8d83106d7ba3ceaff07f6cf62078e3e84adf903bd87074a63f9f319f5897"
+  }
+ ],
+ "validation": {
+  "result": "PASS",
+  "problems": [],
+  "round_trip": {
+   "cms64-medicaid-spending-56": {
+    "values_equal": true,
+    "status_equal": true,
+    "observations": 10920,
+    "csv_rows": 10920
+   },
+   "participants-1915c-56": {
+    "values_equal": true,
+    "status_equal": true,
+    "observations": 504,
+    "csv_rows": 504
+   },
+   "waiver-waitlist-status-56": {
+    "values_equal": true,
+    "status_equal": true,
+    "observations": 280,
+    "csv_rows": 280
+   },
+   "ct-abi-waiver-capacity": {
+    "values_equal": true,
+    "status_equal": true,
+    "observations": 18,
+    "csv_rows": 18
+   }
+  },
+  "method": "No SDMX schema validator is installed on the build computer and nothing was downloaded, so Release FMT4 ran its own check: (1) every file parses as JSON / CSV; (2) every dataflow points to a data structure in structure.json; (3) every dimension, attribute and measure names a concept of CS_ARCHIVE and every coded component a code list in the same message; (4) every dimension value and coded attribute value of every data message is a code of its code list; (5) every observation key has one index per dimension inside range and every attribute index is inside range; (6) the observations rebuild the published JSON-stat 2.0 value array and status texts EXACTLY (same numbers, same types, same nulls); (7) the SDMX-CSV file has one row per observation. Field names follow the SDMX-JSON 2.0 data and structure message specifications (sdmx-twg/sdmx-json); the files were not run through the official JSON schema."
+ },
+ "dated_note": "The JSON-stat collection of December 6, 2026 (/data/jsonstat-2026-12-06/collection.json) and the Release NETNEWA section of /data/ say SDMX-JSON was not added because no registered SDMX structure existed. On December 7, 2026 the archive published its own SDMX structure message (agency DDM_ARCHIVE, not registered with the SDMX Global Registry) and these SDMX files; the earlier notes describe December 6."
+}

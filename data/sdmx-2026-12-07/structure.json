@@ -1,0 +1,1554 @@
+{
+ "meta": {
+  "schema": "https://raw.githubusercontent.com/sdmx-twg/sdmx-json/master/structure-message/tools/schemas/2.0.0/sdmx-json-structure-schema.json",
+  "id": "FMT4_STRUCTURE_20261207",
+  "test": false,
+  "prepared": "2026-12-07T00:00:00-05:00",
+  "contentLanguages": [
+   "en"
+  ],
+  "name": "SDMX structures of the archive statistical files (December 7, 2026)",
+  "sender": {
+   "id": "DDM_ARCHIVE",
+   "name": "David D. Medeiros, National Public-Interest Evidence Archive (www.david-medeiros.com)"
+  },
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://www.david-medeiros.com/data/sdmx-2026-12-07/structure.json"
+   }
+  ]
+ },
+ "data": {
+  "dataStructures": [
+   {
+    "id": "DSD_CMS64",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Medicaid spending reported on CMS-64 by jurisdiction and federal fiscal year (U.S. dollars)",
+    "names": {
+     "en": "Medicaid spending reported on CMS-64 by jurisdiction and federal fiscal year (U.S. dollars)"
+    },
+    "description": "Structure of the SDMX edition of the published JSON-stat 2.0 cube https://www.david-medeiros.com/data/jsonstat-2026-12-06/cms64-medicaid-spending-56.json. Maintenance agency DDM_ARCHIVE is this archive (www.david-medeiros.com); it is not registered with the SDMX Global Registry. This structure message is the reference copy of every data structure, code list and concept used here.",
+    "annotations": [
+     {
+      "id": "SOURCE_JSONSTAT",
+      "title": "https://www.david-medeiros.com/data/jsonstat-2026-12-06/cms64-medicaid-spending-56.json",
+      "type": "SOURCE"
+     },
+     {
+      "id": "CODING",
+      "title": "Amount type: CMS-64 expenditure totals as published by CMS (total, federal share, state share and categories). A total that lines up with another record is a cross-check of year, category and scale, not proof that a specific cost was federally reimbursed.",
+      "type": "NOTE"
+     }
+    ],
+    "dataStructureComponents": {
+     "dimensionList": {
+      "id": "DimensionDescriptor",
+      "dimensions": [
+       {
+        "id": "JURISDICTION",
+        "position": 0,
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).JURISDICTION",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_JURISDICTION(1.0.0)"
+        }
+       },
+       {
+        "id": "FY",
+        "position": 1,
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).FY",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_FY(1.0.0)"
+        }
+       },
+       {
+        "id": "CMS64_MEASURE",
+        "position": 2,
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).CMS64_MEASURE",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_CMS64_MEASURE(1.0.0)"
+        }
+       }
+      ]
+     },
+     "attributeList": {
+      "id": "AttributeDescriptor",
+      "attributes": [
+       {
+        "id": "UNIT_MEASURE",
+        "usage": "optional",
+        "attributeRelationship": {
+         "observation": {}
+        },
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).UNIT_MEASURE",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_UNIT_MEASURE(1.0.0)"
+        }
+       },
+       {
+        "id": "DECIMALS",
+        "usage": "optional",
+        "attributeRelationship": {
+         "observation": {}
+        },
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).DECIMALS",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_DECIMALS(1.0.0)"
+        }
+       },
+       {
+        "id": "OBS_NOTE",
+        "usage": "optional",
+        "attributeRelationship": {
+         "observation": {}
+        },
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).OBS_NOTE",
+        "localRepresentation": {
+         "format": {
+          "dataType": "String"
+         }
+        }
+       }
+      ]
+     },
+     "measureList": {
+      "id": "MeasureDescriptor",
+      "measures": [
+       {
+        "id": "OBS_VALUE",
+        "usage": "optional",
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).OBS_VALUE",
+        "localRepresentation": {
+         "format": {
+          "dataType": "Double"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "DSD_P1915C",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "1915(c) waiver participants and Medicaid/CHIP enrollees by jurisdiction and year",
+    "names": {
+     "en": "1915(c) waiver participants and Medicaid/CHIP enrollees by jurisdiction and year"
+    },
+    "description": "Structure of the SDMX edition of the published JSON-stat 2.0 cube https://www.david-medeiros.com/data/jsonstat-2026-12-06/participants-1915c-56.json. Maintenance agency DDM_ARCHIVE is this archive (www.david-medeiros.com); it is not registered with the SDMX Global Registry. This structure message is the reference copy of every data structure, code list and concept used here.",
+    "annotations": [
+     {
+      "id": "SOURCE_JSONSTAT",
+      "title": "https://www.david-medeiros.com/data/jsonstat-2026-12-06/participants-1915c-56.json",
+      "type": "SOURCE"
+     },
+     {
+      "id": "CODING",
+      "title": "Counts are the published numbers with thousands separators removed; percent as published.",
+      "type": "NOTE"
+     }
+    ],
+    "dataStructureComponents": {
+     "dimensionList": {
+      "id": "DimensionDescriptor",
+      "dimensions": [
+       {
+        "id": "JURISDICTION",
+        "position": 0,
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).JURISDICTION",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_JURISDICTION(1.0.0)"
+        }
+       },
+       {
+        "id": "YEAR",
+        "position": 1,
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).YEAR",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_YEAR(1.0.0)"
+        }
+       },
+       {
+        "id": "P1915C_MEASURE",
+        "position": 2,
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).P1915C_MEASURE",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_P1915C_MEASURE(1.0.0)"
+        }
+       }
+      ]
+     },
+     "attributeList": {
+      "id": "AttributeDescriptor",
+      "attributes": [
+       {
+        "id": "UNIT_MEASURE",
+        "usage": "optional",
+        "attributeRelationship": {
+         "observation": {}
+        },
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).UNIT_MEASURE",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_UNIT_MEASURE(1.0.0)"
+        }
+       },
+       {
+        "id": "DECIMALS",
+        "usage": "optional",
+        "attributeRelationship": {
+         "observation": {}
+        },
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).DECIMALS",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_DECIMALS(1.0.0)"
+        }
+       },
+       {
+        "id": "OBS_NOTE",
+        "usage": "optional",
+        "attributeRelationship": {
+         "observation": {}
+        },
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).OBS_NOTE",
+        "localRepresentation": {
+         "format": {
+          "dataType": "String"
+         }
+        }
+       }
+      ]
+     },
+     "measureList": {
+      "id": "MeasureDescriptor",
+      "measures": [
+       {
+        "id": "OBS_VALUE",
+        "usage": "optional",
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).OBS_VALUE",
+        "localRepresentation": {
+         "format": {
+          "dataType": "Double"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "DSD_WAITLIST",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Waiver, waitlist, CMS-372(S) and same-owner status in 56 U.S. jurisdictions (as published December 1, 2026)",
+    "names": {
+     "en": "Waiver, waitlist, CMS-372(S) and same-owner status in 56 U.S. jurisdictions (as published December 1, 2026)"
+    },
+    "description": "Structure of the SDMX edition of the published JSON-stat 2.0 cube https://www.david-medeiros.com/data/jsonstat-2026-12-06/waiver-waitlist-status-56.json. Maintenance agency DDM_ARCHIVE is this archive (www.david-medeiros.com); it is not registered with the SDMX Global Registry. This structure message is the reference copy of every data structure, code list and concept used here.",
+    "annotations": [
+     {
+      "id": "SOURCE_JSONSTAT",
+      "title": "https://www.david-medeiros.com/data/jsonstat-2026-12-06/waiver-waitlist-status-56.json",
+      "type": "SOURCE"
+     },
+     {
+      "id": "CODING",
+      "title": "1 = the published table says \"Yes\"; 0 = it says \"No\"; null = any other wording (for example \"Not checked yet on this site\", \"Not found online\", \"Count not published\"). The exact published wording of every cell is in \"status\". Capacity, waitlist and unduplicated counts are separate measures and are never mixed (CMS-372(S) counts are not waitlists).",
+      "type": "NOTE"
+     }
+    ],
+    "dataStructureComponents": {
+     "dimensionList": {
+      "id": "DimensionDescriptor",
+      "dimensions": [
+       {
+        "id": "JURISDICTION",
+        "position": 0,
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).JURISDICTION",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_JURISDICTION(1.0.0)"
+        }
+       },
+       {
+        "id": "STATUS_INDICATOR",
+        "position": 1,
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).STATUS_INDICATOR",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_STATUS_INDICATOR(1.0.0)"
+        }
+       }
+      ]
+     },
+     "attributeList": {
+      "id": "AttributeDescriptor",
+      "attributes": [
+       {
+        "id": "UNIT_MEASURE",
+        "usage": "optional",
+        "attributeRelationship": {
+         "observation": {}
+        },
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).UNIT_MEASURE",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_UNIT_MEASURE(1.0.0)"
+        }
+       },
+       {
+        "id": "DECIMALS",
+        "usage": "optional",
+        "attributeRelationship": {
+         "observation": {}
+        },
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).DECIMALS",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_DECIMALS(1.0.0)"
+        }
+       },
+       {
+        "id": "OBS_NOTE",
+        "usage": "optional",
+        "attributeRelationship": {
+         "observation": {}
+        },
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).OBS_NOTE",
+        "localRepresentation": {
+         "format": {
+          "dataType": "String"
+         }
+        }
+       }
+      ]
+     },
+     "measureList": {
+      "id": "MeasureDescriptor",
+      "measures": [
+       {
+        "id": "OBS_VALUE",
+        "usage": "optional",
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).OBS_VALUE",
+        "localRepresentation": {
+         "format": {
+          "dataType": "Double"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "DSD_CTABICAP",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Connecticut ABI waivers CT.0302 and CT.1085: approved capacity, point-in-time limit and people served (one example of the 56)",
+    "names": {
+     "en": "Connecticut ABI waivers CT.0302 and CT.1085: approved capacity, point-in-time limit and people served (one example of the 56)"
+    },
+    "description": "Structure of the SDMX edition of the published JSON-stat 2.0 cube https://www.david-medeiros.com/data/jsonstat-2026-12-06/ct-abi-waiver-capacity.json. Maintenance agency DDM_ARCHIVE is this archive (www.david-medeiros.com); it is not registered with the SDMX Global Registry. This structure message is the reference copy of every data structure, code list and concept used here.",
+    "annotations": [
+     {
+      "id": "SOURCE_JSONSTAT",
+      "title": "https://www.david-medeiros.com/data/jsonstat-2026-12-06/ct-abi-waiver-capacity.json",
+      "type": "SOURCE"
+     },
+     {
+      "id": "CODING",
+      "title": "Capacity (Factor C), point-in-time limit and CMS-372 unduplicated count are separate measures; never subtract one from another as a waitlist. Non-numeric published values (for example a five-year list) are null with the exact text in \"status\".",
+      "type": "NOTE"
+     }
+    ],
+    "dataStructureComponents": {
+     "dimensionList": {
+      "id": "DimensionDescriptor",
+      "dimensions": [
+       {
+        "id": "WAIVER_YEAR",
+        "position": 0,
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).WAIVER_YEAR",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_WAIVER_YEAR(1.0.0)"
+        }
+       },
+       {
+        "id": "CAPACITY_MEASURE",
+        "position": 1,
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).CAPACITY_MEASURE",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_CAPACITY_MEASURE(1.0.0)"
+        }
+       }
+      ]
+     },
+     "attributeList": {
+      "id": "AttributeDescriptor",
+      "attributes": [
+       {
+        "id": "UNIT_MEASURE",
+        "usage": "optional",
+        "attributeRelationship": {
+         "observation": {}
+        },
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).UNIT_MEASURE",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_UNIT_MEASURE(1.0.0)"
+        }
+       },
+       {
+        "id": "DECIMALS",
+        "usage": "optional",
+        "attributeRelationship": {
+         "observation": {}
+        },
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).DECIMALS",
+        "localRepresentation": {
+         "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=DDM_ARCHIVE:CL_DECIMALS(1.0.0)"
+        }
+       },
+       {
+        "id": "OBS_NOTE",
+        "usage": "optional",
+        "attributeRelationship": {
+         "observation": {}
+        },
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).OBS_NOTE",
+        "localRepresentation": {
+         "format": {
+          "dataType": "String"
+         }
+        }
+       }
+      ]
+     },
+     "measureList": {
+      "id": "MeasureDescriptor",
+      "measures": [
+       {
+        "id": "OBS_VALUE",
+        "usage": "optional",
+        "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=DDM_ARCHIVE:CS_ARCHIVE(1.0.0).OBS_VALUE",
+        "localRepresentation": {
+         "format": {
+          "dataType": "Double"
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "dataflows": [
+   {
+    "id": "DF_CMS64",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Medicaid spending reported on CMS-64 by jurisdiction and federal fiscal year (U.S. dollars)",
+    "names": {
+     "en": "Medicaid spending reported on CMS-64 by jurisdiction and federal fiscal year (U.S. dollars)"
+    },
+    "description": "Data: https://www.david-medeiros.com/data/sdmx-2026-12-07/cms64-medicaid-spending-56.json (SDMX-JSON 2.0) and https://www.david-medeiros.com/data/sdmx-2026-12-07/cms64-medicaid-spending-56.csv (SDMX-CSV 2.0). Built from https://www.david-medeiros.com/data/jsonstat-2026-12-06/cms64-medicaid-spending-56.json. A filing is not a finding. A shared owner, a payment, a fee demand or a closure is a documented fact, not proof of wrongdoing.",
+    "structure": "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=DDM_ARCHIVE:DSD_CMS64(1.0.0)"
+   },
+   {
+    "id": "DF_P1915C",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "1915(c) waiver participants and Medicaid/CHIP enrollees by jurisdiction and year",
+    "names": {
+     "en": "1915(c) waiver participants and Medicaid/CHIP enrollees by jurisdiction and year"
+    },
+    "description": "Data: https://www.david-medeiros.com/data/sdmx-2026-12-07/participants-1915c-56.json (SDMX-JSON 2.0) and https://www.david-medeiros.com/data/sdmx-2026-12-07/participants-1915c-56.csv (SDMX-CSV 2.0). Built from https://www.david-medeiros.com/data/jsonstat-2026-12-06/participants-1915c-56.json. A filing is not a finding. A shared owner, a payment, a fee demand or a closure is a documented fact, not proof of wrongdoing.",
+    "structure": "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=DDM_ARCHIVE:DSD_P1915C(1.0.0)"
+   },
+   {
+    "id": "DF_WAITLIST",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Waiver, waitlist, CMS-372(S) and same-owner status in 56 U.S. jurisdictions (as published December 1, 2026)",
+    "names": {
+     "en": "Waiver, waitlist, CMS-372(S) and same-owner status in 56 U.S. jurisdictions (as published December 1, 2026)"
+    },
+    "description": "Data: https://www.david-medeiros.com/data/sdmx-2026-12-07/waiver-waitlist-status-56.json (SDMX-JSON 2.0) and https://www.david-medeiros.com/data/sdmx-2026-12-07/waiver-waitlist-status-56.csv (SDMX-CSV 2.0). Built from https://www.david-medeiros.com/data/jsonstat-2026-12-06/waiver-waitlist-status-56.json. A filing is not a finding. A shared owner, a payment, a fee demand or a closure is a documented fact, not proof of wrongdoing.",
+    "structure": "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=DDM_ARCHIVE:DSD_WAITLIST(1.0.0)"
+   },
+   {
+    "id": "DF_CTABICAP",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Connecticut ABI waivers CT.0302 and CT.1085: approved capacity, point-in-time limit and people served (one example of the 56)",
+    "names": {
+     "en": "Connecticut ABI waivers CT.0302 and CT.1085: approved capacity, point-in-time limit and people served (one example of the 56)"
+    },
+    "description": "Data: https://www.david-medeiros.com/data/sdmx-2026-12-07/ct-abi-waiver-capacity.json (SDMX-JSON 2.0) and https://www.david-medeiros.com/data/sdmx-2026-12-07/ct-abi-waiver-capacity.csv (SDMX-CSV 2.0). Built from https://www.david-medeiros.com/data/jsonstat-2026-12-06/ct-abi-waiver-capacity.json. A filing is not a finding. A shared owner, a payment, a fee demand or a closure is a documented fact, not proof of wrongdoing.",
+    "structure": "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=DDM_ARCHIVE:DSD_CTABICAP(1.0.0)"
+   }
+  ],
+  "codelists": [
+   {
+    "id": "CL_CAPACITY_MEASURE",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Capacity measure",
+    "names": {
+     "en": "Capacity measure"
+    },
+    "codes": [
+     {
+      "id": "YEARLY_CAP_UNDUPLICATED",
+      "name": "Yearly cap (unduplicated, approved waiver Factor C)",
+      "names": {
+       "en": "Yearly cap (unduplicated, approved waiver Factor C)"
+      }
+     },
+     {
+      "id": "POINT_IN_TIME_LIMIT",
+      "name": "Point-in-time limit",
+      "names": {
+       "en": "Point-in-time limit"
+      }
+     },
+     {
+      "id": "CMS372_UNDUPLICATED_SERVED",
+      "name": "Unduplicated people served (CMS-372)",
+      "names": {
+       "en": "Unduplicated people served (CMS-372)"
+      }
+     }
+    ]
+   },
+   {
+    "id": "CL_CMS64_MEASURE",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "CMS-64 measure",
+    "names": {
+     "en": "CMS-64 measure"
+    },
+    "codes": [
+     {
+      "id": "TOTAL_USD",
+      "name": "total",
+      "names": {
+       "en": "total"
+      }
+     },
+     {
+      "id": "FEDERAL_USD",
+      "name": "federal",
+      "names": {
+       "en": "federal"
+      }
+     },
+     {
+      "id": "STATE_SHARE_USD",
+      "name": "state share",
+      "names": {
+       "en": "state share"
+      }
+     },
+     {
+      "id": "BENEFITS_TOTAL_USD",
+      "name": "benefits total",
+      "names": {
+       "en": "benefits total"
+      }
+     },
+     {
+      "id": "BENEFITS_FEDERAL_USD",
+      "name": "benefits federal",
+      "names": {
+       "en": "benefits federal"
+      }
+     },
+     {
+      "id": "BENEFITS_STATE_USD",
+      "name": "benefits state",
+      "names": {
+       "en": "benefits state"
+      }
+     },
+     {
+      "id": "ADMIN_TOTAL_USD",
+      "name": "admin total",
+      "names": {
+       "en": "admin total"
+      }
+     },
+     {
+      "id": "ADMIN_FEDERAL_USD",
+      "name": "admin federal",
+      "names": {
+       "en": "admin federal"
+      }
+     },
+     {
+      "id": "ADMIN_STATE_USD",
+      "name": "admin state",
+      "names": {
+       "en": "admin state"
+      }
+     },
+     {
+      "id": "MMIS_USD",
+      "name": "mmis",
+      "names": {
+       "en": "mmis"
+      }
+     },
+     {
+      "id": "ELIGIBILITY_SYSTEMS_USD",
+      "name": "eligibility systems",
+      "names": {
+       "en": "eligibility systems"
+      }
+     },
+     {
+      "id": "EHR_INCENTIVE_USD",
+      "name": "ehr incentive",
+      "names": {
+       "en": "ehr incentive"
+      }
+     },
+     {
+      "id": "OTHER_ABOVE50_USD",
+      "name": "other above50",
+      "names": {
+       "en": "other above50"
+      }
+     },
+     {
+      "id": "OTHER_50_USD",
+      "name": "other 50",
+      "names": {
+       "en": "other 50"
+      }
+     },
+     {
+      "id": "COLLECTIONS_USD",
+      "name": "collections",
+      "names": {
+       "en": "collections"
+      }
+     },
+     {
+      "id": "HCBS_LTSS_FFS_USD",
+      "name": "hcbs ltss ffs",
+      "names": {
+       "en": "hcbs ltss ffs"
+      }
+     },
+     {
+      "id": "INSTITUTIONAL_LTSS_FFS_USD",
+      "name": "institutional ltss ffs",
+      "names": {
+       "en": "institutional ltss ffs"
+      }
+     },
+     {
+      "id": "MANAGED_CARE_USD",
+      "name": "managed care",
+      "names": {
+       "en": "managed care"
+      }
+     }
+    ]
+   },
+   {
+    "id": "CL_DECIMALS",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Decimals",
+    "names": {
+     "en": "Decimals"
+    },
+    "codes": [
+     {
+      "id": "0",
+      "name": "0",
+      "names": {
+       "en": "0"
+      }
+     },
+     {
+      "id": "1",
+      "name": "1",
+      "names": {
+       "en": "1"
+      }
+     }
+    ]
+   },
+   {
+    "id": "CL_FY",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Federal fiscal year",
+    "names": {
+     "en": "Federal fiscal year"
+    },
+    "codes": [
+     {
+      "id": "2014",
+      "name": "2014",
+      "names": {
+       "en": "2014"
+      }
+     },
+     {
+      "id": "2015",
+      "name": "2015",
+      "names": {
+       "en": "2015"
+      }
+     },
+     {
+      "id": "2016",
+      "name": "2016",
+      "names": {
+       "en": "2016"
+      }
+     },
+     {
+      "id": "2017",
+      "name": "2017",
+      "names": {
+       "en": "2017"
+      }
+     },
+     {
+      "id": "2018",
+      "name": "2018",
+      "names": {
+       "en": "2018"
+      }
+     },
+     {
+      "id": "2019",
+      "name": "2019",
+      "names": {
+       "en": "2019"
+      }
+     },
+     {
+      "id": "2020",
+      "name": "2020",
+      "names": {
+       "en": "2020"
+      }
+     },
+     {
+      "id": "2021",
+      "name": "2021",
+      "names": {
+       "en": "2021"
+      }
+     },
+     {
+      "id": "2022",
+      "name": "2022",
+      "names": {
+       "en": "2022"
+      }
+     },
+     {
+      "id": "2023",
+      "name": "2023",
+      "names": {
+       "en": "2023"
+      }
+     },
+     {
+      "id": "2024",
+      "name": "2024",
+      "names": {
+       "en": "2024"
+      }
+     }
+    ]
+   },
+   {
+    "id": "CL_JURISDICTION",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Jurisdiction (U.S. state, D.C. or territory; postal code)",
+    "names": {
+     "en": "Jurisdiction (U.S. state, D.C. or territory; postal code)"
+    },
+    "codes": [
+     {
+      "id": "AK",
+      "name": "Alaska",
+      "names": {
+       "en": "Alaska"
+      }
+     },
+     {
+      "id": "AL",
+      "name": "Alabama",
+      "names": {
+       "en": "Alabama"
+      }
+     },
+     {
+      "id": "AR",
+      "name": "Arkansas",
+      "names": {
+       "en": "Arkansas"
+      }
+     },
+     {
+      "id": "AS",
+      "name": "American Samoa",
+      "names": {
+       "en": "American Samoa"
+      }
+     },
+     {
+      "id": "AZ",
+      "name": "Arizona",
+      "names": {
+       "en": "Arizona"
+      }
+     },
+     {
+      "id": "CA",
+      "name": "California",
+      "names": {
+       "en": "California"
+      }
+     },
+     {
+      "id": "CO",
+      "name": "Colorado",
+      "names": {
+       "en": "Colorado"
+      }
+     },
+     {
+      "id": "CT",
+      "name": "Connecticut",
+      "names": {
+       "en": "Connecticut"
+      }
+     },
+     {
+      "id": "DC",
+      "name": "District of Columbia",
+      "names": {
+       "en": "District of Columbia"
+      }
+     },
+     {
+      "id": "DE",
+      "name": "Delaware",
+      "names": {
+       "en": "Delaware"
+      }
+     },
+     {
+      "id": "FL",
+      "name": "Florida",
+      "names": {
+       "en": "Florida"
+      }
+     },
+     {
+      "id": "GA",
+      "name": "Georgia",
+      "names": {
+       "en": "Georgia"
+      }
+     },
+     {
+      "id": "GU",
+      "name": "Guam",
+      "names": {
+       "en": "Guam"
+      }
+     },
+     {
+      "id": "HI",
+      "name": "Hawaii",
+      "names": {
+       "en": "Hawaii"
+      }
+     },
+     {
+      "id": "IA",
+      "name": "Iowa",
+      "names": {
+       "en": "Iowa"
+      }
+     },
+     {
+      "id": "ID",
+      "name": "Idaho",
+      "names": {
+       "en": "Idaho"
+      }
+     },
+     {
+      "id": "IL",
+      "name": "Illinois",
+      "names": {
+       "en": "Illinois"
+      }
+     },
+     {
+      "id": "IN",
+      "name": "Indiana",
+      "names": {
+       "en": "Indiana"
+      }
+     },
+     {
+      "id": "KS",
+      "name": "Kansas",
+      "names": {
+       "en": "Kansas"
+      }
+     },
+     {
+      "id": "KY",
+      "name": "Kentucky",
+      "names": {
+       "en": "Kentucky"
+      }
+     },
+     {
+      "id": "LA",
+      "name": "Louisiana",
+      "names": {
+       "en": "Louisiana"
+      }
+     },
+     {
+      "id": "MA",
+      "name": "Massachusetts",
+      "names": {
+       "en": "Massachusetts"
+      }
+     },
+     {
+      "id": "MD",
+      "name": "Maryland",
+      "names": {
+       "en": "Maryland"
+      }
+     },
+     {
+      "id": "ME",
+      "name": "Maine",
+      "names": {
+       "en": "Maine"
+      }
+     },
+     {
+      "id": "MI",
+      "name": "Michigan",
+      "names": {
+       "en": "Michigan"
+      }
+     },
+     {
+      "id": "MN",
+      "name": "Minnesota",
+      "names": {
+       "en": "Minnesota"
+      }
+     },
+     {
+      "id": "MO",
+      "name": "Missouri",
+      "names": {
+       "en": "Missouri"
+      }
+     },
+     {
+      "id": "MP",
+      "name": "Northern Mariana Islands",
+      "names": {
+       "en": "Northern Mariana Islands"
+      }
+     },
+     {
+      "id": "MS",
+      "name": "Mississippi",
+      "names": {
+       "en": "Mississippi"
+      }
+     },
+     {
+      "id": "MT",
+      "name": "Montana",
+      "names": {
+       "en": "Montana"
+      }
+     },
+     {
+      "id": "NC",
+      "name": "North Carolina",
+      "names": {
+       "en": "North Carolina"
+      }
+     },
+     {
+      "id": "ND",
+      "name": "North Dakota",
+      "names": {
+       "en": "North Dakota"
+      }
+     },
+     {
+      "id": "NE",
+      "name": "Nebraska",
+      "names": {
+       "en": "Nebraska"
+      }
+     },
+     {
+      "id": "NH",
+      "name": "New Hampshire",
+      "names": {
+       "en": "New Hampshire"
+      }
+     },
+     {
+      "id": "NJ",
+      "name": "New Jersey",
+      "names": {
+       "en": "New Jersey"
+      }
+     },
+     {
+      "id": "NM",
+      "name": "New Mexico",
+      "names": {
+       "en": "New Mexico"
+      }
+     },
+     {
+      "id": "NV",
+      "name": "Nevada",
+      "names": {
+       "en": "Nevada"
+      }
+     },
+     {
+      "id": "NY",
+      "name": "New York",
+      "names": {
+       "en": "New York"
+      }
+     },
+     {
+      "id": "OH",
+      "name": "Ohio",
+      "names": {
+       "en": "Ohio"
+      }
+     },
+     {
+      "id": "OK",
+      "name": "Oklahoma",
+      "names": {
+       "en": "Oklahoma"
+      }
+     },
+     {
+      "id": "OR",
+      "name": "Oregon",
+      "names": {
+       "en": "Oregon"
+      }
+     },
+     {
+      "id": "PA",
+      "name": "Pennsylvania",
+      "names": {
+       "en": "Pennsylvania"
+      }
+     },
+     {
+      "id": "PR",
+      "name": "Puerto Rico",
+      "names": {
+       "en": "Puerto Rico"
+      }
+     },
+     {
+      "id": "RI",
+      "name": "Rhode Island",
+      "names": {
+       "en": "Rhode Island"
+      }
+     },
+     {
+      "id": "SC",
+      "name": "South Carolina",
+      "names": {
+       "en": "South Carolina"
+      }
+     },
+     {
+      "id": "SD",
+      "name": "South Dakota",
+      "names": {
+       "en": "South Dakota"
+      }
+     },
+     {
+      "id": "TN",
+      "name": "Tennessee",
+      "names": {
+       "en": "Tennessee"
+      }
+     },
+     {
+      "id": "TX",
+      "name": "Texas",
+      "names": {
+       "en": "Texas"
+      }
+     },
+     {
+      "id": "UT",
+      "name": "Utah",
+      "names": {
+       "en": "Utah"
+      }
+     },
+     {
+      "id": "VA",
+      "name": "Virginia",
+      "names": {
+       "en": "Virginia"
+      }
+     },
+     {
+      "id": "VI",
+      "name": "U.S. Virgin Islands",
+      "names": {
+       "en": "U.S. Virgin Islands"
+      }
+     },
+     {
+      "id": "VT",
+      "name": "Vermont",
+      "names": {
+       "en": "Vermont"
+      }
+     },
+     {
+      "id": "WA",
+      "name": "Washington",
+      "names": {
+       "en": "Washington"
+      }
+     },
+     {
+      "id": "WI",
+      "name": "Wisconsin",
+      "names": {
+       "en": "Wisconsin"
+      }
+     },
+     {
+      "id": "WV",
+      "name": "West Virginia",
+      "names": {
+       "en": "West Virginia"
+      }
+     },
+     {
+      "id": "WY",
+      "name": "Wyoming",
+      "names": {
+       "en": "Wyoming"
+      }
+     }
+    ]
+   },
+   {
+    "id": "CL_P1915C_MEASURE",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "1915(c) participation measure",
+    "names": {
+     "en": "1915(c) participation measure"
+    },
+    "codes": [
+     {
+      "id": "ENROLLED_1915C_N",
+      "name": "People enrolled in 1915(c) waivers",
+      "names": {
+       "en": "People enrolled in 1915(c) waivers"
+      }
+     },
+     {
+      "id": "MEDICAID_CHIP_ENROLLEES_N",
+      "name": "Medicaid and CHIP enrollees",
+      "names": {
+       "en": "Medicaid and CHIP enrollees"
+      }
+     },
+     {
+      "id": "PERCENT",
+      "name": "Percent in 1915(c) waivers",
+      "names": {
+       "en": "Percent in 1915(c) waivers"
+      }
+     }
+    ]
+   },
+   {
+    "id": "CL_STATUS_INDICATOR",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Status indicator",
+    "names": {
+     "en": "Status indicator"
+    },
+    "codes": [
+     {
+      "id": "NAMED_BRAIN_INJURY_WAIVER",
+      "name": "Waiver named for brain injury",
+      "names": {
+       "en": "Waiver named for brain injury"
+      }
+     },
+     {
+      "id": "WAITLIST_OR_ENROLLMENT_CLOSED",
+      "name": "Waitlist or enrollment closed (as stated)",
+      "names": {
+       "en": "Waitlist or enrollment closed (as stated)"
+      }
+     },
+     {
+      "id": "CMS372_REPORTS_ONLINE",
+      "name": "CMS-372(S) reports found online",
+      "names": {
+       "en": "CMS-372(S) reports found online"
+      }
+     },
+     {
+      "id": "SAME_OWNER_PAYS_AND_CHECKS_COUNT_OF_24",
+      "name": "Same owner on the payment side and the checking side",
+      "names": {
+       "en": "Same owner on the payment side and the checking side"
+      }
+     },
+     {
+      "id": "FMS_AND_EVV_SAME_COMPANY",
+      "name": "Same company runs FMS and EVV",
+      "names": {
+       "en": "Same company runs FMS and EVV"
+      }
+     }
+    ]
+   },
+   {
+    "id": "CL_UNIT_MEASURE",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Unit of measure",
+    "names": {
+     "en": "Unit of measure"
+    },
+    "codes": [
+     {
+      "id": "USD",
+      "name": "U.S. dollars",
+      "names": {
+       "en": "U.S. dollars"
+      }
+     },
+     {
+      "id": "PERSONS",
+      "name": "people",
+      "names": {
+       "en": "people"
+      }
+     },
+     {
+      "id": "PERCENT",
+      "name": "percent",
+      "names": {
+       "en": "percent"
+      }
+     },
+     {
+      "id": "FLAG_1_0",
+      "name": "1 = the published table says \"Yes\", 0 = it says \"No\"",
+      "names": {
+       "en": "1 = the published table says \"Yes\", 0 = it says \"No\""
+      }
+     }
+    ]
+   },
+   {
+    "id": "CL_WAIVER_YEAR",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Waiver and waiver year",
+    "names": {
+     "en": "Waiver and waiver year"
+    },
+    "codes": [
+     {
+      "id": "ROW01",
+      "name": "CT.0302 ABI I CY2021 (2021)",
+      "names": {
+       "en": "CT.0302 ABI I CY2021 (2021)"
+      }
+     },
+     {
+      "id": "ROW02",
+      "name": "CT.0302 ABI I WY1 (2022)",
+      "names": {
+       "en": "CT.0302 ABI I WY1 (2022)"
+      }
+     },
+     {
+      "id": "ROW03",
+      "name": "CT.0302 ABI I WY2 (2023)",
+      "names": {
+       "en": "CT.0302 ABI I WY2 (2023)"
+      }
+     },
+     {
+      "id": "ROW04",
+      "name": "CT.0302 ABI I WY3 (2024)",
+      "names": {
+       "en": "CT.0302 ABI I WY3 (2024)"
+      }
+     },
+     {
+      "id": "ROW05",
+      "name": "CT.0302 ABI I WY4 (2025)",
+      "names": {
+       "en": "CT.0302 ABI I WY4 (2025)"
+      }
+     },
+     {
+      "id": "ROW06",
+      "name": "CT.0302 ABI I WY5 (2026)",
+      "names": {
+       "en": "CT.0302 ABI I WY5 (2026)"
+      }
+     },
+     {
+      "id": "ROW07",
+      "name": "CT.0302 ABI I Renewal (2027-2031)",
+      "names": {
+       "en": "CT.0302 ABI I Renewal (2027-2031)"
+      }
+     },
+     {
+      "id": "ROW08",
+      "name": "CT.1085 ABI II WY1 (Dec 2024-Nov 2025)",
+      "names": {
+       "en": "CT.1085 ABI II WY1 (Dec 2024-Nov 2025)"
+      }
+     },
+     {
+      "id": "ROW09",
+      "name": "CT.1085 ABI II WY2 (Dec 2025-Nov 2026)",
+      "names": {
+       "en": "CT.1085 ABI II WY2 (Dec 2025-Nov 2026)"
+      }
+     },
+     {
+      "id": "ROW10",
+      "name": "CT.1085 ABI II WY3 (Dec 2026-Nov 2027)",
+      "names": {
+       "en": "CT.1085 ABI II WY3 (Dec 2026-Nov 2027)"
+      }
+     },
+     {
+      "id": "ROW11",
+      "name": "CT.1085 ABI II WY4 (Dec 2027-Nov 2028)",
+      "names": {
+       "en": "CT.1085 ABI II WY4 (Dec 2027-Nov 2028)"
+      }
+     },
+     {
+      "id": "ROW12",
+      "name": "CT.1085 ABI II WY5 (Dec 2028-Nov 2029)",
+      "names": {
+       "en": "CT.1085 ABI II WY5 (Dec 2028-Nov 2029)"
+      }
+     }
+    ]
+   },
+   {
+    "id": "CL_YEAR",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Year",
+    "names": {
+     "en": "Year"
+    },
+    "codes": [
+     {
+      "id": "2020",
+      "name": "2020",
+      "names": {
+       "en": "2020"
+      }
+     },
+     {
+      "id": "2021",
+      "name": "2021",
+      "names": {
+       "en": "2021"
+      }
+     },
+     {
+      "id": "2022",
+      "name": "2022",
+      "names": {
+       "en": "2022"
+      }
+     }
+    ]
+   }
+  ],
+  "conceptSchemes": [
+   {
+    "id": "CS_ARCHIVE",
+    "agencyID": "DDM_ARCHIVE",
+    "version": "1.0.0",
+    "isExternalReference": false,
+    "isFinal": true,
+    "name": "Concepts of the archive statistical files",
+    "names": {
+     "en": "Concepts of the archive statistical files"
+    },
+    "concepts": [
+     {
+      "id": "CAPACITY_MEASURE",
+      "name": "Capacity measure",
+      "names": {
+       "en": "Capacity measure"
+      }
+     },
+     {
+      "id": "CMS64_MEASURE",
+      "name": "CMS-64 measure",
+      "names": {
+       "en": "CMS-64 measure"
+      }
+     },
+     {
+      "id": "DECIMALS",
+      "name": "Decimals",
+      "names": {
+       "en": "Decimals"
+      }
+     },
+     {
+      "id": "FY",
+      "name": "Federal fiscal year",
+      "names": {
+       "en": "Federal fiscal year"
+      }
+     },
+     {
+      "id": "JURISDICTION",
+      "name": "Jurisdiction (U.S. state, D.C. or territory; postal code)",
+      "names": {
+       "en": "Jurisdiction (U.S. state, D.C. or territory; postal code)"
+      }
+     },
+     {
+      "id": "OBS_NOTE",
+      "name": "Exact published wording or status of the cell",
+      "names": {
+       "en": "Exact published wording or status of the cell"
+      }
+     },
+     {
+      "id": "OBS_VALUE",
+      "name": "Observation value",
+      "names": {
+       "en": "Observation value"
+      }
+     },
+     {
+      "id": "P1915C_MEASURE",
+      "name": "1915(c) participation measure",
+      "names": {
+       "en": "1915(c) participation measure"
+      }
+     },
+     {
+      "id": "STATUS_INDICATOR",
+      "name": "Status indicator",
+      "names": {
+       "en": "Status indicator"
+      }
+     },
+     {
+      "id": "UNIT_MEASURE",
+      "name": "Unit of measure",
+      "names": {
+       "en": "Unit of measure"
+      }
+     },
+     {
+      "id": "WAIVER_YEAR",
+      "name": "Waiver and waiver year",
+      "names": {
+       "en": "Waiver and waiver year"
+      }
+     },
+     {
+      "id": "YEAR",
+      "name": "Year",
+      "names": {
+       "en": "Year"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "meta": {
+  "schema": "https://raw.githubusercontent.com/sdmx-twg/sdmx-json/master/data-message/tools/schemas/2.0.0/sdmx-json-data-schema.json",
+  "id": "FMT4_CTABICAP_20261207",
+  "test": false,
+  "prepared": "2026-12-07T00:00:00-05:00",
+  "contentLanguages": [
+   "en"
+  ],
+  "name": "Connecticut ABI waivers CT.0302 and CT.1085: approved capacity, point-in-time limit and people served (one example of the 56)",
+  "names": {
+   "en": "Connecticut ABI waivers CT.0302 and CT.1085: approved capacity, point-in-time limit and people served (one example of the 56)"
+  },
+  "sender": {
+   "id": "DDM_ARCHIVE",
+   "name": "David D. Medeiros, National Public-Interest Evidence Archive (www.david-medeiros.com)"
+  },
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://www.david-medeiros.com/data/sdmx-2026-12-07/ct-abi-waiver-capacity.json"
+   },
+   {
+    "rel": "source",
+    "href": "https://www.david-medeiros.com/data/jsonstat-2026-12-06/ct-abi-waiver-capacity.json"
+   },
+   {
+    "rel": "license",
+    "href": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ]
+ },
+ "data": {
+  "structures": [
+   {
+    "links": [
+     {
+      "rel": "DataStructure",
+      "urn": "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=DDM_ARCHIVE:DSD_CTABICAP(1.0.0)",
+      "href": "https://www.david-medeiros.com/data/sdmx-2026-12-07/structure.json"
+     },
+     {
+      "rel": "Dataflow",
+      "urn": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=DDM_ARCHIVE:DF_CTABICAP(1.0.0)",
+      "href": "https://www.david-medeiros.com/data/sdmx-2026-12-07/structure.json"
+     }
+    ],
+    "name": "Connecticut ABI waivers CT.0302 and CT.1085: approved capacity, point-in-time limit and people served (one example of the 56)",
+    "names": {
+     "en": "Connecticut ABI waivers CT.0302 and CT.1085: approved capacity, point-in-time limit and people served (one example of the 56)"
+    },
+    "dimensions": {
+     "dataSet": [],
+     "series": [],
+     "observation": [
+      {
+       "id": "WAIVER_YEAR",
+       "name": "Waiver and waiver year",
+       "keyPosition": 0,
+       "roles": [],
+       "values": [
+        {
+         "id": "ROW01",
+         "name": "CT.0302 ABI I CY2021 (2021)"
+        },
+        {
+         "id": "ROW02",
+         "name": "CT.0302 ABI I WY1 (2022)"
+        },
+        {
+         "id": "ROW03",
+         "name": "CT.0302 ABI I WY2 (2023)"
+        },
+        {
+         "id": "ROW04",
+         "name": "CT.0302 ABI I WY3 (2024)"
+        },
+        {
+         "id": "ROW05",
+         "name": "CT.0302 ABI I WY4 (2025)"
+        },
+        {
+         "id": "ROW06",
+         "name": "CT.0302 ABI I WY5 (2026)"
+        },
+        {
+         "id": "ROW07",
+         "name": "CT.0302 ABI I Renewal (2027-2031)"
+        },
+        {
+         "id": "ROW08",
+         "name": "CT.1085 ABI II WY1 (Dec 2024-Nov 2025)"
+        },
+        {
+         "id": "ROW09",
+         "name": "CT.1085 ABI II WY2 (Dec 2025-Nov 2026)"
+        },
+        {
+         "id": "ROW10",
+         "name": "CT.1085 ABI II WY3 (Dec 2026-Nov 2027)"
+        },
+        {
+         "id": "ROW11",
+         "name": "CT.1085 ABI II WY4 (Dec 2027-Nov 2028)"
+        },
+        {
+         "id": "ROW12",
+         "name": "CT.1085 ABI II WY5 (Dec 2028-Nov 2029)"
+        }
+       ]
+      },
+      {
+       "id": "CAPACITY_MEASURE",
+       "name": "Capacity measure",
+       "keyPosition": 1,
+       "roles": [],
+       "values": [
+        {
+         "id": "YEARLY_CAP_UNDUPLICATED",
+         "name": "Yearly cap (unduplicated, approved waiver Factor C)"
+        },
+        {
+         "id": "POINT_IN_TIME_LIMIT",
+         "name": "Point-in-time limit"
+        },
+        {
+         "id": "CMS372_UNDUPLICATED_SERVED",
+         "name": "Unduplicated people served (CMS-372)"
+        }
+       ]
+      }
+     ]
+    },
+    "measures": {
+     "observation": [
+      {
+       "id": "OBS_VALUE",
+       "name": "Observation value"
+      }
+     ]
+    },
+    "attributes": {
+     "dataSet": [],
+     "series": [],
+     "observation": [
+      {
+       "id": "UNIT_MEASURE",
+       "name": "Unit of measure",
+       "values": [
+        {
+         "id": "PERSONS",
+         "name": "people"
+        }
+       ]
+      },
+      {
+       "id": "DECIMALS",
+       "name": "Decimals",
+       "values": [
+        {
+         "id": "0",
+         "name": "0"
+        }
+       ]
+      },
+      {
+       "id": "OBS_NOTE",
+       "name": "Exact published wording or status of the cell",
+       "values": [
+        {
+         "name": "empty in the source",
+         "names": {
+          "en": "empty in the source"
+         }
+        },
+        {
+         "name": "339",
+         "names": {
+          "en": "339"
+         }
+        },
+        {
+         "name": "325",
+         "names": {
+          "en": "325"
+         }
+        },
+        {
+         "name": "311",
+         "names": {
+          "en": "311"
+         }
+        },
+        {
+         "name": "297",
+         "names": {
+          "en": "297"
+         }
+        },
+        {
+         "name": "283",
+         "names": {
+          "en": "283"
+         }
+        },
+        {
+         "name": "228/220/212/204/196",
+         "names": {
+          "en": "228/220/212/204/196"
+         }
+        },
+        {
+         "name": "315",
+         "names": {
+          "en": "315"
+         }
+        },
+        {
+         "name": "349",
+         "names": {
+          "en": "349"
+         }
+        },
+        {
+         "name": "383",
+         "names": {
+          "en": "383"
+         }
+        },
+        {
+         "name": "417",
+         "names": {
+          "en": "417"
+         }
+        },
+        {
+         "name": "451",
+         "names": {
+          "en": "451"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "annotations": [
+     {
+      "id": "SOURCE_JSONSTAT",
+      "title": "https://www.david-medeiros.com/data/jsonstat-2026-12-06/ct-abi-waiver-capacity.json",
+      "type": "SOURCE"
+     },
+     {
+      "id": "SOURCE_FILE",
+      "title": "https://www.david-medeiros.com/datasets/care-vs-capacity-ct-abi-2026-11-25.csv",
+      "type": "SOURCE"
+     },
+     {
+      "id": "NOTE",
+      "title": "A filing is not a finding. A shared owner, a payment, a fee demand or a closure is a documented fact, not proof of wrongdoing.",
+      "type": "NOTE"
+     }
+    ]
+   }
+  ],
+  "dataSets": [
+   {
+    "structure": 0,
+    "action": "Information",
+    "links": [
+     {
+      "rel": "Dataflow",
+      "urn": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=DDM_ARCHIVE:DF_CTABICAP(1.0.0)"
+     }
+    ],
+    "annotations": [],
+    "dimensionGroupAttributes": {},
+    "attributes": [],
+    "observations": {
+     "0:0": [
+      null,
+      0,
+      0,
+      0
+     ],
+     "0:2": [
+      340,
+      0,
+      0,
+      null
+     ],
+     "1:0": [
+      339,
+      0,
+      0,
+      1
+     ],
+     "2:0": [
+      325,
+      0,
+      0,
+      2
+     ],
+     "3:0": [
+      311,
+      0,
+      0,
+      3
+     ],
+     "4:0": [
+      297,
+      0,
+      0,
+      4
+     ],
+     "5:0": [
+      283,
+      0,
+      0,
+      5
+     ],
+     "6:0": [
+      null,
+      0,
+      0,
+      6
+     ],
+     "7:0": [
+      315,
+      0,
+      0,
+      7
+     ],
+     "7:1": [
+      291,
+      0,
+      0,
+      null
+     ],
+     "8:0": [
+      349,
+      0,
+      0,
+      8
+     ],
+     "8:1": [
+      325,
+      0,
+      0,
+      null
+     ],
+     "9:0": [
+      383,
+      0,
+      0,
+      9
+     ],
+     "9:1": [
+      359,
+      0,
+      0,
+      null
+     ],
+     "10:0": [
+      417,
+      0,
+      0,
+      10
+     ],
+     "10:1": [
+      393,
+      0,
+      0,
+      null
+     ],
+     "11:0": [
+      451,
+      0,
+      0,
+      11
+     ],
+     "11:1": [
+      427,
+      0,
+      0,
+      null
+     ]
+    }
+   }
+  ]
+ }
+}

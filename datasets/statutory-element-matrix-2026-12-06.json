@@ -1,0 +1,751 @@
+{
+ "name": "Statutory element matrix (December 6, 2026)",
+ "release": "FORENSIC1",
+ "built": "2026-12-06",
+ "publisher": "David D. Medeiros, National Public-Interest Evidence Archive",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "page": "https://www.david-medeiros.com/statutory-element-matrix/",
+ "notice": "A filing is not a finding. This archive follows how federal Medicaid money for home and community-based care is authorized, checked, paid, claimed from the federal government and audited in all 56 U.S. jurisdictions (50 states, the District of Columbia and 5 territories), the private companies that sit on both sides of that system, and the constitutional and disability rights of every American who depends on it. Connecticut, where the records began, is one documented example; the same federal rules apply in every jurisdiction.",
+ "law_verification": {
+  "built_utc": "2026-12-06T10:48:14Z",
+  "ecfr_issue_dates": {
+   "28": "2026-11-27",
+   "42": "2026-11-30",
+   "48": "2026-11-19"
+  },
+  "method": "each source fetched live by this script; raw bytes saved in work/law and hashed with hashlib.sha256; quote = exact text that starts with the listed words, whitespace normalized"
+ },
+ "hash_manifest": "https://www.david-medeiros.com/datasets/sha256-current-files-2026-12-05.csv",
+ "olmstead_2026_policy_shift_tracker": {
+  "product": "LSB11494",
+  "type": "Legal Sidebar",
+  "title": "Recent Changes to DOJ's Interpretation of Olmstead v. L.C. ex rel. Zimring",
+  "publication_date": "October 26, 2026",
+  "authors": "April J. Anderson; Abigail A. Graber",
+  "url": "https://www.congress.gov/crs-product/LSB11494",
+  "pdf": "https://www.congress.gov/crs_external_products/LSB/PDF/LSB11494/LSB11494.1.pdf",
+  "read_utc": "2026-12-06",
+  "receipt_sha256": "983a735d0e3b75dc367217020da6704264bc4583e4a29398b7f1f0aa96d274a9",
+  "browser_receipt_sha256": "8543fc8f93ad17a9ac2249d01364b9477afdbb72c774ea0cb0ce797dcf2a0594",
+  "quotes": [
+   "On June 18, 2026, the DOJ Office of Legal Counsel (OLC) published an opinion (OLC Opinion) narrowing DOJ's interpretation of Olmstead.",
+   "As a result of DOJ's change in position, the HHS integration regulations have been vacated."
+  ],
+  "ecfr_28": "2026-11-27",
+  "congress_resolutions": [
+   {
+    "id": "H.Res.1469 (119th Congress)",
+    "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1469/text",
+    "title": "Condemning a legal opinion issued by the U.S. Department of Justice on June 18, 2026, regarding the Olmstead v. L.C., the 1999 Supreme Court decision that recognized institutional isolation of people with disabilities as discrimination under the Americans with Disabilities Act.",
+    "introduced": "August 3, 2026",
+    "sponsor": "Rep. Debbie Dingell [D-MI-6] (with Ms. Scanlon)",
+    "status": "Introduced; referred to the House Committee on the Judiciary, and to Energy and Commerce, and Education and Workforce (08/03/2026)",
+    "quote": "Whereas in the ADA, Congress found that the isolation and segregation of individuals with disabilities is a serious and pervasive form of discrimination;"
+   },
+   {
+    "id": "S.Res.790 (119th Congress)",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/790",
+    "title": "A resolution recognizing and honoring the 27th anniversary of the Supreme Court decision in Olmstead v L.C.",
+    "introduced": "June 24, 2026",
+    "sponsor": "Sen. Tammy Duckworth [D-IL]; 22 cosponsors",
+    "status": "Introduced; referred to the Senate Committee on the Judiciary (06/24/2026; text: CR S3216-3217)",
+    "quote": null
+   }
+  ]
+ },
+ "rowCount": 6,
+ "rows": [
+  {
+   "id": "free-choice-of-provider",
+   "category": "Free choice of provider",
+   "rules": [
+    {
+     "citation": "42 U.S.C. 1396a(a)(23)",
+     "status": "VERIFIED",
+     "quote": "(23) provide that (A) any individual eligible for medical assistance (including drugs) may obtain such assistance from any institution, agency, community pharmacy, or person, qualified to perform the service or services required (including an organization which provides such services, or arranges for their availability, on a prepayment basis), who undertakes to provide him such services, and (B) an enrollment of an i ...",
+     "official_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396a.htm",
+     "fetched_from": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396a.htm",
+     "source": "U.S. Code (govinfo.gov, U.S. Government Publishing Office), USCODE-2024",
+     "fetched_utc": "2026-12-06T10:48:42Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "f4c255820fa765cd0d0f0b1f7aeb8466ae379e62ce1a0ea8135caa6e2d3b6126"
+    },
+    {
+     "citation": "42 CFR 431.51(b)(1)",
+     "status": "VERIFIED",
+     "quote": "a beneficiary may obtain Medicaid services from any institution, agency, pharmacy, person, or organization that is- (i) Qualified to furnish the services; and (ii) Willing to furnish them to that particular beneficiary.",
+     "official_url": "https://www.ecfr.gov/on/2026-11-30/title-42/section-431.51",
+     "fetched_from": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-30/title-42.xml?part=431&section=431.51",
+     "source": "eCFR, Title 42, issue date 2026-11-30",
+     "fetched_utc": "2026-12-06T10:48:42Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "0fe112b4a430e45030e748023dc5c56ffb3f4b6f55468dc5206bb436f2fe3313"
+    }
+   ],
+   "records": [
+    {
+     "date": "2015-05-11",
+     "title": "First written warning to the Connecticut Department of Social Services (DSS)",
+     "exact_quote": "CT DSS social workers verbally direct and or lead clients to individual specific agencies.",
+     "quoted_from": "David's report (his account, not a finding)",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/early-warning-record/records/d-2015-05-11-1.html",
+     "sha256": {
+      "path": "early-warning-record/records/d-2015-05-11-1.html",
+      "sha256_manifest": "297b117b698dc894dfb5e9bc64924d5fbe449be5e395a80eede7ac5d75f5cf3d",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "297b117b698dc894dfb5e9bc64924d5fbe449be5e395a80eede7ac5d75f5cf3d",
+      "disk_matches_manifest": true,
+      "note": "same bytes as the manifest"
+     }
+    },
+    {
+     "date": "2015-05-18",
+     "title": "DSS answer (Kathy Bruni, DSS)",
+     "exact_quote": "This is a fundamental right of every waiver participant.",
+     "quoted_from": "Connecticut Department of Social Services, May 18, 2015",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/early-warning-record/records/d-2015-05-11-3.html",
+     "sha256": {
+      "path": "early-warning-record/records/d-2015-05-11-3.html",
+      "sha256_manifest": "e39679d5987d85e01fd4e77b948d334f076b9bcf83d269642fe0a142dcd62d26",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "e39679d5987d85e01fd4e77b948d334f076b9bcf83d269642fe0a142dcd62d26",
+      "disk_matches_manifest": true,
+      "note": "same bytes as the manifest"
+     }
+    }
+   ],
+   "missing": [
+    "CML-0595",
+    "CML-0596"
+   ],
+   "missing_text": "DSS's written outcome of the 2015 and 2018 reviews; where the closing provider's other participants went, and referral data by provider (holders: DSS and the care-management agency).",
+   "nationally": "The same statute and regulation bind every state Medicaid plan; the auditable proof of choice (signed choice forms, referral logs by provider) is a state record in each of the 56 jurisdictions.",
+   "filing_is_not_a_finding": "A filing is not a finding."
+  },
+  {
+   "id": "ada-title-ii-olmstead",
+   "category": "ADA Title II, Section 504 and Olmstead (integration)",
+   "rules": [
+    {
+     "citation": "42 U.S.C. 12132",
+     "status": "VERIFIED",
+     "quote": "no qualified individual with a disability shall, by reason of such disability, be excluded from participation in or be denied the benefits of the services, programs, or activities of a public entity, or be subjected to discrimination by any such entity. (Pub. L. 101-336, title II, §202, July 26, 1990, 104 Stat.",
+     "official_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap126-subchapII-partA-sec12132.htm",
+     "fetched_from": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap126-subchapII-partA-sec12132.htm",
+     "source": "U.S. Code (govinfo.gov, U.S. Government Publishing Office), USCODE-2024",
+     "fetched_utc": "2026-12-06T10:49:11Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "50f32c0fe06eb3f73f66e9c3a24981f71567a95a878c576e0e6d84c48aa5e19f"
+    },
+    {
+     "citation": "29 U.S.C. 794(a)",
+     "status": "VERIFIED",
+     "quote": "No otherwise qualified individual with a disability in the United States, as defined in section 705(20) of this title, shall, solely by reason of her or his disability, be excluded from the participation in, be denied the benefits of, or be subjected to discrimination under any program or activity receiving Federal financial ass ...",
+     "official_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap16-subchapV-sec794.htm",
+     "fetched_from": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap16-subchapV-sec794.htm",
+     "source": "U.S. Code (govinfo.gov, U.S. Government Publishing Office), USCODE-2024",
+     "fetched_utc": "2026-12-06T10:49:46Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "5afb14b27a2650d7a131870af205e413774233bcd4f0a4d3b4f63ba2805e6185"
+    },
+    {
+     "citation": "28 CFR 35.130(d)",
+     "status": "VERIFIED",
+     "quote": "A public entity shall administer services, programs, and activities in the most integrated setting appropriate to the needs of qualified individuals with disabilities.",
+     "official_url": "https://www.ecfr.gov/on/2026-11-27/title-28/section-35.130",
+     "fetched_from": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-27/title-28.xml?part=35&section=35.130",
+     "source": "eCFR, Title 28, issue date 2026-11-27",
+     "fetched_utc": "2026-12-06T10:49:46Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "c5c077181b4ca084aa62b5633261dfb58ee69f4e742a4f68adf700b9f11b0078"
+    },
+    {
+     "citation": "Olmstead v. L.C. ex rel. Zimring, 527 U.S. 581 (1999)",
+     "status": "VERIFIED",
+     "quote": "Unjustified isolation, we hold, is properly regarded as discrimination based on disability. But we recognize, as well, the States' need to maintain a range of facilities for the care and treatment of ...",
+     "official_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep527/usrep527581/usrep527581.pdf",
+     "fetched_from": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep527/usrep527581/usrep527581.pdf",
+     "source": "U.S. Reports, vol. 527 (Library of Congress)",
+     "fetched_utc": "2026-12-06T10:51:40Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "806b87d9e2bb509e95f22e7d0663d5aed52d689a746ee06262894b0737af621e"
+    }
+   ],
+   "records": [
+    {
+     "date": "2026-03-13",
+     "title": "National Olmstead whistleblower report sent to federal offices",
+     "exact_quote": "designed to unnecessarily institutionalize individuals with brain injuries, suppress community integration",
+     "quoted_from": "David's report (his account, not a finding)",
+     "kind": "report (PDF)",
+     "url": "https://www.david-medeiros.com/evidence_documents/2026-olmstead-civil-rights-complaint-report.pdf",
+     "sha256": {
+      "path": "evidence_documents/2026-olmstead-civil-rights-complaint-report.pdf",
+      "sha256_manifest": "7b20c5c84c6e9d9823558433b86e7740de743a5db6ff8501bb7fb443561995cd",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "7b20c5c84c6e9d9823558433b86e7740de743a5db6ff8501bb7fb443561995cd",
+      "disk_matches_manifest": true,
+      "note": "same bytes as the manifest"
+     }
+    },
+    {
+     "date": "2023-11-13",
+     "title": "Records request to DSS on the ABI waiver waitlist (card \"Records requested, produced and still missing\")",
+     "exact_quote": "no counts in the replies",
+     "quoted_from": "Warnings and Answers card (archive summary of the DSS replies)",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/warnings-and-answers/records/",
+     "sha256": {
+      "path": "warnings-and-answers/records/index.html",
+      "sha256_manifest": "964bacef8b270dcbc1b15c87960126b818b54c2a022f1fc229f773b3d2a0972b",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "964bacef8b270dcbc1b15c87960126b818b54c2a022f1fc229f773b3d2a0972b",
+      "disk_matches_manifest": true,
+      "note": "same bytes as the manifest"
+     }
+    }
+   ],
+   "missing": [
+    "CML-0539"
+   ],
+   "missing_text": "Waitlist counts, process and wait times for the brain-injury waivers (DSS); HHS Office for Civil Rights review and closure file for complaint CU-26-656216.",
+   "nationally": "Title II and Section 504 apply to every state and every recipient of federal funds; waitlist and capacity records (CMS-372(S), Appendix B Factor C) exist for each 1915(c) waiver nationwide.",
+   "filing_is_not_a_finding": "A filing is not a finding."
+  },
+  {
+   "id": "ada-effective-communication",
+   "category": "ADA effective communication (28 CFR 35.160)",
+   "rules": [
+    {
+     "citation": "28 CFR 35.160(a)(1)",
+     "status": "VERIFIED",
+     "quote": "A public entity shall take appropriate steps to ensure that communications with applicants, participants, members of the public, and companions with disabilities are as effective as communications with others.",
+     "official_url": "https://www.ecfr.gov/on/2026-11-27/title-28/section-35.160",
+     "fetched_from": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-27/title-28.xml?part=35&section=35.160",
+     "source": "eCFR, Title 28, issue date 2026-11-27",
+     "fetched_utc": "2026-12-06T10:49:46Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "585b074c42fea2e184b309443199f9c4aaf3872d44fac7c0c72c5e48d30c0cbe"
+    },
+    {
+     "citation": "28 CFR 35.160(b)(2)",
+     "status": "VERIFIED",
+     "quote": "In determining what types of auxiliary aids and services are necessary, a public entity shall give primary consideration to the requests of individuals with disabilities.",
+     "official_url": "https://www.ecfr.gov/on/2026-11-27/title-28/section-35.160",
+     "fetched_from": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-27/title-28.xml?part=35&section=35.160",
+     "source": "eCFR, Title 28, issue date 2026-11-27",
+     "fetched_utc": "2026-12-06T10:49:46Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "585b074c42fea2e184b309443199f9c4aaf3872d44fac7c0c72c5e48d30c0cbe"
+    }
+   ],
+   "records": [
+    {
+     "date": "2026-04-27",
+     "title": "HHS Office for Civil Rights acknowledgment after David answered its CMS communication questions",
+     "exact_quote": "the information that we needed to proceed with the remanded investigation.",
+     "quoted_from": "HHS Office for Civil Rights investigator, April 27, 2026 (as quoted on the record page)",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/early-warning-record/records/d-2026-04-24-ocr-response.html",
+     "sha256": {
+      "path": "early-warning-record/records/d-2026-04-24-ocr-response.html",
+      "sha256_manifest": "c6917c1567e7c33b4426f20819d7539b2f3f983cb57bddaa33be6801a545fd95",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "2bb8bd77789c6d617831f1d1dd848694917f60b13a56b44dd2b9e6ad773d85fa",
+      "disk_matches_manifest": false,
+      "note": "the page gained dated additions after the manifest was written (append-only); the manifest hash is of the Dec 5, 2026 bytes"
+     }
+    }
+   ],
+   "missing": [
+    "CML-0539",
+    "CML-0555"
+   ],
+   "missing_text": "OCR's written disposition for transactions 25-614156 and 26-669246 and any implementation record; CMS's complete search and appeal files for request 110620247022.",
+   "nationally": "Every state agency and federal-funds recipient must give primary consideration to the person's requested auxiliary aid; the archive's request rule asks every office in all 56 jurisdictions for written, email-only communication.",
+   "filing_is_not_a_finding": "A filing is not a finding."
+  },
+  {
+   "id": "fair-hearing",
+   "category": "Fair hearing and notice (42 CFR 431.210, 431.230)",
+   "rules": [
+    {
+     "citation": "42 CFR 431.210",
+     "status": "VERIFIED",
+     "quote": "A notice required under § 431.206 (c)(2), (c)(3), or (c)(4) of this subpart must contain- (a) A statement of what action the agency, skilled nursing facility, or nursing facility intends to take and the effective date of such action; (b) A clear statement of the specific reasons supporting the intended action; (c) The specific regulations that support, or the change in Federal or State law that requires, the action; (d) An explanation of- (1) The individual's right to request a local evidentiary hearing if one is available, or a State agency hearing;",
+     "official_url": "https://www.ecfr.gov/on/2026-11-30/title-42/section-431.210",
+     "fetched_from": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-30/title-42.xml?part=431&section=431.210",
+     "source": "eCFR, Title 42, issue date 2026-11-30",
+     "fetched_utc": "2026-12-06T10:49:51Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "8bc59aa2d06efed8cc580ed1d8f7b09e8149e30cfab51db3053c88f30fce9a70"
+    },
+    {
+     "citation": "42 CFR 431.230(a)",
+     "status": "VERIFIED",
+     "quote": "If the agency sends the 10-day or 5-day notice as required under § 431.211 or § 431.214 of this subpart, and the beneficiary requests a hearing before the date of action, the agency may not terminate or reduce services until a decision is rendered after the hearing unless- (1) It is determined at the hearing that the sole issue ...",
+     "official_url": "https://www.ecfr.gov/on/2026-11-30/title-42/section-431.230",
+     "fetched_from": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-30/title-42.xml?part=431&section=431.230",
+     "source": "eCFR, Title 42, issue date 2026-11-30",
+     "fetched_utc": "2026-12-06T10:49:51Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "5090524a94924aa0a8c4e501cfb393c507d6b6f40fe0b43566df6cbc2d65a8b9"
+    }
+   ],
+   "scope_note": "42 CFR Part 431, Subpart E governs hearings for Medicaid applicants and beneficiaries. A provider's own appeal route is set by state law and the provider agreement. This row records what the rule says and what the records show; it does not say which route applied.",
+   "records": [
+    {
+     "date": "2019-10-10",
+     "title": "DSS letter suspending ABI Resources from new ABI waiver / MFP clients",
+     "exact_quote": "Suspension from ABI Waiver Program/MFP Provider Registry for New Clients",
+     "quoted_from": "Connecticut Department of Social Services, October 10, 2019 (subject line)",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/early-warning-record/records/d-2019-10-10-1.html",
+     "sha256": {
+      "path": "early-warning-record/records/d-2019-10-10-1.html",
+      "sha256_manifest": "393cda521d019ea73fdbc992d0e426109a5543a1774117d60e2fb7a1a48259ca",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "e4c5ae7aec25d879c4e288ba2562cbf24e281d43f0d0a8a558c7cfe7aeb11929",
+      "disk_matches_manifest": false,
+      "note": "the page gained dated additions after the manifest was written (append-only); the manifest hash is of the Dec 5, 2026 bytes"
+     }
+    },
+    {
+     "date": "2019-10-31",
+     "title": "DSS letter standing by its October 10 letter",
+     "exact_quote": "the Department stands by its decision that you violated your provider agreement",
+     "quoted_from": "Connecticut Department of Social Services, October 31, 2019",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/early-warning-record/records/d-2019-10-10-3.html",
+     "sha256": {
+      "path": "early-warning-record/records/d-2019-10-10-3.html",
+      "sha256_manifest": "288a1aea5ea4f2c34224bbaebbf6ebf8a99727bf9c14ae5b7512ca67179415df",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "3ec3b7f1744634d932dfe3812b070735fea27253caa70480f81d243ebafe4093",
+      "disk_matches_manifest": false,
+      "note": "the page gained dated additions after the manifest was written (append-only); the manifest hash is of the Dec 5, 2026 bytes"
+     }
+    }
+   ],
+   "counted": {
+    "privacy_cleaned_copy_of_oct_10_2019_letter": {
+     "word_appeal": 0,
+     "word_hearing": 0,
+     "method": "case-insensitive count over the published privacy-cleaned copy, by script, Dec 6, 2026"
+    }
+   },
+   "missing": [
+    "CML-0546",
+    "CML-0597"
+   ],
+   "missing_text": "Any DSS notice of appeal or hearing rights for the October 10, 2019 action, and the DSS review and decision on whether and when the restriction ended (holder: DSS; the archive lists no request ID for these items yet).",
+   "nationally": "The notice-and-hearing rule is the same in every state Medicaid program; each state's hearing office holds its own decision file.",
+   "filing_is_not_a_finding": "A filing is not a finding."
+  },
+  {
+   "id": "enrollment-due-process-retaliation-chronology",
+   "category": "Enrollment, due process and retaliation chronology (May 11, 2015 - Nov 10, 2026)",
+   "rules": [
+    {
+     "citation": "42 CFR 455.410(b)",
+     "status": "VERIFIED",
+     "quote": "The State Medicaid agency must require all ordering or referring physicians or other professionals providing services under the State plan or under a waiver of the plan to be enrolled as participating providers.",
+     "official_url": "https://www.ecfr.gov/on/2026-11-30/title-42/section-455.410",
+     "fetched_from": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-30/title-42.xml?part=455&section=455.410",
+     "source": "eCFR, Title 42, issue date 2026-11-30",
+     "fetched_utc": "2026-12-06T10:49:52Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "bb725b950040065bfa7803954bb57a541398bddf69c1b4e4cae483c86c1ecae0"
+    },
+    {
+     "citation": "31 U.S.C. 3730(h)(1)",
+     "status": "VERIFIED",
+     "quote": "Any employee, contractor, or agent shall be entitled to all relief necessary to make that employee, contractor, or agent whole, if that employee, contractor, or agent is discharged, demoted, suspended, threatened, harassed, or in any other manner discriminated against in the terms and conditions of employment because of lawful acts done by the employee, contractor, agent or associated others in furtherance of an acti ...",
+     "official_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleIII-chap37-subchapIII-sec3730.htm",
+     "fetched_from": "https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleIII-chap37-subchapIII-sec3730.htm",
+     "source": "U.S. Code (govinfo.gov, U.S. Government Publishing Office), USCODE-2024",
+     "fetched_utc": "2026-12-06T10:51:39Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "221b19cd7000c8da4a6f9deecb65c28ac83a7f7c99951b2397e25040fb429989"
+    }
+   ],
+   "records": [
+    {
+     "date": "2015-05-11",
+     "title": "First written warning to DSS",
+     "exact_quote": "We are requesting that CT DSS modify or create a concrete system that ensures and proves that this verbal leading and direction is not happening.",
+     "quoted_from": "David's report (his account, not a finding)",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/early-warning-record/records/d-2015-05-11-1.html",
+     "sha256": {
+      "path": "early-warning-record/records/d-2015-05-11-1.html",
+      "sha256_manifest": "297b117b698dc894dfb5e9bc64924d5fbe449be5e395a80eede7ac5d75f5cf3d",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "297b117b698dc894dfb5e9bc64924d5fbe449be5e395a80eede7ac5d75f5cf3d",
+      "disk_matches_manifest": true,
+      "note": "same bytes as the manifest"
+     }
+    },
+    {
+     "date": "2015-05-18",
+     "title": "DSS answer",
+     "exact_quote": "The department has no vested interest in which provider is selected.",
+     "quoted_from": "DSS, May 18, 2015",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/early-warning-record/records/d-2015-05-11-3.html",
+     "sha256": {
+      "path": "early-warning-record/records/d-2015-05-11-3.html",
+      "sha256_manifest": "e39679d5987d85e01fd4e77b948d334f076b9bcf83d269642fe0a142dcd62d26",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "e39679d5987d85e01fd4e77b948d334f076b9bcf83d269642fe0a142dcd62d26",
+      "disk_matches_manifest": true,
+      "note": "same bytes as the manifest"
+     }
+    },
+    {
+     "date": "2019-10-10",
+     "title": "DSS new-client suspension letter",
+     "exact_quote": "Suspension from ABI Waiver Program/MFP Provider Registry for New Clients",
+     "quoted_from": "DSS, Oct 10, 2019 (subject line)",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/early-warning-record/records/d-2019-10-10-1.html",
+     "sha256": {
+      "path": "early-warning-record/records/d-2019-10-10-1.html",
+      "sha256_manifest": "393cda521d019ea73fdbc992d0e426109a5543a1774117d60e2fb7a1a48259ca",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "e4c5ae7aec25d879c4e288ba2562cbf24e281d43f0d0a8a558c7cfe7aeb11929",
+      "disk_matches_manifest": false,
+      "note": "the page gained dated additions after the manifest was written (append-only); the manifest hash is of the Dec 5, 2026 bytes"
+     }
+    },
+    {
+     "date": "2020-03-09",
+     "title": "Connecticut Medicaid re-enrollment approval (a separate step from the 2019 restriction)",
+     "exact_quote": "your application for re-enrollment in the Connecticut Medical Assistance Program has been approved",
+     "quoted_from": "Connecticut Medical Assistance Program, Provider Assistance Center, March 9, 2020",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/warnings-and-answers/medicaid-reenrollment-approval-2020-03-09/",
+     "sha256": {
+      "path": "warnings-and-answers/medicaid-reenrollment-approval-2020-03-09/index.html",
+      "sha256_manifest": "167fd0e6bab4ac677886fe9ba5187f4dc9892e290d4bbf06afdca7df4c99a6bc",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "167fd0e6bab4ac677886fe9ba5187f4dc9892e290d4bbf06afdca7df4c99a6bc",
+      "disk_matches_manifest": true,
+      "note": "same bytes as the manifest"
+     }
+    },
+    {
+     "date": "2023-09-28",
+     "title": "DSS email asking David to consolidate his messages",
+     "exact_quote": "weekly or biweekly frequency",
+     "quoted_from": "DSS, September 28, 2023 (as quoted on the record page)",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/early-warning-record/records/d-2023-09-25-dss-forward.html",
+     "sha256": {
+      "path": "early-warning-record/records/d-2023-09-25-dss-forward.html",
+      "sha256_manifest": "7fe88c3da4b6752faf6920eb54ab9610018b0488f158d65a0ed9137a30d50d1c",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "e9c86d2613b5578f90f9f9d08aed9c4ff983cd6b195f33bafd3ca7507c1d51b0",
+      "disk_matches_manifest": false,
+      "note": "the page gained dated additions after the manifest was written (append-only); the manifest hash is of the Dec 5, 2026 bytes"
+     }
+    },
+    {
+     "date": "2026-03-12",
+     "title": "GT Independence credentialing approval (ABI waiver)",
+     "exact_quote": "you have been approved for credentialing to serve participants through the following program(s) and service(s) through the Connecticut Department of Social Services",
+     "quoted_from": "GT Independence Provider Credentialing Letter, March 12, 2026",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/early-warning-record/records/d-2026-03-12-approvals.html",
+     "sha256": {
+      "path": "early-warning-record/records/d-2026-03-12-approvals.html",
+      "sha256_manifest": "0c527d4b34f3762916c524580c77b87fe4de9d170779d2ea0b8a84adbb4f49f0",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "0c527d4b34f3762916c524580c77b87fe4de9d170779d2ea0b8a84adbb4f49f0",
+      "disk_matches_manifest": true,
+      "note": "same bytes as the manifest"
+     }
+    },
+    {
+     "date": "2026-03-25",
+     "title": "Connecticut Medical Assistance Program (Gainwell Technologies) re-enrollment approval",
+     "exact_quote": "the effective date of your Provider Enrollment Agreement is 03/25/2026",
+     "quoted_from": "Connecticut Medical Assistance Program, Provider Assistance Center, March 25, 2026",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/early-warning-record/records/d-2026-03-12-approvals.html",
+     "sha256": {
+      "path": "early-warning-record/records/d-2026-03-12-approvals.html",
+      "sha256_manifest": "0c527d4b34f3762916c524580c77b87fe4de9d170779d2ea0b8a84adbb4f49f0",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "0c527d4b34f3762916c524580c77b87fe4de9d170779d2ea0b8a84adbb4f49f0",
+      "disk_matches_manifest": true,
+      "note": "same bytes as the manifest"
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "title": "DSS records reply: provider directory lists ABI Resources as ACTIVE",
+     "exact_quote": "Enrollment ACTIVE; Effective Date Mar 25, 2026; Expires Mar 25, 2028",
+     "quoted_from": "GT Independence provider directory, as attached by DSS on November 10, 2026",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/warnings-and-answers/dss-directory-2026/",
+     "sha256": {
+      "path": "warnings-and-answers/dss-directory-2026/index.html",
+      "sha256_manifest": "22a95c50bf84cfa9851712fdfb5a4e01c28b717f1145b1541baac9bec31a879d",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "22a95c50bf84cfa9851712fdfb5a4e01c28b717f1145b1541baac9bec31a879d",
+      "disk_matches_manifest": true,
+      "note": "same bytes as the manifest"
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "title": "GT Independence reply: it does not hold Gainwell's enrollment decision",
+     "exact_quote": "does not have a Gainwell enrollment or re-enrollment approval letter for ABI Resources LLC",
+     "quoted_from": "GT Independence, November 10, 2026 (as quoted on the company page)",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/businesses/gt-independence/",
+     "sha256": {
+      "path": "businesses/gt-independence/index.html",
+      "sha256_manifest": "128be8fd0dbe6e1e704f48fd073b684854ebcccd3946ecf206c5df8064887ba9",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "bcdf0a1b19fc115ec3dbdd6ff2a98d44f994c162878ba56c5c3d35b28fcea6f2",
+      "disk_matches_manifest": false,
+      "note": "the page gained dated additions after the manifest was written (append-only); the manifest hash is of the Dec 5, 2026 bytes"
+     }
+    }
+   ],
+   "original_file_hashes_published_on_site": {
+    "page": "https://www.david-medeiros.com/businesses/gt-independence/#gtzix1-20261205",
+    "note": "SHA-256 of the private originals, computed from the saved files on Dec 5, 2026 and printed on the page (not recomputed here; the originals are not public)",
+    "GT Independence Provider Credentialing Letter, March 12, 2026 (PDF)": "5bd49c8505cdceda9fc2cadce62434731af992ead086671a999af810e40cfd68",
+    "DocuSign certificate of completion for that letter (PDF)": "92091a321e0e0fd612520077513194f94cc588a15ea84927d4e25509ed578e34",
+    "February 24, 2026 email exchange with GT Provider Credentialing (PDF)": "2e1a5337f79a6505bc094b95b6684cee3e8c9fb40f64b4f310a087d322e85ffd"
+   },
+   "missing": [
+    "CML-0599"
+   ],
+   "missing_text": "Gainwell's own enrollment-decision file for ATN 444278 (application record, decision notice, any record of sending it to GT Independence or DSS).",
+   "nationally": "Every state Medicaid agency must screen and enroll its providers under 42 CFR Part 455, Subpart E; in 27 jurisdictions on the closed-loop map the claims system or fiscal agent is Gainwell Technologies.",
+   "filing_is_not_a_finding": "A filing is not a finding."
+  },
+  {
+   "id": "program-integrity-dual-role-contractors",
+   "category": "Program integrity and dual-role contractors",
+   "rules": [
+    {
+     "citation": "31 U.S.C. 3729(a)(1)",
+     "status": "VERIFIED",
+     "quote": "any person who- (A) knowingly presents, or causes to be presented, a false or fraudulent claim for payment or approval; (B) knowingly makes, uses, or causes to be made or used, a false record or statement material to a false or fraudulent claim;",
+     "official_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleIII-chap37-subchapIII-sec3729.htm",
+     "fetched_from": "https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleIII-chap37-subchapIII-sec3729.htm",
+     "source": "U.S. Code (govinfo.gov, U.S. Government Publishing Office), USCODE-2024",
+     "fetched_utc": "2026-12-06T10:50:31Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "ba2ebcc7edc7b199dd63d172c6e9a689fca04b90e29d11ad3219f29021893acf"
+    },
+    {
+     "citation": "31 U.S.C. 3730(h)(1)",
+     "status": "VERIFIED",
+     "quote": "Any employee, contractor, or agent shall be entitled to all relief necessary to make that employee, contractor, or agent whole, if that employee, contractor, or agent is discharged, demoted, suspended, threatened, harassed, or in any other manner discriminated against in the terms and conditions of employment because of lawful acts done by the employee, contractor, agent or associated others in furtherance of an acti ...",
+     "official_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleIII-chap37-subchapIII-sec3730.htm",
+     "fetched_from": "https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleIII-chap37-subchapIII-sec3730.htm",
+     "source": "U.S. Code (govinfo.gov, U.S. Government Publishing Office), USCODE-2024",
+     "fetched_utc": "2026-12-06T10:51:39Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "221b19cd7000c8da4a6f9deecb65c28ac83a7f7c99951b2397e25040fb429989"
+    },
+    {
+     "citation": "42 CFR 455.1",
+     "status": "VERIFIED",
+     "quote": "This part sets forth requirements for a State fraud detection and investigation program, and for disclosure of information on ownership and control. (a) Under the authority of sections 1902(a)(4), 1903(i)(2), and 1909 of the Social Security Act, Subpart A provides State plan requirements for the ide ...",
+     "official_url": "https://www.ecfr.gov/on/2026-11-30/title-42/section-455.1",
+     "fetched_from": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-30/title-42.xml?part=455&section=455.1",
+     "source": "eCFR, Title 42, issue date 2026-11-30",
+     "fetched_utc": "2026-12-06T10:49:56Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "2244d980aeeff3b36a60b79caa4df6069c538cb89008428537ab28778a52d600"
+    },
+    {
+     "citation": "48 CFR 9.505 (FAR 9.505)",
+     "status": "VERIFIED",
+     "quote": "Each individual contracting situation should be examined on the basis of its particular facts and the nature of the proposed contract. The exercise of common sense, good judgment, and sound discretion is required in both the decision on whether a significant potential conflict exists and, if it does, the development of an approp ...",
+     "official_url": "https://www.ecfr.gov/on/2026-11-19/title-48/section-9.505",
+     "fetched_from": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-19/title-48.xml?part=9&section=9.505",
+     "source": "eCFR, Title 48, issue date 2026-11-19",
+     "fetched_utc": "2026-12-06T10:51:39Z",
+     "http_status": 200,
+     "sha256_of_fetched_source": "a73ea49c7f4f2855b99dbc1ea76a34bf96a36a6d9c198bd8b4ac6c56c3d12342"
+    }
+   ],
+   "records": [
+    {
+     "date": "2026-11-10",
+     "title": "CMS Northeast program-integrity contractor (SafeGuard Services, NE UPIC) reply",
+     "exact_quote": "Our review of your previous complaint was completed, and the matter was closed in May 2026",
+     "quoted_from": "SafeGuard Services LLC (NE UPIC for CMS), November 10, 2026",
+     "kind": "record",
+     "url": "https://www.david-medeiros.com/early-warning-record/records/d-2026-11-09-10-ne-upic-replies.html",
+     "sha256": {
+      "path": "early-warning-record/records/d-2026-11-09-10-ne-upic-replies.html",
+      "sha256_manifest": "7e6dc1d6a34981b329ad23ecb8d0ee5628f4b3018c9fcf0de9b2facd33a14b15",
+      "manifest": "/datasets/sha256-current-files-2026-12-05.csv",
+      "sha256_disk_2026_12_06": "53ddc82cbcf6fa64cc60601c22ab0df0c86c0d6800ddfe4fe854b349e6ca593d",
+      "disk_matches_manifest": false,
+      "note": "the page gained dated additions after the manifest was written (append-only); the manifest hash is of the Dec 5, 2026 bytes"
+     }
+    }
+   ],
+   "closed_loop": {
+    "jurisdictions_claims_system_owner_veritas": [
+     "AL",
+     "AR",
+     "CA",
+     "CO",
+     "CT",
+     "DC",
+     "DE",
+     "FL",
+     "GA",
+     "ID",
+     "IN",
+     "KS",
+     "KY",
+     "LA",
+     "ME",
+     "MS",
+     "NJ",
+     "NV",
+     "OH",
+     "OK",
+     "OR",
+     "PA",
+     "RI",
+     "TN",
+     "VT",
+     "WI",
+     "WV"
+    ],
+    "jurisdictions_upic_owner_veritas_peraton": [
+     "AL",
+     "CT",
+     "DC",
+     "DE",
+     "FL",
+     "GA",
+     "MA",
+     "MD",
+     "ME",
+     "NC",
+     "NH",
+     "NJ",
+     "NY",
+     "PA",
+     "RI",
+     "SC",
+     "TN",
+     "VA",
+     "VT",
+     "WV"
+    ],
+    "both_sides_same_owner": [
+     "AL",
+     "CT",
+     "DC",
+     "DE",
+     "FL",
+     "GA",
+     "ME",
+     "NJ",
+     "PA",
+     "RI",
+     "TN",
+     "VT",
+     "WV"
+    ],
+    "jurisdiction_pages": [
+     {
+      "code": "AL",
+      "url": "https://www.david-medeiros.com/jurisdictions/alabama/"
+     },
+     {
+      "code": "CT",
+      "url": "https://www.david-medeiros.com/jurisdictions/connecticut/"
+     },
+     {
+      "code": "DC",
+      "url": "https://www.david-medeiros.com/jurisdictions/district-of-columbia/"
+     },
+     {
+      "code": "DE",
+      "url": "https://www.david-medeiros.com/jurisdictions/delaware/"
+     },
+     {
+      "code": "FL",
+      "url": "https://www.david-medeiros.com/jurisdictions/florida/"
+     },
+     {
+      "code": "GA",
+      "url": "https://www.david-medeiros.com/jurisdictions/georgia/"
+     },
+     {
+      "code": "ME",
+      "url": "https://www.david-medeiros.com/jurisdictions/maine/"
+     },
+     {
+      "code": "NJ",
+      "url": "https://www.david-medeiros.com/jurisdictions/new-jersey/"
+     },
+     {
+      "code": "PA",
+      "url": "https://www.david-medeiros.com/jurisdictions/pennsylvania/"
+     },
+     {
+      "code": "RI",
+      "url": "https://www.david-medeiros.com/jurisdictions/rhode-island/"
+     },
+     {
+      "code": "TN",
+      "url": "https://www.david-medeiros.com/jurisdictions/tennessee/"
+     },
+     {
+      "code": "VT",
+      "url": "https://www.david-medeiros.com/jurisdictions/vermont/"
+     },
+     {
+      "code": "WV",
+      "url": "https://www.david-medeiros.com/jurisdictions/west-virginia/"
+     }
+    ],
+    "company_pages": [
+     "https://www.david-medeiros.com/businesses/gainwell-technologies/",
+     "https://www.david-medeiros.com/businesses/peraton/",
+     "https://www.david-medeiros.com/businesses/veritas-capital/",
+     "https://www.david-medeiros.com/businesses/conduent/",
+     "https://www.david-medeiros.com/businesses/cotiviti/",
+     "https://www.david-medeiros.com/businesses/acentra-health/",
+     "https://www.david-medeiros.com/businesses/sandata/",
+     "https://www.david-medeiros.com/businesses/hhaexchange/",
+     "https://www.david-medeiros.com/businesses/gt-independence/"
+    ],
+    "source": "https://www.david-medeiros.com/datasets/closed-loop-map-2026-11-23.json",
+    "reading": "A shared owner is not proof of wrongdoing; FAR 9.505 asks the contracting officer to examine each situation."
+   },
+   "missing": [
+    "CML-0427",
+    "CML-0428",
+    "CML-0507",
+    "CML-0509",
+    "CML-0511",
+    "CML-0548",
+    "CML-0550",
+    "CML-0594"
+   ],
+   "missing_text": "CMS contracting-officer conflict determinations after the 2020-2021 ownership changes; the NE UPIC case file and closure decision for David's reports.",
+   "nationally": "The same owner group appears on the claims side and the federal fraud-check side in 13 jurisdictions on the closed-loop map.",
+   "filing_is_not_a_finding": "A filing is not a finding."
+  }
+ ]
+}

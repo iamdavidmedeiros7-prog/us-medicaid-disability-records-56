@@ -1,0 +1,8 @@
+{
+ "serverMode": "chunked",
+ "requestChunkSize": 4096,
+ "databaseLengthBytes": 7114752,
+ "serverChunkSize": 524288,
+ "urlPrefix": "archive-2026.sqlite.",
+ "suffixLength": 3
+}
