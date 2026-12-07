@@ -1,0 +1,568 @@
+{
+ "name": "Conflict and remedy status (December 7, 2026)",
+ "release": "REMEDY1",
+ "built": "2026-12-07",
+ "page": "https://www.david-medeiros.com/statutory-remedy-blueprint/",
+ "publisher": "David D. Medeiros, National Public-Interest Evidence Archive",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "notice": "A filing is not a finding. \"After\" means order in time, not proven cause. These are policy proposals under existing rules, not legal advice and not accusations.",
+ "scope": "This archive follows how federal Medicaid money for people with disabilities is paid, checked and reported in all 56 U.S. jurisdictions (50 states, the District of Columbia and 5 territories); Connecticut, where it began, is one example.",
+ "as_of": "2026-12-07",
+ "records": [
+  {
+   "id": "TL-67745da40129",
+   "sent_utc": "2026-11-23T12:04Z",
+   "sent_text": "November 23, 2026, 12:04 UTC",
+   "custodian": "CMS Freedom of Information Group (FOIA_Request@cms.hhs.gov)",
+   "asked": "FOIA request CMS-NOV23-CMS_FIG_AND_ACQUISITION: CMS case-file provenance and the SafeGuard Services UPIC acquisition records, including parent and ownership-change disclosures, conflict-of-interest analyses, mitigation or monitoring plans, any FAR 9.503 waiver, and corrective or re-evaluation records after GAO decision B-415062.",
+   "clock_date": "2026-12-22",
+   "clock_text": "December 22, 2026",
+   "clock_basis": "5 U.S.C. 552(a)(6)(A)(i): 20 working days (Saturdays, Sundays and legal public holidays excluded) after receipt. Counted by this archive from the send date, on the assumption that the CMS FOIA office received the e-mail the same day; Thanksgiving (November 26, 2026) is excluded. The clock legally runs from the date the appropriate agency component receives the request, and the agency may extend it by up to 10 working days by written notice in unusual circumstances (5 U.S.C. 552(a)(6)(B)(i)).",
+   "status": "not yet produced; clock running",
+   "ledger_rows": [
+    "CML-0507",
+    "CML-0508",
+    "CML-0509"
+   ],
+   "related": "Clarification sent December 3, 2026, 12:47 UTC (TL-4b30d3a4c4ad); it says it is not a new request.",
+   "timeline_row": "TL-67745da40129",
+   "ledger_urls": [
+    "https://www.david-medeiros.com/custodian-missing-records-ledger/#cml-0507",
+    "https://www.david-medeiros.com/custodian-missing-records-ledger/#cml-0508",
+    "https://www.david-medeiros.com/custodian-missing-records-ledger/#cml-0509"
+   ]
+  },
+  {
+   "id": "TL-4e5eeb44b316",
+   "sent_utc": "2026-11-25T11:30Z",
+   "sent_text": "November 25, 2026, 11:30 UTC",
+   "custodian": "CMS FOIA Service Center (FOIA_Request@cms.hhs.gov)",
+   "asked": "FOIA request for existing ethics records (January 20, 2025 to date) of 38 named CMS officials: 18 U.S.C. 208 waivers, 5 CFR 2635.502 authorizations, ethics-pledge waivers, recusals and screening arrangements (including any naming Gainwell or Veritas), appointment resumes and SF-50s; fee waiver asked; no accusation.",
+   "clock_date": "2026-12-24",
+   "clock_text": "December 24, 2026",
+   "clock_basis": "5 U.S.C. 552(a)(6)(A)(i): 20 working days (Saturdays, Sundays and legal public holidays excluded) after receipt. Counted by this archive from the send date, on the assumption that the CMS FOIA office received the e-mail the same day; Thanksgiving (November 26, 2026) is excluded. The clock legally runs from the date the appropriate agency component receives the request, and the agency may extend it by up to 10 working days by written notice in unusual circumstances (5 U.S.C. 552(a)(6)(B)(i)).",
+   "status": "not yet produced; clock running",
+   "ledger_rows": [
+    "CML-0554"
+   ],
+   "related": "",
+   "timeline_row": "TL-4e5eeb44b316",
+   "ledger_urls": [
+    "https://www.david-medeiros.com/custodian-missing-records-ledger/#cml-0554"
+   ]
+  },
+  {
+   "id": "TL-0cf0d77b85e0",
+   "sent_utc": "2026-11-25T13:51Z",
+   "sent_text": "November 25, 2026, 13:51 UTC",
+   "custodian": "CMS FOIA Office (FOIA_Request@cms.hhs.gov)",
+   "asked": "Supplement to the November 23, 2026 request: conflict-of-interest records for other CMS program-integrity contracts held by Veritas-owned companies (RAC Region 4 HHSM500201600083C after Gainwell bought HMS on April 1, 2021; Cotiviti GOV Services RAC awards 75FCMC25CJ006/007/008; Fraud Prevention System 2 HHSM500201600023C moved to Peraton, P00013, and 75FCMC22F0065) and any CMS Conflicts of Interest Review Board records.",
+   "clock_date": "2026-12-24",
+   "clock_text": "December 24, 2026",
+   "clock_basis": "5 U.S.C. 552(a)(6)(A)(i): 20 working days (Saturdays, Sundays and legal public holidays excluded) after receipt. Counted by this archive from the send date, on the assumption that the CMS FOIA office received the e-mail the same day; Thanksgiving (November 26, 2026) is excluded. The clock legally runs from the date the appropriate agency component receives the request, and the agency may extend it by up to 10 working days by written notice in unusual circumstances (5 U.S.C. 552(a)(6)(B)(i)).",
+   "status": "not yet produced; clock running",
+   "ledger_rows": [
+    "CML-0507",
+    "CML-0510"
+   ],
+   "related": "Dated note: the December 1, 2026 table on /dates-that-matter/ lists this supplement under December 22, 2026; counted again on December 7, 2026 with Thanksgiving excluded, 20 working days after November 25 is December 24, 2026.",
+   "timeline_row": "TL-0cf0d77b85e0",
+   "ledger_urls": [
+    "https://www.david-medeiros.com/custodian-missing-records-ledger/#cml-0507",
+    "https://www.david-medeiros.com/custodian-missing-records-ledger/#cml-0510"
+   ]
+  },
+  {
+   "id": "TL-5e7e8a47b8da",
+   "sent_utc": "2026-11-25T11:31Z",
+   "sent_text": "November 25, 2026, 11:31 UTC",
+   "custodian": "HHS Office of the General Counsel, Ethics Division (Ethics.FinancialDisclosure@hhs.gov)",
+   "asked": "OGE Form 201 application (6 pages) for the public financial disclosure reports (OGE 278e, 278-T), ethics agreements, certifications and 208(b)(1) waivers, January 1, 2025 to date, of 37 named CMS officials.",
+   "clock_date": "",
+   "clock_text": "none running (answered)",
+   "clock_basis": "Not a FOIA clock: 5 U.S.C. 13107(b)(1) and 5 CFR 2634.603(c) make public reports available within 30 days after the agency receives the report, to any person who applies in writing.",
+   "status": "answered December 2, 2026",
+   "ledger_rows": [
+    "CML-0554"
+   ],
+   "related": "HHS Ethics answered on December 2, 2026: \"Responsive documents attached\" and \"This request is considered complete and will be closed out\" (TL-36f6265660e9, TL-571f479f9fb0, TL-d326072f3450; released files TL-e6048d2e3bd9). It pointed to the HHS FOIA office for ethics agreements and certifications. The released waiver memo does not name Veritas Capital, Gainwell, SafeGuard Services, Peraton or Cotiviti.",
+   "timeline_row": "TL-5e7e8a47b8da",
+   "ledger_urls": [
+    "https://www.david-medeiros.com/custodian-missing-records-ledger/#cml-0554"
+   ]
+  }
+ ],
+ "gao_b_415062": {
+  "decision": "B-415062, B-415062.2",
+  "protester": "AdvanceMed Corporation",
+  "agency": "HHS, Centers for Medicare & Medicaid Services",
+  "decided": "2017-11-17",
+  "decided_text": "November 17, 2017",
+  "outcome": "sustained",
+  "url": "https://www.gao.gov/products/b-415062%2Cb-415062.2",
+  "holding_words": "Protest is sustained where the solicitation stated that performance as a contractor under the procurement and as a Medicaid management information systems (MMIS) contractor in the same geographic jurisdiction was considered a conflict; ... the record does not demonstrate that the agency meaningfully considered the conflict",
+  "site_note": "GAO's own digest. It concerns a 2017 UPIC task order to Safeguard Services LLC and predates Veritas's ownership of SafeGuard's parent (2021). It is not a fraud finding and does not name Veritas."
+ },
+ "ownership": [
+  {
+   "date": "2020-10-01",
+   "fact": "Veritas Capital bought DXC's U.S. State and Local Health and Human Services business, which became Gainwell Technologies (Medicaid claims systems and fiscal agent).",
+   "page": "https://www.david-medeiros.com/businesses/veritas-capital/"
+  },
+  {
+   "date": "2021-04-01",
+   "fact": "Gainwell bought HMS (Health Management Systems), which held the Medicare RAC Region 4 contract.",
+   "page": "https://www.david-medeiros.com/cms-conflict-records-requests-2026-11-25/"
+  },
+  {
+   "date": "2021-05-06",
+   "fact": "A Veritas affiliate completed its purchase of Perspecta, which combined with Peraton; SafeGuard Services (CMS UPIC, Northeast and Southeast) came under the same owner as Gainwell.",
+   "page": "https://www.david-medeiros.com/businesses/veritas-capital/"
+  },
+  {
+   "date": "",
+   "fact": "KKR and Veritas Capital co-sponsor Cotiviti (a Medicare recovery audit contractor) in equal stakes.",
+   "page": "https://www.david-medeiros.com/businesses/veritas-capital/"
+  }
+ ],
+ "ownership_note": "A shared owner is a documented fact, not proof of wrongdoing.",
+ "remedies": [
+  {
+   "number": 1,
+   "id": "remedy-1-written-conflict-reviews",
+   "title": "Public written conflict-of-interest determinations and ownership disclosures before contractor awards and renewals",
+   "proposal": "Before CMS or a state awards, renews or lets an ownership change stand on a Unified Program Integrity Contractor (UPIC), recovery audit contractor (RAC), Medicaid claims-system (MMIS) or fiscal-agent contract in a state where one parent company owns both a claims-payment contractor and a fraud-check contractor, publish (1) the contracting officer's written conflict analysis and the approving official's written decision, and (2) the state's ownership-and-control disclosures from the fiscal agent.",
+   "gap": "FAR 9.504(d) asks for a formal record only when the contracting officer sees a substantive issue, and nothing requires the record to be public. In 2017 GAO sustained a protest because the record did not show CMS had meaningfully considered a parent-company conflict between UPIC work and MMIS work in the same jurisdiction. Since May 6, 2021 one owner, Veritas Capital, has owned both Gainwell (claims systems and fiscal agent) and SafeGuard Services' parent Peraton (UPIC). The archive asked CMS for the conflict records on November 23 and 25, 2026; none has been produced.",
+   "first_missing_record": "CMS contracting-officer conflict determination, waiver or mitigation plan for SafeGuard after the 2020-2021 ownership changes (ledger row CML-0507).",
+   "who_can_act": "CMS Office of Acquisition and Grants Management (contracting officer); GAO (bid protests); HHS Office of Inspector General (oversight).",
+   "evidence_pages": [
+    "https://www.david-medeiros.com/closed-loop/",
+    "https://www.david-medeiros.com/same-owner/",
+    "https://www.david-medeiros.com/custodian-missing-records-ledger/#cml-0507",
+    "https://www.david-medeiros.com/statutory-element-matrix/#m-program-integrity-dual-role-contractors",
+    "https://www.david-medeiros.com/national-medicaid-money/"
+   ],
+   "page_anchor": "https://www.david-medeiros.com/statutory-remedy-blueprint/#remedy-1-written-conflict-reviews",
+   "citations": [
+    {
+     "citation": "48 CFR 9.504(a) and (d) (FAR)",
+     "status": "VERIFIED",
+     "official_url": "https://www.ecfr.gov/current/title-48/section-9.504",
+     "operative_words": "contracting officers shall analyze planned acquisitions in order to (1) Identify and evaluate potential organizational conflicts of interest as early in the acquisition process as possible; and (2) Avoid, neutralize, or mitigate significant potential conflicts before contract award.",
+     "note": "9.504(d): the judgment \"need be formally documented only when a substantive issue concerning potential organizational conflict of interest exists.\" Same section numbers in the FAR Overhaul Part 9 model deviation text (acquisition.gov, last updated December 1, 2026), where \"shall\" reads \"must\"."
+    },
+    {
+     "citation": "48 CFR 9.506(b)(1), (c)(3) and (d)(3) (FAR)",
+     "status": "VERIFIED",
+     "official_url": "https://www.ecfr.gov/current/title-48/section-9.506",
+     "operative_words": "Before awarding the contract, resolve the conflict or the potential conflict in a manner consistent with the approval or other direction by the head of the contracting activity.",
+     "note": "9.506(b)(1) calls for \"A written analysis, including a recommended course of action for avoiding, neutralizing, or mitigating the conflict\"; (c)(3): the approving official must \"Approve, modify, or reject the recommendations in writing\"."
+    },
+    {
+     "citation": "FAR Overhaul, Part 9 model deviation text",
+     "status": "VERIFIED",
+     "official_url": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-9",
+     "operative_words": "contracting officers must analyze planned acquisitions",
+     "note": "Organizational conflicts of interest stay in Subpart 9.5 with the same section numbers (9.504 to 9.508); the codified eCFR text of Title 48 is unchanged."
+    },
+    {
+     "citation": "42 CFR 455.104(a), (c)(2) and (f)",
+     "status": "VERIFIED",
+     "official_url": "https://www.ecfr.gov/current/title-42/section-455.104",
+     "operative_words": "The Medicaid agency must obtain disclosures from disclosing entities, fiscal agents, and managed care entities.",
+     "note": "Fiscal agents disclose \"Upon the fiscal agent submitting the proposal\", on contract, \"Upon renewal or extension of the contract\" and \"Within 35 days after any change in ownership of the fiscal agent\" ((c)(2)); (f): \"Federal financial participation (FFP) is not available in payments made to a disclosing entity that fails to disclose ownership or control information\"."
+    },
+    {
+     "citation": "42 CFR 455.101 (5 percent ownership)",
+     "status": "VERIFIED",
+     "official_url": "https://www.ecfr.gov/current/title-42/section-455.101",
+     "operative_words": "Has an ownership interest totaling 5 percent or more in a disclosing entity",
+     "note": "The 5 percent threshold is in the definition \"Person with an ownership or control interest\" (455.101); 455.104 uses it."
+    },
+    {
+     "citation": "2 CFR 200.112 and 2 CFR 300.112 (HHS grants)",
+     "status": "CORRECTED",
+     "official_url": "https://www.ecfr.gov/current/title-2/section-200.112",
+     "operative_words": "Federal agencies must establish conflict of interest policies for Federal awards. A recipient or subrecipient must disclose in writing any potential conflict of interest to the Federal agency or pass-through entity",
+     "note": "HHS removed 45 CFR part 75 and adopted 2 CFR part 200 through 2 CFR part 300 (2 CFR 300.106), effective October 1, 2025 (89 FR 80055, October 2, 2024). Cite 2 CFR 200.112 and 300.112, not 45 CFR 75.112."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "id": "remedy-2-recusal-records",
+   "title": "Public written recusal, screening and impartiality records for senior officials with recent contractor ties",
+   "proposal": "For each senior federal or state official who, within the last year, worked for or represented a current Medicaid fiscal agent or program-integrity contractor, publish the written recusal or screening arrangement, any authorization to take part, and any financial-interest waiver, next to the official's public financial disclosure report.",
+   "gap": "Public financial disclosure reports are available on written request (the archive's OGE Form 201 request was answered on December 2, 2026), but recusals, screens and 2635.502(d) authorizations are not part of that route: HHS Ethics pointed to the HHS FOIA office for ethics agreements and certifications. The archive's FOIA request to CMS for those records (38 named officials, November 25, 2026) has not been answered.",
+   "first_missing_record": "Ethics agreements, recusals or screens and any 18 U.S.C. 208(b)(1) waivers for the named CMS officials (ledger row CML-0554).",
+   "who_can_act": "U.S. Office of Government Ethics; the HHS Designated Agency Ethics Official; HHS Office of Inspector General.",
+   "evidence_pages": [
+    "https://www.david-medeiros.com/ethics-records-requests-2026-11-25/",
+    "https://www.david-medeiros.com/ethics-records-released-2026-12-02/",
+    "https://www.david-medeiros.com/custodian-missing-records-ledger/#cml-0554"
+   ],
+   "page_anchor": "https://www.david-medeiros.com/statutory-remedy-blueprint/#remedy-2-recusal-records",
+   "citations": [
+    {
+     "citation": "18 U.S.C. 208(a) and (b)(1)",
+     "status": "VERIFIED",
+     "official_url": "https://www.law.cornell.edu/uscode/text/18/208",
+     "operative_words": "participates personally and substantially as a Government officer or employee, through decision, approval, disapproval, recommendation",
+     "note": "In a particular matter in which, to his knowledge, he has a financial interest. A waiver under 208(b)(1) needs a \"written determination\" that the interest \"is not so substantial as to be deemed likely to affect the integrity of the services\". Read on LII; uscode.house.gov was in a temporary format on December 7, 2026."
+    },
+    {
+     "citation": "5 CFR 2635.502(b)(1)(iv), (d) and (e)",
+     "status": "VERIFIED",
+     "official_url": "https://www.ecfr.gov/current/title-5/section-2635.502",
+     "operative_words": "Any person for whom the employee has, within the last year, served as officer, director, trustee, general partner, agent, attorney, consultant, contractor, or employee.",
+     "note": "That is a \"covered relationship\" ((b)(1)(iv)). (d) \"Authorization by agency designee\"; (e) is now headed \"Recusal\"."
+    },
+    {
+     "citation": "5 U.S.C. 13107(b)(1) (Ethics in Government Act; formerly 5 U.S.C. app. 105)",
+     "status": "VERIFIED",
+     "official_url": "https://www.law.cornell.edu/uscode/text/5/13107",
+     "operative_words": "within 30 days after any report is received under this subchapter by such agency or office",
+     "note": "The agency must then permit inspection of the report or furnish a copy to any person requesting it. This is a public-availability rule, not a FOIA clock."
+    },
+    {
+     "citation": "5 CFR 2634.603(a) and (c)",
+     "status": "CORRECTED",
+     "official_url": "https://www.ecfr.gov/current/title-5/section-2634.603",
+     "operative_words": "Each agency will, within 30 days after any public report is received by the agency, permit inspection of the report by, or furnish a copy of the report to, any person who makes written application",
+     "note": "The 30-day rule and the OGE Form 201 are both in paragraph (c), and the form is optional: \"The agency may utilize Office of Government Ethics Form 201 for such applications.\""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "remedy-3-waiver-counts",
+   "title": "Public CMS-372(S) unduplicated counts, Appendix J cost-neutrality data and CMS-64 reconciliation before every 1915(c) renewal",
+   "proposal": "Before CMS approves a 1915(c) waiver renewal, publish for each waiver year: the approved unduplicated limit (Appendix B-3, Factor C), the CMS-372(S) count of people actually served, the Appendix J cost-neutrality estimate next to actual per-person cost, and a reconciliation to the state's CMS-64 lines. Keep capacity, waitlist and people served as three separate numbers.",
+   "gap": "Example from the 56: Connecticut's ABI Waiver I (CT.0302) is approved for January 1, 2022 to December 31, 2026 (Medicaid.gov listing checked November 26, 2026). The archive's table shows 340 people served in calendar year 2021 (CMS-372, submitted June 29, 2023) and no later CMS-372 count; the August 2026 renewal draft sets yearly limits of 228, 220, 212, 204 and 196 for 2027-2031. As of November 26, 2026, CMS had posted no renewal approval letter. Capacity, a waitlist and people served measure different things.",
+   "first_missing_record": "CMS-372(S) reports for CT.0302 waiver years 2022-2025 and the CMS-64 lines that carry them (holders: CMS and the state Medicaid agency).",
+   "who_can_act": "CMS Center for Medicaid and CHIP Services (approves 1915(c) waivers and renewals); GAO; HHS Office of Inspector General.",
+   "evidence_pages": [
+    "https://www.david-medeiros.com/hcbs-waitlists-by-state/",
+    "https://www.david-medeiros.com/national-medicaid-money/",
+    "https://www.david-medeiros.com/care-vs-capacity-2026-11-25/",
+    "https://www.david-medeiros.com/connecticut-abi-waiver-oversight-2026-12-05/"
+   ],
+   "page_anchor": "https://www.david-medeiros.com/statutory-remedy-blueprint/#remedy-3-waiver-counts",
+   "citations": [
+    {
+     "citation": "42 CFR 441.302(e), (f) and (h)",
+     "status": "CORRECTED",
+     "official_url": "https://www.ecfr.gov/current/title-42/section-441.302",
+     "operative_words": "Assurance that the agency will provide CMS with information on the waiver's impact, including the data and information as required in § 441.311.",
+     "note": "(h) was rewritten on May 10, 2024 (89 FR 40865): it no longer says \"annually\", and no regulation names the CMS-372(S) report, which is a CMS form. (e): average per capita expenditures under the waiver \"will not exceed 100 percent\" of the institutional level of care."
+    },
+    {
+     "citation": "42 CFR 441.311 (reporting requirements)",
+     "status": "VERIFIED",
+     "official_url": "https://www.ecfr.gov/current/title-42/section-441.311",
+     "operative_words": "",
+     "note": "Named by 441.302(h) as the home of the waiver reporting data; waitlist reporting is at 441.311(d)(1)."
+    },
+    {
+     "citation": "42 CFR 441.303(d), (f) and (f)(6)",
+     "status": "VERIFIED",
+     "official_url": "https://www.ecfr.gov/current/title-42/section-441.303",
+     "operative_words": "The State must indicate the number of unduplicated beneficiaries to which it intends to provide waiver services in each year of its program. This number will constitute a limit on the size of the waiver program",
+     "note": "(f): \"An explanation with supporting documentation satisfactory to CMS of how the agency estimated the average per capita expenditures for services.\" (d): informing beneficiaries of the feasible alternatives and letting them choose institutional or home and community-based services."
+    },
+    {
+     "citation": "42 CFR 430.30(c)(1) and (2) (CMS-64)",
+     "status": "VERIFIED",
+     "official_url": "https://www.ecfr.gov/current/title-42/section-430.30",
+     "operative_words": "This report is the State's accounting of actual recorded expenditures. The disposition of Federal funds may not be reported on the basis of estimates.",
+     "note": "(c)(1): the State submits Form CMS-64 \"not later than 30 days after the end of each quarter\"."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "remedy-4-free-choice",
+   "title": "Free choice of provider through neutral state-run provider lists, continued benefits pending hearing and accessible written notices",
+   "proposal": "Give every waiver participant, in writing and in an accessible format, a state-run list of every qualified provider willing to serve that person in that area, with no provider chosen in advance by a case manager who has a stake; keep a signed record of the choice for audit. When a service is cut or a provider is barred, send a notice with specific reasons and hearing rights, and keep services in place while a timely hearing request is decided.",
+   "gap": "On May 11, 2015 the first written warning told the Connecticut Department of Social Services that its social workers \"verbally direct and or lead clients to individual specific agencies\"; DSS answered on May 18, 2015: \"This is a fundamental right of every waiver participant.\" The archive holds no record showing which provider list each participant was given.",
+   "first_missing_record": "Per-participant provider-choice records and referral data by provider (holders: the state Medicaid agency and its care-management agency); any notice of appeal rights for the October 10, 2019 provider action.",
+   "who_can_act": "CMS (1915(c) assurances); U.S. Department of Justice Civil Rights Division and HHS Office for Civil Rights (ADA Title II and Section 504).",
+   "evidence_pages": [
+    "https://www.david-medeiros.com/statutory-element-matrix/#m-free-choice-of-provider",
+    "https://www.david-medeiros.com/statutory-element-matrix/#m-fair-hearing",
+    "https://www.david-medeiros.com/statutory-element-matrix/#m-ada-effective-communication",
+    "https://www.david-medeiros.com/hcbs-waitlists-by-state/"
+   ],
+   "page_anchor": "https://www.david-medeiros.com/statutory-remedy-blueprint/#remedy-4-free-choice",
+   "citations": [
+    {
+     "citation": "42 U.S.C. 1396a(a)(23)(A)",
+     "status": "VERIFIED",
+     "official_url": "https://www.law.cornell.edu/uscode/text/42/1396a",
+     "operative_words": "any individual eligible for medical assistance (including drugs) may obtain such assistance from any institution, agency, community pharmacy, or person, qualified to perform the service or services required",
+     "note": "Read on LII; uscode.house.gov was in a temporary format on December 7, 2026."
+    },
+    {
+     "citation": "42 U.S.C. 1396n(c)(2)(C)",
+     "status": "VERIFIED",
+     "official_url": "https://www.law.cornell.edu/uscode/text/42/1396n",
+     "operative_words": "are informed of the feasible alternatives, if available under the waiver, at the choice of such individuals",
+     "note": "The 1915(c) waiver assurance of informed choice between institutional and home and community-based care."
+    },
+    {
+     "citation": "42 CFR 431.51(b)(1)",
+     "status": "VERIFIED",
+     "official_url": "https://www.ecfr.gov/current/title-42/section-431.51",
+     "operative_words": "a beneficiary may obtain Medicaid services from any institution, agency, pharmacy, person, or organization that is (i) Qualified to furnish the services; and (ii) Willing to furnish them to that particular beneficiary.",
+     "note": ""
+    },
+    {
+     "citation": "42 CFR 441.301(c)(1)(vii) (not (vi))",
+     "status": "CORRECTED",
+     "official_url": "https://www.ecfr.gov/current/title-42/section-441.301",
+     "operative_words": "Offers informed choices to the individual regarding the services and supports they receive and from whom.",
+     "note": "The brief cited (c)(1)(vi). Informed choice of services and providers is (c)(1)(vii). (c)(1)(vi) is the conflict-free case management rule: providers of HCBS for the individual \"must not provide case management or develop the person-centered service plan\", with a narrow exception."
+    },
+    {
+     "citation": "42 CFR 431.230(a)",
+     "status": "VERIFIED",
+     "official_url": "https://www.ecfr.gov/current/title-42/section-431.230",
+     "operative_words": "the agency may not terminate or reduce services until a decision is rendered after the hearing",
+     "note": "Applies when the beneficiary requests a hearing before the date of action after a 10-day or 5-day notice. 431.231(c): the agency \"must reinstate and continue services\" when action was taken without the required advance notice."
+    },
+    {
+     "citation": "42 CFR 431.210(b) and (d)",
+     "status": "VERIFIED",
+     "official_url": "https://www.ecfr.gov/current/title-42/section-431.210",
+     "operative_words": "A clear statement of the specific reasons supporting the intended action",
+     "note": "(d): an explanation of the individual's right to request a State agency hearing."
+    },
+    {
+     "citation": "28 CFR 35.160(a)(1) and (b)(1) (ADA Title II)",
+     "status": "VERIFIED",
+     "official_url": "https://www.ecfr.gov/current/title-28/section-35.160",
+     "operative_words": "A public entity shall take appropriate steps to ensure that communications with applicants, participants, members of the public, and companions with disabilities are as effective as communications with others.",
+     "note": "(b)(1): \"A public entity shall furnish appropriate auxiliary aids and services where necessary\"."
+    }
+   ]
+  }
+ ],
+ "citation_checks": [
+  {
+   "id": "far-9-504",
+   "citation": "48 CFR 9.504(a) and (d) (FAR)",
+   "status": "VERIFIED",
+   "official_url": "https://www.ecfr.gov/current/title-48/section-9.504",
+   "second_url": "https://www.law.cornell.edu/cfr/text/48/9.504",
+   "operative_words": "contracting officers shall analyze planned acquisitions in order to (1) Identify and evaluate potential organizational conflicts of interest as early in the acquisition process as possible; and (2) Avoid, neutralize, or mitigate significant potential conflicts before contract award.",
+   "note": "9.504(d): the judgment \"need be formally documented only when a substantive issue concerning potential organizational conflict of interest exists.\" Same section numbers in the FAR Overhaul Part 9 model deviation text (acquisition.gov, last updated December 1, 2026), where \"shall\" reads \"must\"."
+  },
+  {
+   "id": "far-9-506",
+   "citation": "48 CFR 9.506(b)(1), (c)(3) and (d)(3) (FAR)",
+   "status": "VERIFIED",
+   "official_url": "https://www.ecfr.gov/current/title-48/section-9.506",
+   "second_url": "https://www.law.cornell.edu/cfr/text/48/9.506",
+   "operative_words": "Before awarding the contract, resolve the conflict or the potential conflict in a manner consistent with the approval or other direction by the head of the contracting activity.",
+   "note": "9.506(b)(1) calls for \"A written analysis, including a recommended course of action for avoiding, neutralizing, or mitigating the conflict\"; (c)(3): the approving official must \"Approve, modify, or reject the recommendations in writing\"."
+  },
+  {
+   "id": "far-overhaul-9",
+   "citation": "FAR Overhaul, Part 9 model deviation text",
+   "status": "VERIFIED",
+   "official_url": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-9",
+   "second_url": "",
+   "operative_words": "contracting officers must analyze planned acquisitions",
+   "note": "Organizational conflicts of interest stay in Subpart 9.5 with the same section numbers (9.504 to 9.508); the codified eCFR text of Title 48 is unchanged."
+  },
+  {
+   "id": "cfr-455-104",
+   "citation": "42 CFR 455.104(a), (c)(2) and (f)",
+   "status": "VERIFIED",
+   "official_url": "https://www.ecfr.gov/current/title-42/section-455.104",
+   "second_url": "https://www.law.cornell.edu/cfr/text/42/455.104",
+   "operative_words": "The Medicaid agency must obtain disclosures from disclosing entities, fiscal agents, and managed care entities.",
+   "note": "Fiscal agents disclose \"Upon the fiscal agent submitting the proposal\", on contract, \"Upon renewal or extension of the contract\" and \"Within 35 days after any change in ownership of the fiscal agent\" ((c)(2)); (f): \"Federal financial participation (FFP) is not available in payments made to a disclosing entity that fails to disclose ownership or control information\"."
+  },
+  {
+   "id": "cfr-455-101",
+   "citation": "42 CFR 455.101 (5 percent ownership)",
+   "status": "VERIFIED",
+   "official_url": "https://www.ecfr.gov/current/title-42/section-455.101",
+   "second_url": "https://www.law.cornell.edu/cfr/text/42/455.101",
+   "operative_words": "Has an ownership interest totaling 5 percent or more in a disclosing entity",
+   "note": "The 5 percent threshold is in the definition \"Person with an ownership or control interest\" (455.101); 455.104 uses it."
+  },
+  {
+   "id": "cfr2-200-112",
+   "citation": "2 CFR 200.112 and 2 CFR 300.112 (HHS grants)",
+   "status": "CORRECTED",
+   "official_url": "https://www.ecfr.gov/current/title-2/section-200.112",
+   "second_url": "https://www.ecfr.gov/current/title-2/section-300.106",
+   "operative_words": "Federal agencies must establish conflict of interest policies for Federal awards. A recipient or subrecipient must disclose in writing any potential conflict of interest to the Federal agency or pass-through entity",
+   "note": "HHS removed 45 CFR part 75 and adopted 2 CFR part 200 through 2 CFR part 300 (2 CFR 300.106), effective October 1, 2025 (89 FR 80055, October 2, 2024). Cite 2 CFR 200.112 and 300.112, not 45 CFR 75.112."
+  },
+  {
+   "id": "usc18-208",
+   "citation": "18 U.S.C. 208(a) and (b)(1)",
+   "status": "VERIFIED",
+   "official_url": "https://www.law.cornell.edu/uscode/text/18/208",
+   "second_url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title18-section208",
+   "operative_words": "participates personally and substantially as a Government officer or employee, through decision, approval, disapproval, recommendation",
+   "note": "In a particular matter in which, to his knowledge, he has a financial interest. A waiver under 208(b)(1) needs a \"written determination\" that the interest \"is not so substantial as to be deemed likely to affect the integrity of the services\". Read on LII; uscode.house.gov was in a temporary format on December 7, 2026."
+  },
+  {
+   "id": "cfr5-2635-502",
+   "citation": "5 CFR 2635.502(b)(1)(iv), (d) and (e)",
+   "status": "VERIFIED",
+   "official_url": "https://www.ecfr.gov/current/title-5/section-2635.502",
+   "second_url": "https://www.law.cornell.edu/cfr/text/5/2635.502",
+   "operative_words": "Any person for whom the employee has, within the last year, served as officer, director, trustee, general partner, agent, attorney, consultant, contractor, or employee.",
+   "note": "That is a \"covered relationship\" ((b)(1)(iv)). (d) \"Authorization by agency designee\"; (e) is now headed \"Recusal\"."
+  },
+  {
+   "id": "usc5-13107",
+   "citation": "5 U.S.C. 13107(b)(1) (Ethics in Government Act; formerly 5 U.S.C. app. 105)",
+   "status": "VERIFIED",
+   "official_url": "https://www.law.cornell.edu/uscode/text/5/13107",
+   "second_url": "",
+   "operative_words": "within 30 days after any report is received under this subchapter by such agency or office",
+   "note": "The agency must then permit inspection of the report or furnish a copy to any person requesting it. This is a public-availability rule, not a FOIA clock."
+  },
+  {
+   "id": "cfr5-2634-603",
+   "citation": "5 CFR 2634.603(a) and (c)",
+   "status": "CORRECTED",
+   "official_url": "https://www.ecfr.gov/current/title-5/section-2634.603",
+   "second_url": "https://www.law.cornell.edu/cfr/text/5/2634.603",
+   "operative_words": "Each agency will, within 30 days after any public report is received by the agency, permit inspection of the report by, or furnish a copy of the report to, any person who makes written application",
+   "note": "The 30-day rule and the OGE Form 201 are both in paragraph (c), and the form is optional: \"The agency may utilize Office of Government Ethics Form 201 for such applications.\""
+  },
+  {
+   "id": "cfr-441-302",
+   "citation": "42 CFR 441.302(e), (f) and (h)",
+   "status": "CORRECTED",
+   "official_url": "https://www.ecfr.gov/current/title-42/section-441.302",
+   "second_url": "https://www.law.cornell.edu/cfr/text/42/441.302",
+   "operative_words": "Assurance that the agency will provide CMS with information on the waiver's impact, including the data and information as required in § 441.311.",
+   "note": "(h) was rewritten on May 10, 2024 (89 FR 40865): it no longer says \"annually\", and no regulation names the CMS-372(S) report, which is a CMS form. (e): average per capita expenditures under the waiver \"will not exceed 100 percent\" of the institutional level of care."
+  },
+  {
+   "id": "cfr-441-311",
+   "citation": "42 CFR 441.311 (reporting requirements)",
+   "status": "VERIFIED",
+   "official_url": "https://www.ecfr.gov/current/title-42/section-441.311",
+   "second_url": "https://www.law.cornell.edu/cfr/text/42/441.311",
+   "operative_words": "",
+   "note": "Named by 441.302(h) as the home of the waiver reporting data; waitlist reporting is at 441.311(d)(1)."
+  },
+  {
+   "id": "cfr-441-303",
+   "citation": "42 CFR 441.303(d), (f) and (f)(6)",
+   "status": "VERIFIED",
+   "official_url": "https://www.ecfr.gov/current/title-42/section-441.303",
+   "second_url": "https://www.law.cornell.edu/cfr/text/42/441.303",
+   "operative_words": "The State must indicate the number of unduplicated beneficiaries to which it intends to provide waiver services in each year of its program. This number will constitute a limit on the size of the waiver program",
+   "note": "(f): \"An explanation with supporting documentation satisfactory to CMS of how the agency estimated the average per capita expenditures for services.\" (d): informing beneficiaries of the feasible alternatives and letting them choose institutional or home and community-based services."
+  },
+  {
+   "id": "cfr-430-30",
+   "citation": "42 CFR 430.30(c)(1) and (2) (CMS-64)",
+   "status": "VERIFIED",
+   "official_url": "https://www.ecfr.gov/current/title-42/section-430.30",
+   "second_url": "https://www.law.cornell.edu/cfr/text/42/430.30",
+   "operative_words": "This report is the State's accounting of actual recorded expenditures. The disposition of Federal funds may not be reported on the basis of estimates.",
+   "note": "(c)(1): the State submits Form CMS-64 \"not later than 30 days after the end of each quarter\"."
+  },
+  {
+   "id": "usc42-1396a-a-23",
+   "citation": "42 U.S.C. 1396a(a)(23)(A)",
+   "status": "VERIFIED",
+   "official_url": "https://www.law.cornell.edu/uscode/text/42/1396a",
+   "second_url": "",
+   "operative_words": "any individual eligible for medical assistance (including drugs) may obtain such assistance from any institution, agency, community pharmacy, or person, qualified to perform the service or services required",
+   "note": "Read on LII; uscode.house.gov was in a temporary format on December 7, 2026."
+  },
+  {
+   "id": "usc42-1396n-c-2-c",
+   "citation": "42 U.S.C. 1396n(c)(2)(C)",
+   "status": "VERIFIED",
+   "official_url": "https://www.law.cornell.edu/uscode/text/42/1396n",
+   "second_url": "",
+   "operative_words": "are informed of the feasible alternatives, if available under the waiver, at the choice of such individuals",
+   "note": "The 1915(c) waiver assurance of informed choice between institutional and home and community-based care."
+  },
+  {
+   "id": "cfr-431-51",
+   "citation": "42 CFR 431.51(b)(1)",
+   "status": "VERIFIED",
+   "official_url": "https://www.ecfr.gov/current/title-42/section-431.51",
+   "second_url": "https://www.law.cornell.edu/cfr/text/42/431.51",
+   "operative_words": "a beneficiary may obtain Medicaid services from any institution, agency, pharmacy, person, or organization that is (i) Qualified to furnish the services; and (ii) Willing to furnish them to that particular beneficiary.",
+   "note": ""
+  },
+  {
+   "id": "cfr-441-301-c-1-vii",
+   "citation": "42 CFR 441.301(c)(1)(vii) (not (vi))",
+   "status": "CORRECTED",
+   "official_url": "https://www.ecfr.gov/current/title-42/section-441.301",
+   "second_url": "https://www.law.cornell.edu/cfr/text/42/441.301",
+   "operative_words": "Offers informed choices to the individual regarding the services and supports they receive and from whom.",
+   "note": "The brief cited (c)(1)(vi). Informed choice of services and providers is (c)(1)(vii). (c)(1)(vi) is the conflict-free case management rule: providers of HCBS for the individual \"must not provide case management or develop the person-centered service plan\", with a narrow exception."
+  },
+  {
+   "id": "cfr-431-230",
+   "citation": "42 CFR 431.230(a)",
+   "status": "VERIFIED",
+   "official_url": "https://www.ecfr.gov/current/title-42/section-431.230",
+   "second_url": "https://www.law.cornell.edu/cfr/text/42/431.230",
+   "operative_words": "the agency may not terminate or reduce services until a decision is rendered after the hearing",
+   "note": "Applies when the beneficiary requests a hearing before the date of action after a 10-day or 5-day notice. 431.231(c): the agency \"must reinstate and continue services\" when action was taken without the required advance notice."
+  },
+  {
+   "id": "cfr-431-210",
+   "citation": "42 CFR 431.210(b) and (d)",
+   "status": "VERIFIED",
+   "official_url": "https://www.ecfr.gov/current/title-42/section-431.210",
+   "second_url": "https://www.law.cornell.edu/cfr/text/42/431.210",
+   "operative_words": "A clear statement of the specific reasons supporting the intended action",
+   "note": "(d): an explanation of the individual's right to request a State agency hearing."
+  },
+  {
+   "id": "cfr28-35-160",
+   "citation": "28 CFR 35.160(a)(1) and (b)(1) (ADA Title II)",
+   "status": "VERIFIED",
+   "official_url": "https://www.ecfr.gov/current/title-28/section-35.160",
+   "second_url": "https://www.law.cornell.edu/cfr/text/28/35.160",
+   "operative_words": "A public entity shall take appropriate steps to ensure that communications with applicants, participants, members of the public, and companions with disabilities are as effective as communications with others.",
+   "note": "(b)(1): \"A public entity shall furnish appropriate auxiliary aids and services where necessary\"."
+  },
+  {
+   "id": "usc5-552-a-6",
+   "citation": "5 U.S.C. 552(a)(6)(A)(i), the flush text after (A)(ii), and (a)(6)(B)(i) (FOIA)",
+   "status": "CORRECTED",
+   "official_url": "https://www.law.cornell.edu/uscode/text/5/552",
+   "second_url": "",
+   "operative_words": "determine within 20 days (excepting Saturdays, Sundays, and legal public holidays) after the receipt of any such request whether to comply with such request",
+   "note": "The rule that the 20 days start when \"the request is first received by the appropriate component of the agency\" is in the unnumbered text after (A)(ii), not in (A)(ii) itself (which is the appeal clock). (B)(i): a written extension notice may not run \"for more than ten working days\" in unusual circumstances."
+  },
+  {
+   "id": "gao-b-415062",
+   "citation": "GAO decision B-415062, B-415062.2 (AdvanceMed Corporation)",
+   "status": "CORRECTED",
+   "official_url": "https://www.gao.gov/products/b-415062%2Cb-415062.2",
+   "second_url": "",
+   "operative_words": "Protest is sustained where the solicitation stated that performance as a contractor under the procurement and as a Medicaid management information systems (MMIS) contractor in the same geographic jurisdiction was considered a conflict",
+   "note": "Decided November 17, 2017 (not November 7). Agency: HHS, Centers for Medicare & Medicaid Services; the task order was a Unified Program Integrity Contractor (UPIC) order to Safeguard Services LLC. GAO's page shows the decision date; it shows no separate public release date."
+  }
+ ],
+ "calendar": {
+  "file": "https://www.david-medeiros.com/calendars/statutory-clocks-2026-12-07.ics",
+  "events_added": [
+   "2026-12-22",
+   "2026-12-24"
+  ],
+  "note": "Each event says the clock runs from the agency's receipt date. No event was added for TL-5e7e8a47b8da: it was answered on December 2, 2026."
+ },
+ "mcp_tool": "get_conflict_and_remedy_status (https://mcp.david-medeiros.com/mcp)"
+}
